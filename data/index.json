@@ -1,0 +1,446 @@
+{
+  "meta": {
+    "dataset_kind": "sample_reference",
+    "sumber_catatan": "Dataset sampel tervalidasi untuk verifikasi alur CPNS Matcher. robots.txt sscasn.bkn.go.id (diperiksa 2026-12-02) menetapkan Disallow: / kecuali halaman publik tertentu; impor CSV resmi atau jalankan normalizer dengan data pengumuman instansi untuk data produksi.",
+    "updated_at": "2026-12-02T02:12:42+00:00",
+    "total_formasi": 18,
+    "parse_warnings": []
+  },
+  "items": [
+    {
+      "id": "kemenkeu-auditor-01",
+      "instansi": "Kementerian Keuangan",
+      "instansi_slug": "kementerian-keuangan",
+      "unit_kerja": "Inspektorat Jenderal",
+      "jabatan": "Auditor Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "DKI Jakarta",
+      "lokasi_detail": "Jakarta Pusat",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ilmu Hukum",
+        "Manajemen"
+      ],
+      "kuota": 12,
+      "pelamar": 680,
+      "submit": 540,
+      "gaji_min_juta": 9.5,
+      "gaji_max_juta": 14.2,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkeu-analis-02",
+      "instansi": "Kementerian Keuangan",
+      "instansi_slug": "kementerian-keuangan",
+      "unit_kerja": "Direktorat Jenderal Pajak",
+      "jabatan": "Penelaah Teknis Kebijakan (Akuntansi)",
+      "jenis_formasi": "cumlaude",
+      "lokasi_provinsi": "DKI Jakarta",
+      "lokasi_detail": "Jakarta Selatan",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi"
+      ],
+      "kuota": 6,
+      "pelamar": 145,
+      "submit": 120,
+      "gaji_min_juta": 9.2,
+      "gaji_max_juta": 13.8,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkumham-penjaga-01",
+      "instansi": "Kementerian Hukum dan HAM",
+      "instansi_slug": "kementerian-hukum-dan-ham",
+      "unit_kerja": "Kanwil Jawa Barat",
+      "jabatan": "Penjaga Tahanan (Pria)",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Jawa Barat",
+      "lokasi_detail": "Bandung dan Unit Pelaksana Teknis Jabar",
+      "jenjang": [
+        "SMA/SMK"
+      ],
+      "prodi_kanonik": [
+        "SMA/SMK Sederajat"
+      ],
+      "kuota": 45,
+      "pelamar": 3200,
+      "submit": 2650,
+      "gaji_min_juta": 5.6,
+      "gaji_max_juta": 7.1,
+      "tenggat_tutup": "2026-12-16",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkumham-penjaga-02",
+      "instansi": "Kementerian Hukum dan HAM",
+      "instansi_slug": "kementerian-hukum-dan-ham",
+      "unit_kerja": "Kanwil Jawa Tengah",
+      "jabatan": "Penjaga Tahanan (Wanita)",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Jawa Tengah",
+      "lokasi_detail": "Semarang dan Unit Pelaksana Teknis Jateng",
+      "jenjang": [
+        "SMA/SMK"
+      ],
+      "prodi_kanonik": [
+        "SMA/SMK Sederajat"
+      ],
+      "kuota": 15,
+      "pelamar": 1120,
+      "submit": 910,
+      "gaji_min_juta": 5.6,
+      "gaji_max_juta": 7.1,
+      "tenggat_tutup": "2026-12-16",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "bps-statistisi-01",
+      "instansi": "Badan Pusat Statistik",
+      "instansi_slug": "badan-pusat-statistik",
+      "unit_kerja": "BPS Provinsi Kalimantan Tengah",
+      "jabatan": "Statistisi Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Kalimantan Tengah",
+      "lokasi_detail": "Palangka Raya",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Statistika",
+        "Teknik Informatika"
+      ],
+      "kuota": 8,
+      "pelamar": 92,
+      "submit": 76,
+      "gaji_min_juta": 7.8,
+      "gaji_max_juta": 10.5,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "bps-pranata-02",
+      "instansi": "Badan Pusat Statistik",
+      "instansi_slug": "badan-pusat-statistik",
+      "unit_kerja": "BPS Provinsi Sulawesi Selatan",
+      "jabatan": "Pranata Komputer Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Sulawesi Selatan",
+      "lokasi_detail": "Makassar",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "kuota": 5,
+      "pelamar": 180,
+      "submit": 148,
+      "gaji_min_juta": 7.8,
+      "gaji_max_juta": 10.5,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkes-perawat-01",
+      "instansi": "Kementerian Kesehatan",
+      "instansi_slug": "kementerian-kesehatan",
+      "unit_kerja": "RSUP Dr. Sardjito",
+      "jabatan": "Perawat Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "DI Yogyakarta",
+      "lokasi_detail": "Sleman",
+      "jenjang": [
+        "Profesi"
+      ],
+      "prodi_kanonik": [
+        "Keperawatan"
+      ],
+      "kuota": 14,
+      "pelamar": 240,
+      "submit": 198,
+      "gaji_min_juta": 8.0,
+      "gaji_max_juta": 11.2,
+      "tenggat_tutup": "2026-12-17",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkes-kesmas-02",
+      "instansi": "Kementerian Kesehatan",
+      "instansi_slug": "kementerian-kesehatan",
+      "unit_kerja": "Balai Besar Kekarantinaan Kesehatan Makassar",
+      "jabatan": "Administrator Kesehatan Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Sulawesi Selatan",
+      "lokasi_detail": "Makassar",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Kesehatan Masyarakat"
+      ],
+      "kuota": 7,
+      "pelamar": 130,
+      "submit": 104,
+      "gaji_min_juta": 7.5,
+      "gaji_max_juta": 10.0,
+      "tenggat_tutup": "2026-12-17",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pupr-teknik-01",
+      "instansi": "Kementerian Pekerjaan Umum",
+      "instansi_slug": "kementerian-pekerjaan-umum",
+      "unit_kerja": "Balai Besar Pelaksanaan Jalan Nasional Kalimantan Timur",
+      "jabatan": "Penata Kelola Jalan dan Jembatan Ahli Pertama",
+      "jenis_formasi": "kalimantan",
+      "lokasi_provinsi": "Kalimantan Timur",
+      "lokasi_detail": "Balikpapan dan Kawasan IKN",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Teknik Sipil"
+      ],
+      "kuota": 10,
+      "pelamar": 85,
+      "submit": 68,
+      "gaji_min_juta": 8.4,
+      "gaji_max_juta": 11.8,
+      "tenggat_tutup": "2026-12-19",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "komdigi-pranata-01",
+      "instansi": "Kementerian Komunikasi dan Digital",
+      "instansi_slug": "kementerian-komunikasi-dan-digital",
+      "unit_kerja": "Direktorat Jenderal Aplikasi Informatika",
+      "jabatan": "Pranata Komputer Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "DKI Jakarta",
+      "lokasi_detail": "Jakarta Pusat",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "kuota": 9,
+      "pelamar": 520,
+      "submit": 430,
+      "gaji_min_juta": 8.5,
+      "gaji_max_juta": 12.4,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "komdigi-pranata-dis-02",
+      "instansi": "Kementerian Komunikasi dan Digital",
+      "instansi_slug": "kementerian-komunikasi-dan-digital",
+      "unit_kerja": "Sekretariat Jenderal",
+      "jabatan": "Pranata Komputer Ahli Pertama (Disabilitas)",
+      "jenis_formasi": "disabilitas",
+      "lokasi_provinsi": "DKI Jakarta",
+      "lokasi_detail": "Jakarta Pusat",
+      "jenjang": [
+        "S1",
+        "D4"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "kuota": 3,
+      "pelamar": 14,
+      "submit": 11,
+      "gaji_min_juta": 8.5,
+      "gaji_max_juta": 12.4,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemprov-dki-akuntan-01",
+      "instansi": "Pemerintah Provinsi DKI Jakarta",
+      "instansi_slug": "pemerintah-provinsi-dki-jakarta",
+      "unit_kerja": "Badan Pengelolaan Keuangan Daerah",
+      "jabatan": "Analis Keuangan Pusat dan Daerah Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "DKI Jakarta",
+      "lokasi_detail": "Jakarta Pusat",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ekonomi Pembangunan",
+        "Manajemen"
+      ],
+      "kuota": 18,
+      "pelamar": 980,
+      "submit": 820,
+      "gaji_min_juta": 10.2,
+      "gaji_max_juta": 16.5,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemprov-jabar-hukum-01",
+      "instansi": "Pemerintah Provinsi Jawa Barat",
+      "instansi_slug": "pemerintah-provinsi-jawa-barat",
+      "unit_kerja": "Biro Hukum dan HAM Setda",
+      "jabatan": "Analis Hukum Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Jawa Barat",
+      "lokasi_detail": "Bandung",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "kuota": 6,
+      "pelamar": 310,
+      "submit": 255,
+      "gaji_min_juta": 7.2,
+      "gaji_max_juta": 11.0,
+      "tenggat_tutup": "2026-12-17",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemprov-jabar-admin-02",
+      "instansi": "Pemerintah Provinsi Jawa Barat",
+      "instansi_slug": "pemerintah-provinsi-jawa-barat",
+      "unit_kerja": "Dinas Penanaman Modal dan PTSP",
+      "jabatan": "Analis Kebijakan Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Jawa Barat",
+      "lokasi_detail": "Bandung",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "kuota": 8,
+      "pelamar": 295,
+      "submit": 240,
+      "gaji_min_juta": 7.0,
+      "gaji_max_juta": 10.6,
+      "tenggat_tutup": "2026-12-17",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemprov-papua-akuntan-01",
+      "instansi": "Pemerintah Provinsi Papua",
+      "instansi_slug": "pemerintah-provinsi-papua",
+      "unit_kerja": "Inspektorat Daerah",
+      "jabatan": "Auditor Ahli Pertama (Putra/Putri Papua)",
+      "jenis_formasi": "putra_putri_daerah",
+      "lokasi_provinsi": "Papua",
+      "lokasi_detail": "Jayapura",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Manajemen",
+        "Ekonomi Pembangunan"
+      ],
+      "kuota": 6,
+      "pelamar": 28,
+      "submit": 22,
+      "gaji_min_juta": 7.4,
+      "gaji_max_juta": 10.8,
+      "tenggat_tutup": "2026-12-19",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "bkn-sdm-01",
+      "instansi": "Badan Kepegawaian Negara",
+      "instansi_slug": "badan-kepegawaian-negara",
+      "unit_kerja": "Kantor Regional IV Makassar",
+      "jabatan": "Analis SDM Aparatur Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Sulawesi Selatan",
+      "lokasi_detail": "Makassar",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "kuota": 5,
+      "pelamar": 115,
+      "submit": 95,
+      "gaji_min_juta": 8.0,
+      "gaji_max_juta": 11.2,
+      "tenggat_tutup": "2026-12-18",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemkab-banyuwangi-kom-01",
+      "instansi": "Pemerintah Kabupaten Banyuwangi",
+      "instansi_slug": "pemerintah-kabupaten-banyuwangi",
+      "unit_kerja": "Dinas Komunikasi Informatika dan Persandian",
+      "jabatan": "Pranata Hubungan Masyarakat Ahli Pertama",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Jawa Timur",
+      "lokasi_detail": "Banyuwangi",
+      "jenjang": [
+        "S1"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Komunikasi"
+      ],
+      "kuota": 4,
+      "pelamar": 68,
+      "submit": 54,
+      "gaji_min_juta": 5.8,
+      "gaji_max_juta": 8.4,
+      "tenggat_tutup": "2026-12-17",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemendikbud-dosen-01",
+      "instansi": "Kementerian Pendidikan Tinggi Sains dan Teknologi",
+      "instansi_slug": "kementerian-pendidikan-tinggi-sains-dan-teknologi",
+      "unit_kerja": "Universitas Mulawarman",
+      "jabatan": "Asisten Ahli - Dosen Informatika",
+      "jenis_formasi": "umum",
+      "lokasi_provinsi": "Kalimantan Timur",
+      "lokasi_detail": "Samarinda",
+      "jenjang": [
+        "S2"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "kuota": 5,
+      "pelamar": 32,
+      "submit": 27,
+      "gaji_min_juta": 7.6,
+      "gaji_max_juta": 11.5,
+      "tenggat_tutup": "2026-12-19",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    }
+  ]
+}

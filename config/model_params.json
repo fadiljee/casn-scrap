@@ -1,0 +1,63 @@
+{
+  "versi": "0.1.0",
+  "sumber_regulasi": "Permen PANRB No. 6 Tahun 2024 tentang Pengadaan Pegawai ASN (batas 3x kuota SKB; parameter statistik menunggu kalibrasi data SKD CPNS 2026)",
+  "berlaku_dari": "2024-07-29",
+  "status_verifikasi": "perlu_verifikasi_cpns_2026",
+  "tanggal_penutupan_default": "2026-12-18",
+  "seleksi": {
+    "r_adm_default": 0.7,
+    "r_adm_sd": 0.08,
+    "r_hadir_default": 0.95,
+    "m_skb_default": 3,
+    "p_adm_lolos": 0.95,
+    "p_adm_perlu_dicek": 0.8,
+    "sigma_u_ratio": 0.08,
+    "monte_carlo_iterations": 5000
+  },
+  "distribusi_skd_nasional": {
+    "SMA/SMK": { "mu": 310, "sigma": 42, "mu_sd": 14, "sigma_sd": 6 },
+    "D1": { "mu": 318, "sigma": 43, "mu_sd": 14, "sigma_sd": 6 },
+    "D2": { "mu": 320, "sigma": 43, "mu_sd": 14, "sigma_sd": 6 },
+    "D3": { "mu": 328, "sigma": 44, "mu_sd": 14, "sigma_sd": 6 },
+    "D4": { "mu": 338, "sigma": 45, "mu_sd": 15, "sigma_sd": 6 },
+    "S1": { "mu": 342, "sigma": 46, "mu_sd": 15, "sigma_sd": 6 },
+    "Profesi": { "mu": 348, "sigma": 45, "mu_sd": 15, "sigma_sd": 6 },
+    "S2": { "mu": 355, "sigma": 44, "mu_sd": 15, "sigma_sd": 6 }
+  },
+  "asumsi_skd_pengguna_default": {
+    "twk": 85,
+    "tiu": 100,
+    "tkp": 180
+  },
+  "pengali_skb": {
+    "lemah": 0.6,
+    "rata_rata": 1.0,
+    "kuat": 1.5
+  },
+  "faktor_pertumbuhan_pelamar": {
+    "sisa_hari_gt_14": { "min": 1.8, "mode": 2.4, "max": 3.0 },
+    "sisa_hari_7_14": { "min": 1.4, "mode": 1.8, "max": 2.3 },
+    "sisa_hari_3_6": { "min": 1.15, "mode": 1.35, "max": 1.65 },
+    "sisa_hari_lte_2": { "min": 1.0, "mode": 1.08, "max": 1.2 }
+  },
+  "bobot_preferensi_default": {
+    "lokasi": 0.35,
+    "instansi": 0.25,
+    "prodi": 0.3,
+    "gaji": 0.1
+  },
+  "ambang_label_peluang": {
+    "tinggi_min": 0.4,
+    "sedang_min": 0.15,
+    "rendah_min": 0.05
+  },
+  "urutan_akreditasi": [
+    "Tidak Terakreditasi",
+    "C",
+    "Baik",
+    "B",
+    "Baik Sekali",
+    "A",
+    "Unggul"
+  ]
+}

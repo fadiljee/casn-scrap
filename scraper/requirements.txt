@@ -1,0 +1,4 @@
+# Opsional untuk pengembangan/CI; skrip lokal berjalan penuh dengan Python 3 stdlib.
+httpx>=0.27.0
+pydantic>=2.9.0
+pytest>=8.3.0

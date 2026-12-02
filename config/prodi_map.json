@@ -1,0 +1,72 @@
+{
+  "versi": "0.1.0",
+  "sumber_regulasi": "Kamus normalisasi prodi CPNS Matcher berdasarkan nomenklatur PDDikti dan pengumuman instansi CPNS",
+  "berlaku_dari": "2026-12-02",
+  "entries": [
+    {
+      "kanonik": "Akuntansi",
+      "sinonim": ["S1 Akuntansi", "D4 Akuntansi", "D3 Akuntansi", "Akuntansi Sektor Publik", "Ilmu Akuntansi"],
+      "serumpun": ["Ekonomi Akuntansi", "Perpajakan", "Keuangan Publik"]
+    },
+    {
+      "kanonik": "Teknik Informatika",
+      "sinonim": ["Informatika", "Ilmu Komputer", "Teknik Komputer", "Rekayasa Perangkat Lunak", "S1 Teknik Informatika", "S1 Ilmu Komputer"],
+      "serumpun": ["Sistem Informasi", "Teknologi Informasi", "Sains Data", "Manajemen Informatika"]
+    },
+    {
+      "kanonik": "Sistem Informasi",
+      "sinonim": ["S1 Sistem Informasi", "Manajemen Informatika", "Sistem Informasi Manajemen"],
+      "serumpun": ["Teknik Informatika", "Ilmu Komputer", "Teknologi Informasi"]
+    },
+    {
+      "kanonik": "Ilmu Hukum",
+      "sinonim": ["Hukum", "S1 Hukum", "S1 Ilmu Hukum", "Hukum Tata Negara", "Hukum Administrasi Negara"],
+      "serumpun": ["Hukum Ekonomi Syariah", "Hukum Pidana"]
+    },
+    {
+      "kanonik": "Administrasi Publik",
+      "sinonim": ["Ilmu Administrasi Negara", "Administrasi Negara", "Ilmu Administrasi Publik", "Manajemen Kebijakan Publik"],
+      "serumpun": ["Ilmu Pemerintahan", "Kebijakan Publik", "Manajemen"]
+    },
+    {
+      "kanonik": "Manajemen",
+      "sinonim": ["S1 Manajemen", "Ilmu Manajemen", "Manajemen Bisnis", "Manajemen Keuangan", "Manajemen SDM"],
+      "serumpun": ["Administrasi Bisnis", "Ekonomi Pembangunan", "Administrasi Publik"]
+    },
+    {
+      "kanonik": "Statistika",
+      "sinonim": ["Ilmu Statistika", "Statistika Terapan", "S1 Statistika", "D4 Statistika"],
+      "serumpun": ["Matematika", "Sains Data", "Aktuaria"]
+    },
+    {
+      "kanonik": "Kesehatan Masyarakat",
+      "sinonim": ["Ilmu Kesehatan Masyarakat", "S1 Kesehatan Masyarakat", "Epidemiologi", "Promosi Kesehatan"],
+      "serumpun": ["Gizi", "Kesehatan Lingkungan", "Administrasi Rumah Sakit"]
+    },
+    {
+      "kanonik": "Keperawatan",
+      "sinonim": ["Ilmu Keperawatan", "D3 Keperawatan", "Profesi Ners", "Ners"],
+      "serumpun": ["Kebidanan", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Teknik Sipil",
+      "sinonim": ["S1 Teknik Sipil", "D4 Teknik Sipil", "Teknik Pengairan", "Teknik Konstruksi Sipil"],
+      "serumpun": ["Arsitektur", "Perencanaan Wilayah dan Kota", "Teknik Lingkungan"]
+    },
+    {
+      "kanonik": "Ekonomi Pembangunan",
+      "sinonim": ["Ilmu Ekonomi", "Ekonomi", "Ilmu Ekonomi dan Studi Pembangunan"],
+      "serumpun": ["Manajemen", "Akuntansi", "Keuangan"]
+    },
+    {
+      "kanonik": "Ilmu Komunikasi",
+      "sinonim": ["Komunikasi", "Hubungan Masyarakat", "Jurnalistik", "Komunikasi Massa"],
+      "serumpun": ["Desain Komunikasi Visual", "Sastra Indonesia"]
+    },
+    {
+      "kanonik": "SMA/SMK Sederajat",
+      "sinonim": ["SLTA", "SLTA Sederajat", "SMA", "SMK", "MA", "SMA IPA", "SMA IPS"],
+      "serumpun": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "instansi_slug": "badan-pusat-statistik",
+  "updated_at": "2026-12-02T02:12:42+00:00",
+  "details": [
+    {
+      "id": "bps-statistisi-01",
+      "instansi": "Badan Pusat Statistik",
+      "instansi_slug": "badan-pusat-statistik",
+      "prodi_mentah": [
+        "Statistika",
+        "Teknik Informatika"
+      ],
+      "prodi_kanonik": [
+        "Statistika",
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 2.75,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Bersedia ditempatkan di kabupaten/kota wilayah Kalimantan Tengah selama minimal 10 tahun.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://casn.bps.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "bps-pranata-02",
+      "instansi": "Badan Pusat Statistik",
+      "instansi_slug": "badan-pusat-statistik",
+      "prodi_mentah": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Sistem Informasi"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 2.85,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Menguasai pengolahan data dan basis data relasional.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://casn.bps.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    }
+  ]
+}

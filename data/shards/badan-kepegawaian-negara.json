@@ -1,0 +1,35 @@
+{
+  "instansi_slug": "badan-kepegawaian-negara",
+  "updated_at": "2026-12-02T02:12:42+00:00",
+  "details": [
+    {
+      "id": "bkn-sdm-01",
+      "instansi": "Badan Kepegawaian Negara",
+      "instansi_slug": "badan-kepegawaian-negara",
+      "prodi_mentah": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 2.85,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Seleksi SKB menggunakan CAT BKN.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://bkn.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    }
+  ]
+}

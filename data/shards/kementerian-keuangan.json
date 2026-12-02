@@ -1,0 +1,62 @@
+{
+  "instansi_slug": "kementerian-keuangan",
+  "updated_at": "2026-12-02T02:12:42+00:00",
+  "details": [
+    {
+      "id": "kemenkeu-auditor-01",
+      "instansi": "Kementerian Keuangan",
+      "instansi_slug": "kementerian-keuangan",
+      "prodi_mentah": [
+        "Akuntansi",
+        "Ilmu Hukum",
+        "Manajemen"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ilmu Hukum",
+        "Manajemen"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 3.0,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": true,
+      "syarat_khusus_text": "Wajib melampirkan sertifikat TOEFL ITP minimal 450 dan bersedia ditempatkan di seluruh unit kerja.",
+      "perlu_dicek_otomatis": true,
+      "alasan_perlu_dicek": [
+        "Memiliki syarat khusus di pengumuman instansi (mis. TOEFL, fisik, STR, atau berkas tambahan)."
+      ],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://rekrutmen.kemenkeu.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "kemenkeu-analis-02",
+      "instansi": "Kementerian Keuangan",
+      "instansi_slug": "kementerian-keuangan",
+      "prodi_mentah": [
+        "Akuntansi"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi"
+      ],
+      "akreditasi_min": "Unggul",
+      "ipk_min": 3.5,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Khusus lulusan perguruan tinggi terakreditasi A/Unggul dan prodi terakreditasi A/Unggul dengan pujian.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://rekrutmen.kemenkeu.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    }
+  ]
+}

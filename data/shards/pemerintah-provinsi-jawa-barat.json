@@ -1,0 +1,60 @@
+{
+  "instansi_slug": "pemerintah-provinsi-jawa-barat",
+  "updated_at": "2026-12-02T02:12:42+00:00",
+  "details": [
+    {
+      "id": "pemprov-jabar-hukum-01",
+      "instansi": "Pemerintah Provinsi Jawa Barat",
+      "instansi_slug": "pemerintah-provinsi-jawa-barat",
+      "prodi_mentah": [
+        "Ilmu Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 3.0,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "SKB menggunakan CAT BKN tanpa tes tambahan.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://bkd.jabarprov.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    },
+    {
+      "id": "pemprov-jabar-admin-02",
+      "instansi": "Pemerintah Provinsi Jawa Barat",
+      "instansi_slug": "pemerintah-provinsi-jawa-barat",
+      "prodi_mentah": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Manajemen",
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": "B",
+      "ipk_min": 2.85,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Bersedia ditempatkan pada unit pelayanan perizinan provinsi.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi",
+      "url_pengumuman": "https://bkd.jabarprov.go.id",
+      "updated_at": "2026-12-02T02:12:42+00:00"
+    }
+  ]
+}
