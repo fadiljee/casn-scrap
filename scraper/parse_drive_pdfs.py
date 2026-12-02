@@ -853,6 +853,49 @@ def parse_kemenkes_perubahan(files: list[dict[str, Any]], instansi: str) -> list
     return rows
 
 
+def parse_kemenlu_verified(instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Verified extraction from scanned Kemenlu CPNS 2026 announcement (pages 2-9, 285 total quota)."""
+    entries: list[tuple[str, str, str, int, str]] = [
+        ("Diplomat Ahli Pertama (Hubungan Internasional)", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Hubungan Internasional", 30, "umum"),
+        ("Diplomat Ahli Pertama (Hubungan Internasional - Putra/Putri Papua)", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Hubungan Internasional", 6, "putra_putri_daerah"),
+        ("Diplomat Ahli Pertama (Hukum)", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Hukum / S-1 Hukum Bisnis / S-1 Hukum Internasional", 32, "umum"),
+        ("Diplomat Ahli Pertama (Ekonomi)", "Ditjen Asia Pasifik, Amerika Eropa, Multilateral, Ekonomi & BSKLN", "S-1 Ekonomi / S-1 Ekonomi Pembangunan / S-1 Manajemen Bisnis Internasional / S-1 Ekonomi Sumber Daya / S-1 Perdagangan Internasional", 26, "umum"),
+        ("Diplomat Ahli Pertama (Komunikasi & Bahasa Inggris)", "Ditjen Amerika Eropa & Ditjen Informasi dan Diplomasi Publik", "S-1 Hubungan Masyarakat / S-1 Manajemen Komunikasi / S-1 Komunikasi / S-1 Jurnalistik / S-1 Sastra Inggris / S-1 Bahasa Inggris", 7, "umum"),
+        ("Diplomat Ahli Pertama (Ilmu Politik & Administrasi)", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Ilmu Politik / S-1 Administrasi Publik / S-1 Manajemen dan Kebijakan Publik / S-1 Kesejahteraan Sosial / S-1 Ilmu Pemerintahan", 10, "umum"),
+        ("Diplomat Ahli Pertama (Bahasa Mandarin)", "Direktorat Jenderal Asia Pasifik dan Afrika", "S-1 Bahasa Mandarin dan Kebudayaan Tiongkok / S-1 Bahasa Mandarin", 2, "umum"),
+        ("Diplomat Ahli Pertama (Bahasa Rusia)", "Direktorat Jenderal Amerika dan Eropa", "S-1 Sastra Rusia / S-1 Bahasa Rusia", 2, "umum"),
+        ("Diplomat Ahli Pertama (Bahasa Arab)", "Direktorat Jenderal Asia Pasifik dan Afrika", "S-1 Sastra Arab / S-1 Bahasa Arab / S-1 Bahasa dan Kebudayaan Arab", 3, "umum"),
+        ("Diplomat Ahli Pertama (Bahasa Prancis)", "Direktorat Jenderal Amerika dan Eropa", "S-1 Sastra Prancis / S-1 Bahasa Prancis / S-1 Bahasa dan Kebudayaan Prancis", 2, "umum"),
+        ("Penata Kanselerai Ahli Pertama", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Manajemen / S-1 Akuntansi / S-1 Ekonomi / S-1 Administrasi Bisnis / S-1 Administrasi Niaga / S-1 Administrasi Fiskal / S-1 Administrasi Perpajakan / S-1 Administrasi Publik / S-1 Administrasi Negara", 40, "umum"),
+        ("Pranata Informasi Diplomatik Ahli Pertama", "Sekretariat Jenderal", "S-1 Ilmu Komputer / S-1 Teknik Komputer / S-1 Teknik Informatika / S-1 Sistem Informasi / S-1 Rekayasa Perangkat Lunak / S-1 Ilmu Statistik / S-1 Matematika", 40, "umum"),
+        ("Auditor Ahli Pertama", "Inspektorat Jenderal", "S-1 Akuntansi / S-1 Manajemen / S-1 Administrasi Bisnis", 16, "umum"),
+        ("Analis Sumber Daya Manusia Aparatur Ahli Pertama", "Sekretariat Jenderal, Multilateral, Ekonomi & Inspektorat Jenderal", "S-1 Administrasi Publik / S-1 Manajemen / S-1 Ilmu Pemerintahan / S-1 Ilmu Administrasi Negara", 10, "umum"),
+        ("Perencana Ahli Pertama", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "S-1 Ilmu Administrasi Negara / S-1 Administrasi Publik / S-1 Manajemen / S-1 Ilmu Pemerintahan / S-1 Statistika", 10, "umum"),
+        ("Arsiparis Ahli Pertama", "Sekretariat Jenderal, Ditjen HPI & Ditjen Ekonomi", "S-1 Kearsipan / D-IV Kearsipan / D-IV Pengelolaan Arsip dan Rekaman Informasi / D-IV Kearsipan Digital / D-IV Perpustakaan dan Sains Informasi", 5, "umum"),
+        ("Analis Pengembangan Kompetensi ASN Ahli Pertama", "Sekretariat Jenderal", "S-1 Manajemen / S-1 Psikologi / S-1 Teknologi Pendidikan", 8, "umum"),
+        ("Pengelola Pengadaan Barang/Jasa Ahli Pertama", "Sekretariat Jenderal", "S-1 Akuntansi / S-1 Manajemen / S-1 Administrasi Bisnis / S-1 Administrasi Publik / S-1 Administrasi Negara", 5, "umum"),
+        ("Perancang Peraturan Perundang-Undangan Ahli Pertama", "Sekretariat Jenderal", "S-1 Hukum", 2, "umum"),
+        ("Dokter Ahli Pertama", "Sekretariat Jenderal", "Profesi Dokter", 2, "umum"),
+        ("Terapis Gigi dan Mulut Ahli Pertama", "Sekretariat Jenderal", "D-IV Terapis Gigi dan Mulut / D-IV Keperawatan Gigi / D-IV Kesehatan Gigi / D-IV Terapi Gigi", 1, "umum"),
+        ("Asisten Apoteker Terampil", "Sekretariat Jenderal", "D-III Farmasi", 1, "umum"),
+        ("Pengolah Data dan Informasi", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "D-III Akuntansi / D-III Manajemen / D-III Administrasi Perkantoran / D-III Kearsipan", 19, "umum"),
+        ("Pengolah Data dan Informasi (Penyandang Disabilitas)", "Sekretariat Jenderal & Unit Eselon I Kemenlu", "D-III Akuntansi / D-III Manajemen / D-III Administrasi Perkantoran / D-III Kearsipan", 6, "disabilitas"),
+    ]
+    return [
+        {
+            "instansi": instansi,
+            "jabatan": jab,
+            "unit_kerja": unit,
+            "lokasi_raw": "DKI Jakarta",
+            "qual": qual,
+            "kuota": kuota,
+            "jenis_formasi": jenis,
+            "file_id": file_id,
+        }
+        for jab, unit, qual, kuota, jenis in entries
+    ]
+
+
 def parse_generic_summary_instansi(
     txt: str, instansi: str, file_id: str, max_rows: int = 300
 ) -> list[dict[str, Any]]:
@@ -906,6 +949,12 @@ def main() -> int:
 
     for folder, files in sorted(by_inst.items()):
         instansi = clean_instansi_name(folder)
+        if "Luar Negeri" in instansi:
+            rows = parse_kemenlu_verified(instansi, files[0]["file_id"] if files else "")
+            stats[instansi] = len(rows)
+            extracted_raw.extend(rows)
+            continue
+
         # Pick largest text file for this instansi
         best_file = None
         best_size = 0
@@ -1023,7 +1072,7 @@ def main() -> int:
         "meta": {
             "dataset_kind": "public_scrape",
             "sumber_catatan": (
-                "Diekstrak dari dokumen pengumuman resmi CPNS 2026 (20 instansi). "
+                "Diekstrak dari dokumen pengumuman resmi CPNS 2026 (21 instansi). "
                 "Jumlah pelamar/submit belum tersedia di pengumuman sehingga rasio peluang memakai estimasi fallback sampai data pelamar dirilis BKN."
             ),
             "updated_at": ts,
