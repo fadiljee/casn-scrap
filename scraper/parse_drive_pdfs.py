@@ -853,6 +853,87 @@ def parse_kemenkes_perubahan(files: list[dict[str, Any]], instansi: str) -> list
     return rows
 
 
+def parse_kemenkes_portal(instansi: str) -> list[dict[str, Any]]:
+    """Extracts full Kemenkes CPNS 2026 formations from cached casn.kemkes.go.id HTML tables (12,612 total quota)."""
+    portals_dir = CACHE_DIR / "portals"
+    rows: list[dict[str, Any]] = []
+    for fname in ("kemenkes_teknis.html", "kemenkes_nakes.html"):
+        fpath = portals_dir / fname
+        if not fpath.exists():
+            continue
+        html_text = fpath.read_text(encoding="utf-8", errors="replace")
+        for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", html_text, re.I)[1:]:
+            cells = [
+                re.sub(r"<[^>]+>|\s+", " ", c).strip()
+                for c in re.findall(r"<td[^>]*>([\s\S]*?)</td>", tr, re.I)
+            ]
+            if len(cells) < 4:
+                continue
+            jab, qual, kuota_raw, unit = cells[0], cells[1], cells[2], cells[3]
+            kuota_digits = re.sub(r"\D", "", kuota_raw)
+            kuota = int(kuota_digits) if kuota_digits else 1
+            if not jab or kuota <= 0:
+                continue
+            # Use the tail segment of SATUAN KERJA (often Puskesmas/RS + Kab/Kota) for province detection
+            unit_clean = re.sub(r"\s*\|\s*", " - ", unit)
+            rows.append(
+                {
+                    "instansi": instansi,
+                    "jabatan": jab,
+                    "unit_kerja": unit_clean,
+                    "lokasi_raw": unit_clean,
+                    "qual": qual.replace("|", "/"),
+                    "kuota": kuota,
+                    "jenis_formasi": "umum",
+                    "file_id": "",
+                }
+            )
+    return rows
+
+
+def parse_kementan_portal(instansi: str) -> list[dict[str, Any]]:
+    """Extracts full Kementan CPNS 2026 formations from cached casn.pertanian.go.id JSON (2,364 total quota)."""
+    fpath = CACHE_DIR / "portals" / "kementan_cpns.json"
+    if not fpath.exists():
+        return []
+    raw_items = json.loads(fpath.read_text(encoding="utf-8"))
+    jenis_map = {
+        "UMUM": "umum",
+        "DISABILITAS": "disabilitas",
+        "CUMLAUDE": "cumlaude",
+        "PAPUA": "putra_putri_daerah",
+        "DIASPORA": "diaspora",
+    }
+    rows: list[dict[str, Any]] = []
+    for item in raw_items:
+        jab = str(item.get("jabatan") or "").strip()
+        kuota = int(item.get("kuota") or 1)
+        if not jab or kuota <= 0:
+            continue
+        unit = str(item.get("unit") or instansi).strip()
+        induk = item.get("induk") or []
+        unit_full = f"{unit} ({induk[0]})" if induk else unit
+        gaji = item.get("gaji") or {}
+        gaji_min = round(float(gaji["min"]) / 1_000_000, 2) if gaji.get("min") else None
+        gaji_max = round(float(gaji["maks"]) / 1_000_000, 2) if gaji.get("maks") else None
+        jenis = jenis_map.get(str(item.get("jenis") or "UMUM").upper(), "umum")
+        rows.append(
+            {
+                "instansi": instansi,
+                "jabatan": jab,
+                "unit_kerja": unit_full,
+                "lokasi_raw": unit_full,
+                "qual": str(item.get("kualifikasi") or ""),
+                "kuota": kuota,
+                "jenis_formasi": jenis,
+                "gaji_min_juta": gaji_min,
+                "gaji_max_juta": gaji_max,
+                "file_id": "",
+            }
+        )
+    return rows
+
+
 def parse_kemenlu_verified(instansi: str, file_id: str) -> list[dict[str, Any]]:
     """Verified extraction from scanned Kemenlu CPNS 2026 announcement (pages 2-9, 285 total quota)."""
     entries: list[tuple[str, str, str, int, str]] = [
@@ -955,6 +1036,20 @@ def main() -> int:
             extracted_raw.extend(rows)
             continue
 
+        if "Pertanian" in instansi:
+            rows = parse_kementan_portal(instansi)
+            stats[instansi] = len(rows)
+            extracted_raw.extend(rows)
+            continue
+
+        if "Kesehatan" in instansi:
+            rows = parse_kemenkes_portal(instansi)
+            if not rows:
+                rows = parse_kemenkes_perubahan(files, instansi)
+            stats[instansi] = len(rows)
+            extracted_raw.extend(rows)
+            continue
+
         # Pick largest text file for this instansi
         best_file = None
         best_size = 0
@@ -1028,8 +1123,8 @@ def main() -> int:
                 kuota=max(1, int(r["kuota"])),
                 pelamar=None,
                 submit=None,
-                gaji_min_juta=None,
-                gaji_max_juta=None,
+                gaji_min_juta=r.get("gaji_min_juta"),
+                gaji_max_juta=r.get("gaji_max_juta"),
                 tenggat_tutup=TENGGAT_RESMI_2026,
                 updated_at=ts,
             )
@@ -1068,11 +1163,12 @@ def main() -> int:
     for old in shards_dir.glob("*.json"):
         old.unlink()
 
+    active_instansi_count = len([k for k, v in stats.items() if v > 0])
     index_payload = {
         "meta": {
             "dataset_kind": "public_scrape",
             "sumber_catatan": (
-                "Diekstrak dari dokumen pengumuman resmi CPNS 2026 (21 instansi). "
+                f"Diekstrak dari dokumen pengumuman dan portal resmi CPNS 2026 ({active_instansi_count} instansi). "
                 "Jumlah pelamar/submit belum tersedia di pengumuman sehingga rasio peluang memakai estimasi fallback sampai data pelamar dirilis BKN."
             ),
             "updated_at": ts,
