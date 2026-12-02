@@ -923,9 +923,9 @@ def main() -> int:
         fid = best_file["file_id"]
 
         if "Agama" in instansi or "Kehutanan" in instansi:
-            rows = parse_kemenag_or_kemenhut(txt, instansi, fid, max_rows=350)
+            rows = parse_kemenag_or_kemenhut(txt, instansi, fid, max_rows=100000)
         elif "Badan Pusat Statistik" in instansi:
-            rows = parse_bps(txt, instansi, fid, max_rows=350)
+            rows = parse_bps(txt, instansi, fid, max_rows=100000)
         elif "Pengawasan Keuangan dan Pembangunan" in instansi:
             rows = parse_bpkp(txt, instansi, fid)
         elif "Siber dan Sandi Negara" in instansi:
@@ -937,13 +937,13 @@ def main() -> int:
         elif "Kementerian Hukum" in instansi or "Hak Asasi Manusia" in instansi:
             rows = parse_kemenkum_or_ham(txt, instansi, fid)
             if not rows:
-                rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=200)
+                rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=100000)
         elif "BKKBN" in instansi or "Kependudukan" in instansi:
             rows = parse_bkkbn(files, instansi)
         elif "Kesehatan" in instansi:
             rows = parse_kemenkes_perubahan(files, instansi)
         else:
-            rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=200)
+            rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=100000)
 
         stats[instansi] = len(rows)
         extracted_raw.extend(rows)
@@ -1034,19 +1034,19 @@ def main() -> int:
         "items": index_items,
     }
     (OUTPUT_DATA_DIR / "index.json").write_text(
-        json.dumps(index_payload, ensure_ascii=False, indent=2),
+        json.dumps(index_payload, ensure_ascii=False, separators=(",", ":")),
         encoding="utf-8",
     )
     for slug, details in shards.items():
         (shards_dir / f"{slug}.json").write_text(
-            json.dumps({"instansi_slug": slug, "updated_at": ts, "details": details}, ensure_ascii=False, indent=2),
+            json.dumps({"instansi_slug": slug, "updated_at": ts, "details": details}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
     (history_dir / f"{snapshot_date}.json").write_text(
         json.dumps(
             {"tanggal": snapshot_date, "updated_at": ts, "dataset_kind": "public_scrape", "records": history_records},
             ensure_ascii=False,
-            indent=2,
+            separators=(",", ":"),
         ),
         encoding="utf-8",
     )

@@ -40,7 +40,8 @@ export type WorkerResponse =
 self.onmessage = (event: MessageEvent<WorkerRequest>) => {
   const msg = event.data;
   if (msg.type === "evaluate_all") {
-    const bulkIterations = msg.formasiList.length > 200 ? 400 : undefined;
+    const bulkIterations =
+      msg.formasiList.length > 2500 ? 120 : msg.formasiList.length > 200 ? 400 : undefined;
     const raw: EvaluatedFormasi[] = msg.formasiList.map((formasi) => {
       const filter = evaluateHardFilter(msg.profile, formasi, msg.prodiMap, msg.modelParams);
       const preferensiScore = computePreferenceScore(
