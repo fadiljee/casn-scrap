@@ -17,6 +17,7 @@ import type {
   UserProfile,
 } from "../engine/types";
 import { CapsuleScoreChart } from "./CapsuleScoreChart";
+import { FilterSelect } from "./FilterSelect";
 import { ConfidenceDots, OpportunityMeter, StatusBadge } from "./OpportunityMeter";
 
 interface ResultsViewProps {
@@ -264,101 +265,65 @@ export function ResultsView({
         />
       </div>
 
-      <div>
-        <label htmlFor={`${idPrefix}-jenjang`} className="block text-sm font-semibold">
-          Jenjang pendidikan
-        </label>
-        <select
-          id={`${idPrefix}-jenjang`}
-          className="field-input mt-1.5"
-          value={profile.jenjang}
-          onChange={(e) => updateProfile("jenjang", e.target.value as Jenjang | "")}
-        >
-          <option value="">Semua jenjang</option>
-          {JENJANG_OPTIONS.map((j) => (
-            <option key={j} value={j}>
-              {j}
-            </option>
-          ))}
-        </select>
-      </div>
+      <FilterSelect
+        id={`${idPrefix}-jenjang`}
+        label="Jenjang pendidikan"
+        value={profile.jenjang}
+        emptyOptionLabel="Semua jenjang"
+        options={JENJANG_OPTIONS.map((j) => ({ value: j, label: j }))}
+        onChange={(v) => updateProfile("jenjang", v as Jenjang | "")}
+      />
 
-      <div>
-        <label htmlFor={`${idPrefix}-prodi`} className="block text-sm font-semibold">
-          Program studi / jurusan
-        </label>
-        <input
-          id={`${idPrefix}-prodi`}
-          list="prodi-filter-catalog"
-          className="field-input mt-1.5"
-          placeholder="Ketik jurusan (kosong = semua)"
-          value={profile.prodi}
-          onChange={(e) => updateProfile("prodi", e.target.value)}
-        />
-      </div>
+      <FilterSelect
+        id={`${idPrefix}-prodi`}
+        label="Program studi / jurusan"
+        value={profile.prodi}
+        placeholder="Ketik jurusan (kosong = semua)"
+        allowFreeText
+        options={prodiCatalog.map((p) => ({ value: p, label: p }))}
+        onChange={(v) => updateProfile("prodi", v)}
+      />
 
-      <div>
-        <label htmlFor={`${idPrefix}-domisili`} className="block text-sm font-semibold">
-          Domisili / KTP kamu
-        </label>
-        <select
-          id={`${idPrefix}-domisili`}
-          className="field-input mt-1.5"
-          value={profile.domisiliProvinsi}
-          onChange={(e) => updateProfile("domisiliProvinsi", e.target.value)}
-        >
-          <option value="">Semua domisili (38 provinsi)</option>
-          {allProvinces.map((p) => (
-            <option key={p} value={p}>
-              {p}
-            </option>
-          ))}
-        </select>
-      </div>
+      <FilterSelect
+        id={`${idPrefix}-domisili`}
+        label="Domisili / KTP kamu"
+        value={profile.domisiliProvinsi}
+        searchable
+        emptyOptionLabel="Semua domisili (38 provinsi)"
+        options={allProvinces.map((p) => ({ value: p, label: p }))}
+        onChange={(v) => updateProfile("domisiliProvinsi", v)}
+      />
 
-      <div>
-        <label htmlFor={`${idPrefix}-instansi`} className="block text-sm font-semibold">
-          Instansi
-        </label>
-        <select
-          id={`${idPrefix}-instansi`}
-          className="field-input mt-1.5"
-          value={filterInstansi}
-          onChange={(e) => {
-            setFilterInstansi(e.target.value);
-            setPage(1);
-          }}
-        >
-          <option value="">Semua instansi ({instansiOptions.length})</option>
-          {instansiOptions.map((inst) => (
-            <option key={inst} value={inst}>
-              {inst}
-            </option>
-          ))}
-        </select>
-      </div>
+      <FilterSelect
+        id={`${idPrefix}-instansi`}
+        label="Instansi"
+        value={filterInstansi}
+        searchable
+        emptyOptionLabel={`Semua instansi (${instansiOptions.length})`}
+        options={instansiOptions.map((inst) => ({ value: inst, label: inst }))}
+        onChange={(v) => {
+          setFilterInstansi(v);
+          setPage(1);
+        }}
+      />
 
-      <div>
-        <label htmlFor={`${idPrefix}-jenis`} className="block text-sm font-semibold">
-          Jenis kebutuhan
-        </label>
-        <select
-          id={`${idPrefix}-jenis`}
-          className="field-input mt-1.5"
-          value={filterJenis}
-          onChange={(e) => {
-            setFilterJenis(e.target.value as "" | JenisFormasi);
-            setPage(1);
-          }}
-        >
-          <option value="">Semua jenis</option>
-          <option value="umum">Umum</option>
-          <option value="cumlaude">Cumlaude</option>
-          <option value="disabilitas">Penyandang disabilitas</option>
-          <option value="putra_putri_daerah">Putra/putri Papua & daerah</option>
-          <option value="kalimantan">Kalimantan (IKN)</option>
-        </select>
-      </div>
+      <FilterSelect
+        id={`${idPrefix}-jenis`}
+        label="Jenis kebutuhan"
+        value={filterJenis}
+        emptyOptionLabel="Semua jenis"
+        options={[
+          { value: "umum", label: "Umum" },
+          { value: "cumlaude", label: "Cumlaude" },
+          { value: "disabilitas", label: "Penyandang disabilitas" },
+          { value: "putra_putri_daerah", label: "Putra/putri Papua & daerah" },
+          { value: "kalimantan", label: "Kalimantan (IKN)" },
+        ]}
+        onChange={(v) => {
+          setFilterJenis(v as "" | JenisFormasi);
+          setPage(1);
+        }}
+      />
 
       {/* Live SKD score slider */}
       <div className="panel-inner p-3.5">
@@ -392,24 +357,14 @@ export function ResultsView({
       <details className="rounded-[14px] border border-[var(--line)] bg-[var(--white)] p-3.5">
         <summary className="text-sm font-semibold">Syarat tambahan & SKB</summary>
         <div className="mt-3 space-y-3">
-          <div>
-            <label htmlFor={`${idPrefix}-akred`} className="block text-xs font-semibold text-[var(--ink-2)]">
-              Akreditasi prodi
-            </label>
-            <select
-              id={`${idPrefix}-akred`}
-              className="field-input mt-1"
-              value={profile.akreditasi}
-              onChange={(e) => updateProfile("akreditasi", e.target.value)}
-            >
-              <option value="">Tidak difilter</option>
-              {AKREDITASI_OPTIONS.map((a) => (
-                <option key={a} value={a}>
-                  {a}
-                </option>
-              ))}
-            </select>
-          </div>
+          <FilterSelect
+            id={`${idPrefix}-akred`}
+            label="Akreditasi prodi"
+            value={profile.akreditasi}
+            emptyOptionLabel="Tidak difilter"
+            options={AKREDITASI_OPTIONS.map((a) => ({ value: a, label: a }))}
+            onChange={(v) => updateProfile("akreditasi", v)}
+          />
 
           <div>
             <label htmlFor={`${idPrefix}-ipk`} className="block text-xs font-semibold text-[var(--ink-2)]">
@@ -441,21 +396,17 @@ export function ResultsView({
             />
           </div>
 
-          <div>
-            <label htmlFor={`${idPrefix}-gender`} className="block text-xs font-semibold text-[var(--ink-2)]">
-              Jenis kelamin
-            </label>
-            <select
-              id={`${idPrefix}-gender`}
-              className="field-input mt-1"
-              value={profile.jenisKelamin}
-              onChange={(e) => updateProfile("jenisKelamin", e.target.value as "L" | "P" | "")}
-            >
-              <option value="">Tidak difilter</option>
-              <option value="L">Laki-laki</option>
-              <option value="P">Perempuan</option>
-            </select>
-          </div>
+          <FilterSelect
+            id={`${idPrefix}-gender`}
+            label="Jenis kelamin"
+            value={profile.jenisKelamin}
+            emptyOptionLabel="Tidak difilter"
+            options={[
+              { value: "L", label: "Laki-laki" },
+              { value: "P", label: "Perempuan" },
+            ]}
+            onChange={(v) => updateProfile("jenisKelamin", v as "L" | "P" | "")}
+          />
 
           <div>
             <label htmlFor={`${idPrefix}-kuota`} className="block text-xs font-semibold text-[var(--ink-2)]">
@@ -475,21 +426,17 @@ export function ResultsView({
             />
           </div>
 
-          <div>
-            <label htmlFor={`${idPrefix}-skb`} className="block text-xs font-semibold text-[var(--ink-2)]">
-              Persiapan SKB
-            </label>
-            <select
-              id={`${idPrefix}-skb`}
-              className="field-input mt-1"
-              value={profile.kekuatanSkb}
-              onChange={(e) => updateProfile("kekuatanSkb", e.target.value as KekuatanSkb)}
-            >
-              <option value="lemah">Lemah (0,6x)</option>
-              <option value="rata_rata">Rata-rata (1,0x)</option>
-              <option value="kuat">Kuat / relevan (1,5x)</option>
-            </select>
-          </div>
+          <FilterSelect
+            id={`${idPrefix}-skb`}
+            label="Persiapan SKB"
+            value={profile.kekuatanSkb}
+            options={[
+              { value: "lemah", label: "Lemah (0,6x)" },
+              { value: "rata_rata", label: "Rata-rata (1,0x)" },
+              { value: "kuat", label: "Kuat / relevan (1,5x)" },
+            ]}
+            onChange={(v) => updateProfile("kekuatanSkb", v as KekuatanSkb)}
+          />
 
           <div>
             <label htmlFor={`${idPrefix}-sert`} className="block text-xs font-semibold text-[var(--ink-2)]">
@@ -567,12 +514,6 @@ export function ResultsView({
 
   return (
     <div>
-      <datalist id="prodi-filter-catalog">
-        {prodiCatalog.map((p) => (
-          <option key={p} value={p} />
-        ))}
-      </datalist>
-
       {/* Hidden CSV file input */}
       <input
         ref={csvInputRef}
