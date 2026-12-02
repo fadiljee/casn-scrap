@@ -5,6 +5,7 @@ import { ProfileWizard } from "./components/ProfileWizard";
 import { ResultsView } from "./components/ResultsView";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { loadInitialAppData, type LoadedAppData } from "./data/loader";
+import { INDONESIA_PROVINCES } from "./data/provinces";
 import { parseFormasiCsv } from "./engine/csvImport";
 import type {
   EvaluatedFormasi,
@@ -265,8 +266,15 @@ export function App() {
   );
 
   const provinces = useMemo(() => {
-    if (!appData) return [];
-    return Array.from(new Set(appData.formasi.map((f) => f.index.lokasi_provinsi))).sort();
+    const merged = new Set<string>(INDONESIA_PROVINCES);
+    if (appData) {
+      for (const f of appData.formasi) {
+        if (f.index.lokasi_provinsi && f.index.lokasi_provinsi !== "Nasional") {
+          merged.add(f.index.lokasi_provinsi);
+        }
+      }
+    }
+    return Array.from(merged).sort((a, b) => a.localeCompare(b, "id"));
   }, [appData]);
 
   const institutions = useMemo(() => {
