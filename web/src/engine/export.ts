@@ -34,7 +34,6 @@ export function exportShortlistCsv(items: EvaluatedFormasi[]): void {
     "Keyakinan Data",
     "Tenggat Tutup",
     "URL SSCASN",
-    "URL Pengumuman",
   ];
 
   const rows = items.map((it) => {
@@ -59,7 +58,6 @@ export function exportShortlistCsv(items: EvaluatedFormasi[]): void {
       it.probability.keyakinan,
       idx.tenggat_tutup,
       det.url_sscasn,
-      det.url_pengumuman,
     ]
       .map(escapeCsv)
       .join(",");

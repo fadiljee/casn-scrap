@@ -1073,23 +1073,13 @@ export function ResultsView({
                           </div>
 
                           <div className="flex flex-wrap gap-3 text-xs font-semibold">
-                            {det.url_pengumuman && (
-                              <a
-                                href={det.url_pengumuman}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-[var(--primary-deep)] underline"
-                              >
-                                PDF pengumuman
-                              </a>
-                            )}
                             <a
                               href={det.url_sscasn}
                               target="_blank"
                               rel="noopener noreferrer"
                               className="text-[var(--primary-deep)] underline"
                             >
-                              SSCASN
+                              Buka di SSCASN
                             </a>
                           </div>
                         </div>

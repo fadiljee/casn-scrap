@@ -963,7 +963,6 @@ def main() -> int:
         prodi_kanonik, _ = normalize_prodi_list(prodi_raw, prodi_lookup)
         prov = detect_province(r["lokasi_raw"])
         formasi_id = f"{slug[:18]}-{idx_num:04d}"
-        drive_url = f"https://drive.google.com/file/d/{r['file_id']}/view"
 
         try:
             item = FormasiIndexItem(
@@ -999,11 +998,11 @@ def main() -> int:
                 domisili_wajib=[],
                 sertifikasi_wajib=[],
                 skb_tes_khusus=False,
-                syarat_khusus_text="Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+                syarat_khusus_text="Diekstrak dari dokumen pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) di portal SSCASN dan pengumuman resmi instansi.",
                 perlu_dicek_otomatis=False,
                 alasan_perlu_dicek=[],
                 url_sscasn="https://sscasn.bkn.go.id/daftar-formasi/",
-                url_pengumuman=drive_url,
+                url_pengumuman="",
                 updated_at=ts,
             )
             index_items.append(item.to_dict())
@@ -1024,8 +1023,8 @@ def main() -> int:
         "meta": {
             "dataset_kind": "public_scrape",
             "sumber_catatan": (
-                "Diekstrak dari PDF pengumuman resmi CPNS 2026 (folder Google Drive 22 instansi). "
-                "Jumlah pelamar/submit belum tersedia di PDF pengumuman sehingga rasio peluang memakai estimasi fallback sampai data pelamar dirilis BKN."
+                "Diekstrak dari dokumen pengumuman resmi CPNS 2026 (20 instansi). "
+                "Jumlah pelamar/submit belum tersedia di pengumuman sehingga rasio peluang memakai estimasi fallback sampai data pelamar dirilis BKN."
             ),
             "updated_at": ts,
             "total_formasi": len(index_items),

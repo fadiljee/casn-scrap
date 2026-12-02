@@ -298,18 +298,14 @@ export function DetailDialog({
 
           {/* Footer actions */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--line)] p-4 sm:px-6">
-            <div className="flex flex-wrap gap-2">
-              {item.formasi.detail.url_pengumuman && (
-                <a
-                  href={item.formasi.detail.url_pengumuman}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-tertiary"
-                >
-                  Baca PDF pengumuman resmi
-                </a>
-              )}
-            </div>
+            <a
+              href={item.formasi.detail.url_sscasn}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-tertiary"
+            >
+              Portal resmi SSCASN
+            </a>
             <button
               type="button"
               onClick={() => {

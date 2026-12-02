@@ -82,28 +82,16 @@ export function CompareView({
           },
           {
             label: "Tautan resmi",
-            values: items.map((it) => it.formasi.detail.url_pengumuman || it.formasi.detail.url_sscasn),
+            values: items.map((it) => it.formasi.detail.url_sscasn),
             render: (it: EvaluatedFormasi) => (
-              <div className="flex flex-col gap-1.5 text-sm">
-                <a
-                  href={it.formasi.detail.url_sscasn}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-semibold text-[var(--primary-deep)] underline"
-                >
-                  Portal SSCASN
-                </a>
-                {it.formasi.detail.url_pengumuman && (
-                  <a
-                    href={it.formasi.detail.url_pengumuman}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-semibold text-[var(--primary-deep)] underline"
-                  >
-                    PDF pengumuman resmi
-                  </a>
-                )}
-              </div>
+              <a
+                href={it.formasi.detail.url_sscasn}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-semibold text-[var(--primary-deep)] underline"
+              >
+                Portal SSCASN
+              </a>
             ),
           },
         ]
