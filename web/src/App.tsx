@@ -14,6 +14,7 @@ import type {
 import type { WorkerRequest, WorkerResponse } from "./engine/worker";
 
 type RouteView = "jelajah" | "bandingkan";
+type SectionId = "beranda" | "jelajah" | "cara-kerja" | "tanya-jawab";
 
 const STORAGE_KEY = "cpns-matcher-filters-v2";
 
@@ -49,6 +50,7 @@ function readRouteFromHash(): RouteView {
 
 export function App() {
   const [route, setRoute] = useState<RouteView>(() => readRouteFromHash());
+  const [activeSection, setActiveSection] = useState<SectionId>("beranda");
   const [appData, setAppData] = useState<LoadedAppData | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [loadingData, setLoadingData] = useState(true);
@@ -97,18 +99,44 @@ export function App() {
     toastTimerRef.current = window.setTimeout(() => setToast(null), 3000);
   }, []);
 
-  const navigate = useCallback((next: RouteView, sectionId?: string) => {
+  const navigate = useCallback((next: RouteView, sectionId?: SectionId) => {
     setMobileMenuOpen(false);
     window.location.hash = next === "jelajah" ? "#/" : `#/${next}`;
     setRoute(next);
     if (sectionId) {
+      setActiveSection(sectionId);
       window.setTimeout(() => {
         document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 40);
     } else {
+      if (next === "jelajah") setActiveSection("beranda");
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }, []);
+
+  // Scrollspy to sync active navbar pill while scrolling on the landing/explorer page.
+  useEffect(() => {
+    if (route !== "jelajah" || !appData) return;
+    const ids: SectionId[] = ["beranda", "jelajah", "cara-kerja", "tanya-jawab"];
+    const elements = ids
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => Boolean(el));
+    if (elements.length === 0) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible[0]?.target?.id) {
+          setActiveSection(visible[0].target.id as SectionId);
+        }
+      },
+      { rootMargin: "-20% 0px -60% 0px", threshold: [0, 0.2, 0.5] }
+    );
+    for (const el of elements) observer.observe(el);
+    return () => observer.disconnect();
+  }, [route, appData]);
 
   useEffect(() => {
     const onHash = () => setRoute(readRouteFromHash());
@@ -305,52 +333,31 @@ export function App() {
               aria-label="Navigasi utama"
               className="hidden items-center justify-self-center gap-1 rounded-full bg-[var(--surface)] p-1 md:flex"
             >
-              <a
-                href="#/"
-                aria-current={route === "jelajah" ? "page" : undefined}
-                onClick={(e) => {
-                  e.preventDefault();
-                  navigate("jelajah", "beranda");
-                }}
-                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap no-underline transition-colors"
-                style={{
-                  background: route === "jelajah" ? "var(--white)" : "transparent",
-                  color: route === "jelajah" ? "var(--ink)" : "var(--ink-2)",
-                  border: route === "jelajah" ? "1px solid var(--line)" : "1px solid transparent",
-                }}
-              >
-                Beranda
-              </a>
-              <a
-                href="#jelajah"
-                onClick={(e) => {
-                  e.preventDefault();
-                  navigate("jelajah", "jelajah");
-                }}
-                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
-              >
-                Formasi
-              </a>
-              <a
-                href="#cara-kerja"
-                onClick={(e) => {
-                  e.preventDefault();
-                  navigate("jelajah", "cara-kerja");
-                }}
-                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
-              >
-                Cara kerja
-              </a>
-              <a
-                href="#tanya-jawab"
-                onClick={(e) => {
-                  e.preventDefault();
-                  navigate("jelajah", "tanya-jawab");
-                }}
-                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
-              >
-                Tanya jawab
-              </a>
+              {(
+                [
+                  ["beranda", "Beranda", "#/"],
+                  ["jelajah", "Formasi", "#jelajah"],
+                  ["cara-kerja", "Cara kerja", "#cara-kerja"],
+                  ["tanya-jawab", "Tanya jawab", "#tanya-jawab"],
+                ] as const
+              ).map(([secId, label, href]) => {
+                const isActive = route === "jelajah" && activeSection === secId;
+                return (
+                  <a
+                    key={secId}
+                    href={href}
+                    data-active={isActive ? "true" : "false"}
+                    aria-current={isActive ? "page" : undefined}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigate("jelajah", secId);
+                    }}
+                    className="nav-pill-item"
+                  >
+                    {label}
+                  </a>
+                );
+              })}
             </nav>
 
             <div className="flex shrink-0 items-center justify-self-end gap-2">

@@ -212,6 +212,34 @@
     will-change: transform;
   }
 
+  .nav-pill-item {
+    display: inline-flex;
+    align-items: center;
+    height: 36px;
+    padding: 0 0.9rem;
+    border-radius: var(--radius-pill);
+    border: 1px solid transparent;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    color: var(--ink-2);
+    background: transparent;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  .nav-pill-item:hover {
+    color: var(--ink);
+    background: var(--sky-100);
+  }
+
+  .nav-pill-item[data-active="true"] {
+    color: var(--ink);
+    background: var(--white);
+    border-color: var(--line);
+    box-shadow: 0 2px 6px rgba(18, 26, 43, 0.08);
+  }
+
   /* Cards */
   .card-elevated {
     background: var(--white);
