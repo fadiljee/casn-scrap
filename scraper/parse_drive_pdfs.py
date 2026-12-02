@@ -739,9 +739,9 @@ def parse_bkkbn(files: list[dict[str, Any]], instansi: str) -> list[dict[str, An
         tp = TXT_DIR / f"{f['file_id']}.txt"
         if not tp.exists():
             continue
-        if "Lampiran I " in f["name"] or "Lampiran I-" in f["name"]:
+        if "Lampiran I -" in f["name"] or "Lampiran I " in f["name"]:
             l1_txt = tp.read_text(encoding="utf-8", errors="replace")
-        elif "Lampiran II" in f["name"]:
+        elif "Lampiran II -" in f["name"] or "Lampiran II " in f["name"]:
             l2_txt = tp.read_text(encoding="utf-8", errors="replace")
             l2_fid = f["file_id"]
     if not l2_txt:

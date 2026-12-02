@@ -1,9 +1,9 @@
 {
   "instansi_slug": "badan-siber-dan-sandi-negara",
-  "updated_at": "2026-12-02T03:09:19+00:00",
+  "updated_at": "2026-12-02T03:10:05+00:00",
   "details": [
     {
-      "id": "badan-siber-dan-sa-2123",
+      "id": "badan-siber-dan-sa-2259",
       "instansi": "Badan Siber dan Sandi Negara",
       "instansi_slug": "badan-siber-dan-sandi-negara",
       "prodi_mentah": [
@@ -43,7 +43,7 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1A6Lt-c7pj_1l2nuHsa2oWAPH6G9GXB6Q/view",
-      "updated_at": "2026-12-02T03:09:19+00:00"
+      "updated_at": "2026-12-02T03:10:05+00:00"
     }
   ]
 }

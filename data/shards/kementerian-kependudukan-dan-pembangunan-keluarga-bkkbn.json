@@ -1,0 +1,3479 @@
+{
+  "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+  "updated_at": "2026-12-02T03:10:05+00:00",
+  "details": [
+    {
+      "id": "kementerian-kepend-2002",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "PSIKOLOGI",
+        "PENDIDIKAN ILMU SOSIAL"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "PSIKOLOGI",
+        "PENDIDIKAN ILMU SOSIAL"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2003",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2004",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "AKUNTANSI SEKTOR PUBLIK",
+        "SISTEM INFORMASI",
+        "TEKNIK INFORMATIKA"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Sistem Informasi",
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2005",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2006",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2007",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2008",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2009",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2010",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2011",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2012",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2013",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2014",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2015",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2016",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2017",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2018",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2019",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2020",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2021",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2022",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2023",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2024",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2025",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2026",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2027",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2028",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2029",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2030",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2031",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2032",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2033",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2034",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2035",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2036",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2037",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2038",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2039",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2040",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2041",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2042",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2043",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2044",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2045",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2046",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2047",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2048",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2049",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2050",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2051",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2052",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2053",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2054",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2055",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2056",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2057",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2058",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2059",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2060",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2061",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2062",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2063",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2064",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2065",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2066",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2067",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2068",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2069",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2070",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2071",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2072",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2073",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2074",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2075",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2076",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2077",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2078",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2079",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "ILMU INFORMASI DAN PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN DAN INFORMASI ISLAM",
+        "KEARSIPAN",
+        "PERPUSTAKAAN DAN"
+      ],
+      "prodi_kanonik": [
+        "ILMU INFORMASI DAN PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN DAN INFORMASI ISLAM",
+        "KEARSIPAN",
+        "PERPUSTAKAAN DAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2080",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2081",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2082",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2083",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2084",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2085",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2086",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2087",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2088",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2089",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2090",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2091",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2092",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2093",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2094",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2095",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2096",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2097",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2098",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2099",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2100",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2101",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2102",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2103",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2104",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2105",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2106",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2107",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2108",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2109",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2110",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "ILMU INFORMASI DAN PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN DAN INFORMASI ISLAM",
+        "KEARSIPAN",
+        "PERPUSTAKAAN DAN"
+      ],
+      "prodi_kanonik": [
+        "ILMU INFORMASI DAN PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN",
+        "ILMU PERPUSTAKAAN DAN INFORMASI ISLAM",
+        "KEARSIPAN",
+        "PERPUSTAKAAN DAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2111",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2112",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2113",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2114",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2115",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2116",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2117",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2118",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2119",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2120",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2121",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2122",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2123",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2124",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2125",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "prodi_kanonik": [
+        "KEARSIPAN",
+        "KESEKRETARIATAN",
+        "PERPUSTAKAAN",
+        "SEKRETARIS",
+        "TEKNISI PERPUSTAKAAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2126",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2127",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2128",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2129",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2130",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2131",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2132",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2133",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2134",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2135",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2136",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    },
+    {
+      "id": "kementerian-kepend-2137",
+      "instansi": "Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN",
+      "instansi_slug": "kementerian-kependudukan-dan-pembangunan-keluarga-bkkbn",
+      "prodi_mentah": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Lampiran I BKKBN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/13-vxCvVn_M6cW-Leornvmn67uIYbhp7h/view",
+      "updated_at": "2026-12-02T03:10:05+00:00"
+    }
+  ]
+}
