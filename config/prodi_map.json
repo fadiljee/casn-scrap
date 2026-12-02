@@ -1,71 +1,481 @@
 {
-  "versi": "0.1.0",
-  "sumber_regulasi": "Kamus normalisasi prodi CPNS Matcher berdasarkan nomenklatur PDDikti dan pengumuman instansi CPNS",
+  "versi": "0.2.0",
+  "sumber_regulasi": "Kamus normalisasi prodi CPNS Matcher berdasarkan nomenklatur PDDikti, SSCASN BKN, dan pengumuman instansi CPNS",
   "berlaku_dari": "2026-12-02",
   "entries": [
     {
       "kanonik": "Akuntansi",
-      "sinonim": ["S1 Akuntansi", "D4 Akuntansi", "D3 Akuntansi", "Akuntansi Sektor Publik", "Ilmu Akuntansi"],
+      "sinonim": ["S1 Akuntansi", "D4 Akuntansi", "D3 Akuntansi", "Akuntansi Sektor Publik", "Ilmu Akuntansi", "Akuntansi Keuangan Publik", "Akuntansi Perpajakan"],
       "serumpun": ["Ekonomi Akuntansi", "Perpajakan", "Keuangan Publik"]
     },
     {
       "kanonik": "Teknik Informatika",
-      "sinonim": ["Informatika", "Ilmu Komputer", "Teknik Komputer", "Rekayasa Perangkat Lunak", "S1 Teknik Informatika", "S1 Ilmu Komputer"],
-      "serumpun": ["Sistem Informasi", "Teknologi Informasi", "Sains Data", "Manajemen Informatika"]
+      "sinonim": ["Informatika", "Ilmu Komputer", "Teknik Komputer", "Rekayasa Perangkat Lunak", "S1 Teknik Informatika", "S1 Ilmu Komputer", "Pendidikan Teknik Informatika", "Rekayasa Sistem Komputer"],
+      "serumpun": ["Sistem Informasi", "Teknologi Informasi", "Sains Data", "Manajemen Informatika", "Keamanan Siber"]
     },
     {
       "kanonik": "Sistem Informasi",
-      "sinonim": ["S1 Sistem Informasi", "Manajemen Informatika", "Sistem Informasi Manajemen"],
-      "serumpun": ["Teknik Informatika", "Ilmu Komputer", "Teknologi Informasi"]
+      "sinonim": ["S1 Sistem Informasi", "Manajemen Informatika", "Sistem Informasi Manajemen", "Sistem Informasi Akuntansi", "Komputerisasi Akuntansi"],
+      "serumpun": ["Teknik Informatika", "Ilmu Komputer", "Teknologi Informasi", "Sains Data"]
+    },
+    {
+      "kanonik": "Teknologi Informasi",
+      "sinonim": ["S1 Teknologi Informasi", "D4 Teknologi Informasi", "D3 Teknologi Informasi", "Teknologi Rekayasa Perangkat Lunak", "Teknologi Rekayasa Komputer", "Teknik Komputer dan Jaringan"],
+      "serumpun": ["Teknik Informatika", "Sistem Informasi", "Ilmu Komputer", "Keamanan Siber"]
+    },
+    {
+      "kanonik": "Sains Data",
+      "sinonim": ["Data Science", "Teknologi Sains Data", "Sains Data Terapan", "Kecerdasan Buatan", "Rekayasa Kecerdasan Artifisial"],
+      "serumpun": ["Statistika", "Matematika", "Teknik Informatika", "Sistem Informasi"]
+    },
+    {
+      "kanonik": "Keamanan Siber",
+      "sinonim": ["Rekayasa Keamanan Siber", "Kriptografi", "Rekayasa Kriptografi", "Keamanan Informasi", "Cyber Security"],
+      "serumpun": ["Teknik Informatika", "Teknologi Informasi", "Teknik Elektro"]
     },
     {
       "kanonik": "Ilmu Hukum",
-      "sinonim": ["Hukum", "S1 Hukum", "S1 Ilmu Hukum", "Hukum Tata Negara", "Hukum Administrasi Negara"],
-      "serumpun": ["Hukum Ekonomi Syariah", "Hukum Pidana"]
+      "sinonim": ["Hukum", "S1 Hukum", "S1 Ilmu Hukum", "Hukum Tata Negara", "Hukum Administrasi Negara", "Hukum Pidana", "Hukum Perdata", "Hukum Bisnis", "Hukum Internasional"],
+      "serumpun": ["Hukum Ekonomi Syariah", "Hukum Keluarga Islam", "Kriminologi"]
+    },
+    {
+      "kanonik": "Hukum Syariah",
+      "sinonim": ["Hukum Ekonomi Syariah", "Hukum Keluarga Islam", "Ahwal Al-Syakhshiyah", "Muamalah", "Siyasah", "Jinayah", "Perbandingan Mazhab", "Ilmu Syariah"],
+      "serumpun": ["Ilmu Hukum", "Ekonomi Syariah"]
     },
     {
       "kanonik": "Administrasi Publik",
-      "sinonim": ["Ilmu Administrasi Negara", "Administrasi Negara", "Ilmu Administrasi Publik", "Manajemen Kebijakan Publik"],
-      "serumpun": ["Ilmu Pemerintahan", "Kebijakan Publik", "Manajemen"]
+      "sinonim": ["Ilmu Administrasi Negara", "Administrasi Negara", "Ilmu Administrasi Publik", "Manajemen Kebijakan Publik", "Kebijakan Publik", "Administrasi Pembangunan Negara"],
+      "serumpun": ["Ilmu Pemerintahan", "Manajemen", "Administrasi Bisnis"]
+    },
+    {
+      "kanonik": "Administrasi Bisnis",
+      "sinonim": ["Ilmu Administrasi Bisnis", "Administrasi Niaga", "Ilmu Administrasi Niaga", "Administrasi Perkantoran", "Manajemen Perkantoran", "Kesekretariatan"],
+      "serumpun": ["Manajemen", "Administrasi Publik", "Bisnis Digital"]
     },
     {
       "kanonik": "Manajemen",
-      "sinonim": ["S1 Manajemen", "Ilmu Manajemen", "Manajemen Bisnis", "Manajemen Keuangan", "Manajemen SDM"],
-      "serumpun": ["Administrasi Bisnis", "Ekonomi Pembangunan", "Administrasi Publik"]
+      "sinonim": ["S1 Manajemen", "Ilmu Manajemen", "Manajemen Bisnis", "Manajemen Keuangan", "Manajemen SDM", "Manajemen Sumber Daya Manusia", "Manajemen Pemasaran", "Manajemen Operasional", "Manajemen Aset"],
+      "serumpun": ["Administrasi Bisnis", "Ekonomi Pembangunan", "Administrasi Publik", "Kewirausahaan"]
+    },
+    {
+      "kanonik": "Perpajakan",
+      "sinonim": ["Administrasi Perpajakan", "Ilmu Perpajakan", "Manajemen Perpajakan", "D3 Perpajakan", "D4 Perpajakan"],
+      "serumpun": ["Akuntansi", "Keuangan dan Perbankan", "Administrasi Publik"]
+    },
+    {
+      "kanonik": "Keuangan dan Perbankan",
+      "sinonim": ["Perbankan", "Keuangan", "Perbankan Syariah", "Keuangan Publik", "Kebendaharaan Negara", "Manajemen Keuangan Negara", "Asuransi dan Aktuaria"],
+      "serumpun": ["Akuntansi", "Manajemen", "Ekonomi Pembangunan", "Ekonomi Syariah"]
+    },
+    {
+      "kanonik": "Ekonomi Syariah",
+      "sinonim": ["Ekonomi Islam", "Ilmu Ekonomi Islam", "Manajemen Keuangan Syariah", "Akuntansi Syariah", "Perbankan Syariah"],
+      "serumpun": ["Ekonomi Pembangunan", "Manajemen", "Akuntansi", "Hukum Syariah"]
+    },
+    {
+      "kanonik": "Bisnis Digital",
+      "sinonim": ["Digital Business", "E-Commerce", "Kewirausahaan", "Manajemen Bisnis Telekomunikasi dan Informatika"],
+      "serumpun": ["Manajemen", "Administrasi Bisnis", "Sistem Informasi"]
     },
     {
       "kanonik": "Statistika",
-      "sinonim": ["Ilmu Statistika", "Statistika Terapan", "S1 Statistika", "D4 Statistika"],
+      "sinonim": ["Ilmu Statistika", "Statistika Terapan", "S1 Statistika", "D4 Statistika", "D3 Statistika", "Komputasi Statistik"],
       "serumpun": ["Matematika", "Sains Data", "Aktuaria"]
     },
     {
+      "kanonik": "Aktuaria",
+      "sinonim": ["Ilmu Aktuaria", "Sains Aktuaria", "Manajemen Risiko dan Aktuaria"],
+      "serumpun": ["Statistika", "Matematika", "Keuangan dan Perbankan"]
+    },
+    {
+      "kanonik": "Dokter",
+      "sinonim": ["Profesi Dokter", "Pendidikan Dokter", "Kedokteran", "Kedokteran Umum", "Dokter Umum", "Dokter Spesialis"],
+      "serumpun": ["Dokter Gigi", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Dokter Gigi",
+      "sinonim": ["Profesi Dokter Gigi", "Pendidikan Dokter Gigi", "Kedokteran Gigi", "Dokter Gigi Spesialis"],
+      "serumpun": ["Dokter", "Kesehatan Gigi"]
+    },
+    {
+      "kanonik": "Kesehatan Gigi",
+      "sinonim": ["Terapis Gigi dan Mulut", "Keperawatan Gigi", "Teknik Gigi", "D3 Kesehatan Gigi", "D4 Terapi Gigi"],
+      "serumpun": ["Dokter Gigi", "Keperawatan"]
+    },
+    {
+      "kanonik": "Farmasi",
+      "sinonim": ["Profesi Apoteker", "Apoteker", "Ilmu Farmasi", "S1 Farmasi", "D3 Farmasi", "Farmasi Klinis", "Farmasi Klinis dan Komunitas", "Analisis Farmasi dan Makanan"],
+      "serumpun": ["Kimia", "Biologi", "Kesehatan Masyarakat"]
+    },
+    {
       "kanonik": "Kesehatan Masyarakat",
-      "sinonim": ["Ilmu Kesehatan Masyarakat", "S1 Kesehatan Masyarakat", "Epidemiologi", "Promosi Kesehatan"],
+      "sinonim": ["Ilmu Kesehatan Masyarakat", "S1 Kesehatan Masyarakat", "Epidemiologi", "Promosi Kesehatan", "Keselamatan dan Kesehatan Kerja", "K3", "Biostatistika", "Administrasi dan Kebijakan Kesehatan"],
       "serumpun": ["Gizi", "Kesehatan Lingkungan", "Administrasi Rumah Sakit"]
     },
     {
       "kanonik": "Keperawatan",
-      "sinonim": ["Ilmu Keperawatan", "D3 Keperawatan", "Profesi Ners", "Ners"],
+      "sinonim": ["Ilmu Keperawatan", "D3 Keperawatan", "D4 Keperawatan", "S1 Keperawatan", "Profesi Ners", "Ners", "Keperawatan Anestesiologi"],
       "serumpun": ["Kebidanan", "Kesehatan Masyarakat"]
     },
     {
+      "kanonik": "Kebidanan",
+      "sinonim": ["D3 Kebidanan", "D4 Kebidanan", "S1 Kebidanan", "Profesi Bidan", "Bidan"],
+      "serumpun": ["Keperawatan", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Gizi",
+      "sinonim": ["Ilmu Gizi", "S1 Gizi", "D3 Gizi", "D4 Gizi", "Gizi dan Dietetika", "Nutrisi dan Pangan", "Profesi Dietisien"],
+      "serumpun": ["Kesehatan Masyarakat", "Teknologi Pangan"]
+    },
+    {
+      "kanonik": "Kesehatan Lingkungan",
+      "sinonim": ["Sanitasi", "Sanitasi Lingkungan", "D3 Sanitasi", "D4 Sanitasi Lingkungan", "S1 Kesehatan Lingkungan", "Higiene Perusahaan"],
+      "serumpun": ["Kesehatan Masyarakat", "Teknik Lingkungan"]
+    },
+    {
+      "kanonik": "Radiologi",
+      "sinonim": ["Radiodiagnostik dan Radioterapi", "Teknik Radiologi", "Teknik Radiodiagnostik dan Radioterapi", "Teknik Rontgen", "Teknologi Radiologi Pencitraan", "Radiografer"],
+      "serumpun": ["Fisika Medis", "Teknik Elektromedik"]
+    },
+    {
+      "kanonik": "Teknologi Laboratorium Medis",
+      "sinonim": ["Analis Kesehatan", "Analis Medis", "D3 Teknologi Laboratorium Medis", "D4 Teknologi Laboratorium Medis", "Teknologi Bank Darah"],
+      "serumpun": ["Biologi", "Kimia", "Farmasi"]
+    },
+    {
+      "kanonik": "Rekam Medis dan Informasi Kesehatan",
+      "sinonim": ["Rekam Medis", "Manajemen Informasi Kesehatan", "Perekam Medis", "D3 Rekam Medis", "D4 Manajemen Informasi Kesehatan"],
+      "serumpun": ["Administrasi Rumah Sakit", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Fisioterapi",
+      "sinonim": ["D3 Fisioterapi", "D4 Fisioterapi", "S1 Fisioterapi", "Profesi Fisioterapis", "Okupasi Terapi", "Terapi Wicara", "Ortotik Prostetik"],
+      "serumpun": ["Keperawatan", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Teknik Elektromedik",
+      "sinonim": ["Teknologi Rekayasa Elektromedis", "D3 Teknik Elektromedik", "D4 Teknologi Rekayasa Elektromedis", "Teknik Biomedis"],
+      "serumpun": ["Teknik Elektro", "Radiologi"]
+    },
+    {
+      "kanonik": "Administrasi Rumah Sakit",
+      "sinonim": ["Manajemen Rumah Sakit", "Manajemen Pelayanan Rumah Sakit", "Administrasi Kesehatan"],
+      "serumpun": ["Kesehatan Masyarakat", "Manajemen", "Rekam Medis dan Informasi Kesehatan"]
+    },
+    {
+      "kanonik": "Kedokteran Hewan",
+      "sinonim": ["Profesi Dokter Hewan", "Dokter Hewan", "Pendidikan Dokter Hewan", "Paramedik Veteriner", "Kesehatan Hewan"],
+      "serumpun": ["Peternakan", "Biologi"]
+    },
+    {
       "kanonik": "Teknik Sipil",
-      "sinonim": ["S1 Teknik Sipil", "D4 Teknik Sipil", "Teknik Pengairan", "Teknik Konstruksi Sipil"],
+      "sinonim": ["S1 Teknik Sipil", "D4 Teknik Sipil", "D3 Teknik Sipil", "Teknik Pengairan", "Teknik Konstruksi Sipil", "Teknik Konstruksi Gedung", "Teknik Jalan dan Jembatan", "Teknik Infrastruktur Sipil"],
       "serumpun": ["Arsitektur", "Perencanaan Wilayah dan Kota", "Teknik Lingkungan"]
     },
     {
+      "kanonik": "Arsitektur",
+      "sinonim": ["Teknik Arsitektur", "S1 Arsitektur", "Profesi Arsitek", "Arsitektur Lanskap"],
+      "serumpun": ["Teknik Sipil", "Perencanaan Wilayah dan Kota", "Desain Interior"]
+    },
+    {
+      "kanonik": "Perencanaan Wilayah dan Kota",
+      "sinonim": ["Planologi", "Teknik Planologi", "PWK", "Perencanaan Tata Ruang", "Pengembangan Wilayah dan Kota"],
+      "serumpun": ["Arsitektur", "Teknik Sipil", "Geografi", "Teknik Geodesi"]
+    },
+    {
+      "kanonik": "Teknik Elektro",
+      "sinonim": ["S1 Teknik Elektro", "D4 Teknik Elektro", "D3 Teknik Elektro", "Teknik Listrik", "Teknik Elektronika", "Teknik Tenaga Listrik", "Teknik Telekomunikasi", "Teknik Mekatronika", "Teknik Instrumentasi dan Kontrol"],
+      "serumpun": ["Teknik Informatika", "Teknik Elektromedik", "Teknik Fisika"]
+    },
+    {
+      "kanonik": "Teknik Mesin",
+      "sinonim": ["S1 Teknik Mesin", "D4 Teknik Mesin", "D3 Teknik Mesin", "Teknik Konversi Energi", "Teknik Manufaktur", "Teknik Otomotif", "Teknik Pendingin dan Tata Udara"],
+      "serumpun": ["Teknik Industri", "Teknik Material dan Metalurgi", "Teknik Elektro"]
+    },
+    {
+      "kanonik": "Teknik Industri",
+      "sinonim": ["S1 Teknik Industri", "D4 Teknik Industri", "Manajemen Rekayasa Industri", "Teknik Logistik"],
+      "serumpun": ["Teknik Mesin", "Manajemen", "Statistika"]
+    },
+    {
+      "kanonik": "Teknik Kimia",
+      "sinonim": ["S1 Teknik Kimia", "D4 Teknik Kimia", "D3 Teknik Kimia", "Analis Kimia", "Analisis Kimia", "Teknik Bioproses", "Teknologi Kimia Industri"],
+      "serumpun": ["Kimia", "Teknik Lingkungan", "Teknologi Pangan"]
+    },
+    {
+      "kanonik": "Teknik Lingkungan",
+      "sinonim": ["S1 Teknik Lingkungan", "Teknik Penyehatan Lingkungan", "Ilmu Lingkungan", "Pengelolaan Lingkungan"],
+      "serumpun": ["Teknik Sipil", "Kesehatan Lingkungan", "Teknik Kimia"]
+    },
+    {
+      "kanonik": "Teknik Geologi",
+      "sinonim": ["Geologi", "S1 Teknik Geologi", "Ilmu Geologi", "Geologi Pertambangan"],
+      "serumpun": ["Teknik Pertambangan", "Geofisika", "Teknik Geodesi"]
+    },
+    {
+      "kanonik": "Teknik Geodesi",
+      "sinonim": ["Teknik Geomatika", "Geodesi dan Geomatika", "Survei dan Pemetaan", "Sistem Informasi Geografis", "Kartografi dan Penginderaan Jauh"],
+      "serumpun": ["Geografi", "Perencanaan Wilayah dan Kota", "Teknik Sipil"]
+    },
+    {
+      "kanonik": "Teknik Pertambangan",
+      "sinonim": ["Pertambangan", "Teknik Perminyakan", "Teknik Energi", "Teknik Panas Bumi"],
+      "serumpun": ["Teknik Geologi", "Teknik Material dan Metalurgi", "Geofisika"]
+    },
+    {
+      "kanonik": "Teknik Material dan Metalurgi",
+      "sinonim": ["Teknik Metalurgi", "Teknik Material", "Teknik Metalurgi dan Material"],
+      "serumpun": ["Teknik Mesin", "Teknik Pertambangan", "Teknik Kimia"]
+    },
+    {
+      "kanonik": "Teknik Perkapalan",
+      "sinonim": ["Teknik Sistem Perkapalan", "Teknik Kelautan", "Teknik Bangunan Kapal", "Arsitektur Perkapalan"],
+      "serumpun": ["Teknik Mesin", "Teknik Sipil", "Ilmu Kelautan"]
+    },
+    {
       "kanonik": "Ekonomi Pembangunan",
-      "sinonim": ["Ilmu Ekonomi", "Ekonomi", "Ilmu Ekonomi dan Studi Pembangunan"],
-      "serumpun": ["Manajemen", "Akuntansi", "Keuangan"]
+      "sinonim": ["Ilmu Ekonomi", "Ekonomi", "Ilmu Ekonomi dan Studi Pembangunan", "Ekonomi Sumberdaya dan Lingkungan"],
+      "serumpun": ["Manajemen", "Akuntansi", "Keuangan dan Perbankan", "Ekonomi Syariah"]
     },
     {
       "kanonik": "Ilmu Komunikasi",
-      "sinonim": ["Komunikasi", "Hubungan Masyarakat", "Jurnalistik", "Komunikasi Massa"],
-      "serumpun": ["Desain Komunikasi Visual", "Sastra Indonesia"]
+      "sinonim": ["Komunikasi", "Hubungan Masyarakat", "Jurnalistik", "Komunikasi Massa", "Ilmu Hubungan Masyarakat", "Penyiaran", "Broadcasting", "Manajemen Komunikasi", "Komunikasi dan Penyiaran Islam", "Periklanan"],
+      "serumpun": ["Desain Komunikasi Visual", "Sastra Indonesia", "Ilmu Perpustakaan"]
+    },
+    {
+      "kanonik": "Hubungan Internasional",
+      "sinonim": ["Ilmu Hubungan Internasional", "HI", "Studi Hubungan Internasional"],
+      "serumpun": ["Ilmu Politik", "Ilmu Komunikasi", "Ilmu Hukum"]
+    },
+    {
+      "kanonik": "Ilmu Politik",
+      "sinonim": ["Politik", "Ilmu Politik dan Pemerintahan"],
+      "serumpun": ["Ilmu Pemerintahan", "Hubungan Internasional", "Administrasi Publik", "Sosiologi"]
+    },
+    {
+      "kanonik": "Ilmu Pemerintahan",
+      "sinonim": ["Pemerintahan", "Manajemen Pemerintahan", "Politik Pemerintahan", "Studi Pemerintahan"],
+      "serumpun": ["Administrasi Publik", "Ilmu Politik"]
+    },
+    {
+      "kanonik": "Psikologi",
+      "sinonim": ["Ilmu Psikologi", "S1 Psikologi", "Psikologi Islam", "Profesi Psikolog", "Psikologi Klinis"],
+      "serumpun": ["Bimbingan dan Konseling", "Sosiologi", "Kesejahteraan Sosial"]
+    },
+    {
+      "kanonik": "Sosiologi",
+      "sinonim": ["Ilmu Sosiologi", "Sosiologi Agama", "Pembangunan Sosial"],
+      "serumpun": ["Antropologi", "Kesejahteraan Sosial", "Ilmu Politik"]
+    },
+    {
+      "kanonik": "Antropologi",
+      "sinonim": ["Antropologi Sosial", "Antropologi Budaya", "Arkeologi"],
+      "serumpun": ["Sosiologi", "Sejarah"]
+    },
+    {
+      "kanonik": "Kesejahteraan Sosial",
+      "sinonim": ["Ilmu Kesejahteraan Sosial", "Pekerjaan Sosial", "Pekerja Sosial", "Pengembangan Masyarakat Islam"],
+      "serumpun": ["Sosiologi", "Psikologi"]
+    },
+    {
+      "kanonik": "Kriminologi",
+      "sinonim": ["Ilmu Kriminologi", "Ilmu Kepolisian"],
+      "serumpun": ["Ilmu Hukum", "Sosiologi"]
+    },
+    {
+      "kanonik": "Ilmu Perpustakaan",
+      "sinonim": ["Perpustakaan dan Sains Informasi", "Ilmu Perpustakaan dan Informasi", "Perpustakaan", "D3 Perpustakaan"],
+      "serumpun": ["Kearsipan", "Ilmu Komunikasi", "Sistem Informasi"]
+    },
+    {
+      "kanonik": "Kearsipan",
+      "sinonim": ["Pengelolaan Arsip dan Rekaman Informasi", "D3 Kearsipan", "D4 Kearsipan", "Kearsipan Digital"],
+      "serumpun": ["Ilmu Perpustakaan", "Administrasi Publik", "Sejarah"]
+    },
+    {
+      "kanonik": "Matematika",
+      "sinonim": ["Ilmu Matematika", "S1 Matematika", "Matematika Terapan"],
+      "serumpun": ["Statistika", "Aktuaria", "Sains Data", "Pendidikan Matematika"]
+    },
+    {
+      "kanonik": "Fisika",
+      "sinonim": ["Ilmu Fisika", "S1 Fisika", "Teknik Fisika", "Fisika Medis", "Instrumentasi", "Astronomi"],
+      "serumpun": ["Geofisika", "Teknik Elektro", "Pendidikan Fisika"]
+    },
+    {
+      "kanonik": "Kimia",
+      "sinonim": ["Ilmu Kimia", "S1 Kimia", "Biokimia"],
+      "serumpun": ["Teknik Kimia", "Farmasi", "Pendidikan Kimia"]
+    },
+    {
+      "kanonik": "Biologi",
+      "sinonim": ["Ilmu Biologi", "S1 Biologi", "Mikrobiologi", "Bioteknologi", "Rekayasa Hayati"],
+      "serumpun": ["Pertanian", "Kehutanan", "Ilmu Kelautan", "Pendidikan Biologi"]
+    },
+    {
+      "kanonik": "Geografi",
+      "sinonim": ["Ilmu Geografi", "Geografi Lingkungan", "Pembangunan Wilayah"],
+      "serumpun": ["Teknik Geodesi", "Perencanaan Wilayah dan Kota", "Pendidikan Geografi"]
+    },
+    {
+      "kanonik": "Geofisika",
+      "sinonim": ["Teknik Geofisika", "Meteorologi", "Klimatologi", "Meteorologi Terapan", "Oseanografi"],
+      "serumpun": ["Fisika", "Teknik Geologi", "Geografi"]
+    },
+    {
+      "kanonik": "Agroteknologi",
+      "sinonim": ["Agroekoteknologi", "Agronomi", "Agronomi dan Hortikultura", "Budidaya Pertanian", "Ilmu Tanah", "Sains Tanah", "Proteksi Tanaman", "Ilmu Hama dan Penyakit Tumbuhan", "Pemuliaan Tanaman"],
+      "serumpun": ["Agribisnis", "Teknologi Pangan", "Kehutanan"]
+    },
+    {
+      "kanonik": "Agribisnis",
+      "sinonim": ["Sosial Ekonomi Pertanian", "Ekonomi Pertanian", "Penyuluhan Pertanian", "Penyuluhan dan Komunikasi Pertanian", "Manajemen Agribisnis"],
+      "serumpun": ["Agroteknologi", "Ekonomi Pembangunan", "Manajemen"]
+    },
+    {
+      "kanonik": "Teknologi Pangan",
+      "sinonim": ["Ilmu dan Teknologi Pangan", "Teknologi Hasil Pertanian", "Teknik Pertanian", "Teknik Pertanian dan Biosistem", "Teknologi Industri Pertanian"],
+      "serumpun": ["Gizi", "Agroteknologi", "Teknik Kimia"]
+    },
+    {
+      "kanonik": "Peternakan",
+      "sinonim": ["Ilmu Peternakan", "Produksi Ternak", "Nutrisi dan Makanan Ternak", "Teknologi Hasil Ternak", "Sosial Ekonomi Peternakan", "Penyuluhan Peternakan"],
+      "serumpun": ["Kedokteran Hewan", "Agribisnis", "Biologi"]
+    },
+    {
+      "kanonik": "Kehutanan",
+      "sinonim": ["Ilmu Kehutanan", "Manajemen Hutan", "Konservasi Sumberdaya Hutan", "Silvikultur", "Teknologi Hasil Hutan", "Rekayasa Kehutanan"],
+      "serumpun": ["Agroteknologi", "Biologi", "Teknik Lingkungan"]
+    },
+    {
+      "kanonik": "Perikanan dan Ilmu Kelautan",
+      "sinonim": ["Ilmu Kelautan", "Perikanan", "Budidaya Perairan", "Akuakultur", "Manajemen Sumberdaya Perairan", "Teknologi Hasil Perikanan", "Pemanfaatan Sumberdaya Perikanan", "Agrobisnis Perikanan", "Sosial Ekonomi Perikanan", "Perikanan Tangkap"],
+      "serumpun": ["Biologi", "Agribisnis", "Teknik Perkapalan"]
+    },
+    {
+      "kanonik": "Pendidikan Guru Sekolah Dasar",
+      "sinonim": ["PGSD", "Pendidikan Guru Madrasah Ibtidaiyah", "PGMI"],
+      "serumpun": ["Pendidikan Anak Usia Dini", "Teknologi Pendidikan"]
+    },
+    {
+      "kanonik": "Pendidikan Anak Usia Dini",
+      "sinonim": ["PGPAUD", "PG-PAUD", "PAUD", "Pendidikan Islam Anak Usia Dini", "PIAUD"],
+      "serumpun": ["Pendidikan Guru Sekolah Dasar", "Psikologi"]
+    },
+    {
+      "kanonik": "Pendidikan Agama Islam",
+      "sinonim": ["PAI", "Tarbiyah", "Manajemen Pendidikan Islam", "Pendidikan Bahasa Arab", "Ilmu Al-Quran dan Tafsir", "Aqidah dan Filsafat Islam"],
+      "serumpun": ["Pendidikan Guru Sekolah Dasar", "Hukum Syariah"]
+    },
+    {
+      "kanonik": "Pendidikan Bahasa Indonesia",
+      "sinonim": ["Pendidikan Bahasa dan Sastra Indonesia", "PBSI"],
+      "serumpun": ["Sastra Indonesia", "Ilmu Komunikasi"]
+    },
+    {
+      "kanonik": "Pendidikan Bahasa Inggris",
+      "sinonim": ["Pendidikan Bahasa dan Sastra Inggris", "Tadris Bahasa Inggris"],
+      "serumpun": ["Sastra Inggris"]
+    },
+    {
+      "kanonik": "Pendidikan Matematika",
+      "sinonim": ["Tadris Matematika"],
+      "serumpun": ["Matematika", "Statistika"]
+    },
+    {
+      "kanonik": "Pendidikan Biologi",
+      "sinonim": ["Tadris Biologi", "Pendidikan IPA"],
+      "serumpun": ["Biologi"]
+    },
+    {
+      "kanonik": "Pendidikan Fisika",
+      "sinonim": ["Tadris Fisika"],
+      "serumpun": ["Fisika"]
+    },
+    {
+      "kanonik": "Pendidikan Kimia",
+      "sinonim": ["Tadris Kimia"],
+      "serumpun": ["Kimia"]
+    },
+    {
+      "kanonik": "Pendidikan Pancasila dan Kewarganegaraan",
+      "sinonim": ["PPKn", "PKn", "Pendidikan Kewarganegaraan"],
+      "serumpun": ["Ilmu Hukum", "Ilmu Politik"]
+    },
+    {
+      "kanonik": "Pendidikan Jasmani dan Olahraga",
+      "sinonim": ["PJOK", "Penjaskes", "Penjaskesrek", "Pendidikan Jasmani Kesehatan dan Rekreasi", "Ilmu Keolahragaan", "Pendidikan Kepelatihan Olahraga"],
+      "serumpun": ["Fisioterapi", "Kesehatan Masyarakat"]
+    },
+    {
+      "kanonik": "Bimbingan dan Konseling",
+      "sinonim": ["BK", "Bimbingan Konseling", "Bimbingan dan Konseling Islam"],
+      "serumpun": ["Psikologi"]
+    },
+    {
+      "kanonik": "Pendidikan Luar Biasa",
+      "sinonim": ["PLB", "Pendidikan Khusus"],
+      "serumpun": ["Pendidikan Guru Sekolah Dasar", "Psikologi"]
+    },
+    {
+      "kanonik": "Teknologi Pendidikan",
+      "sinonim": ["Administrasi Pendidikan", "Manajemen Pendidikan", "Kurikulum dan Teknologi Pendidikan", "Pendidikan Luar Sekolah", "Pendidikan Masyarakat"],
+      "serumpun": ["Pendidikan Guru Sekolah Dasar", "Ilmu Komunikasi"]
+    },
+    {
+      "kanonik": "Pendidikan Ekonomi dan Akuntansi",
+      "sinonim": ["Pendidikan Ekonomi", "Pendidikan Akuntansi", "Pendidikan Administrasi Perkantoran", "Pendidikan Bisnis"],
+      "serumpun": ["Ekonomi Pembangunan", "Akuntansi", "Manajemen"]
+    },
+    {
+      "kanonik": "Pendidikan Sejarah dan Geografi",
+      "sinonim": ["Pendidikan Sejarah", "Pendidikan Geografi", "Pendidikan Sosiologi", "Pendidikan IPS"],
+      "serumpun": ["Sejarah", "Geografi", "Sosiologi"]
+    },
+    {
+      "kanonik": "Sastra Indonesia",
+      "sinonim": ["Bahasa dan Sastra Indonesia", "Linguistik Indonesia"],
+      "serumpun": ["Pendidikan Bahasa Indonesia", "Ilmu Komunikasi"]
+    },
+    {
+      "kanonik": "Sastra Inggris",
+      "sinonim": ["Bahasa Inggris", "Bahasa dan Sastra Inggris", "Linguistik Terapan Bahasa Inggris"],
+      "serumpun": ["Pendidikan Bahasa Inggris", "Ilmu Komunikasi"]
+    },
+    {
+      "kanonik": "Sastra Asing",
+      "sinonim": ["Sastra Arab", "Bahasa dan Sastra Arab", "Sastra Jepang", "Bahasa Jepang", "Sastra Mandarin", "Bahasa Mandarin", "Sastra Korea", "Sastra Jerman", "Sastra Prancis", "Sastra Rusia", "Sastra Belanda"],
+      "serumpun": ["Hubungan Internasional", "Pariwisata"]
+    },
+    {
+      "kanonik": "Sejarah",
+      "sinonim": ["Ilmu Sejarah", "Sejarah Peradaban Islam"],
+      "serumpun": ["Antropologi", "Kearsipan", "Pendidikan Sejarah dan Geografi"]
+    },
+    {
+      "kanonik": "Desain Komunikasi Visual",
+      "sinonim": ["DKV", "Desain Grafis", "Animasi", "Film dan Televisi", "Fotografi", "Multimedia"],
+      "serumpun": ["Ilmu Komunikasi", "Seni Rupa", "Desain Produk"]
+    },
+    {
+      "kanonik": "Seni Rupa dan Desain",
+      "sinonim": ["Seni Rupa", "Desain Interior", "Desain Produk", "Kriya", "Seni Musik", "Seni Tari", "Seni Teater", "Etnomusikologi", "Pendidikan Seni"],
+      "serumpun": ["Desain Komunikasi Visual", "Arsitektur"]
+    },
+    {
+      "kanonik": "Pariwisata dan Perhotelan",
+      "sinonim": ["Pariwisata", "Usaha Perjalanan Wisata", "Perhotelan", "Manajemen Perhotelan", "Destinasi Pariwisata", "Tata Boga", "Tata Busana"],
+      "serumpun": ["Manajemen", "Ilmu Komunikasi"]
+    },
+    {
+      "kanonik": "Transportasi dan Pelayaran",
+      "sinonim": ["Manajemen Transportasi Darat", "Transportasi Darat", "Manajemen Transportasi Laut", "Manajemen Transportasi Udara", "Nautika", "Teknika", "Ketatalaksanaan Angkutan Laut dan Kepelabuhanan", "Teknik Penerbangan", "Teknik Dirgantara", "Lalu Lintas Udara"],
+      "serumpun": ["Teknik Sipil", "Teknik Perkapalan", "Teknik Industri"]
     },
     {
       "kanonik": "SMA/SMK Sederajat",
-      "sinonim": ["SLTA", "SLTA Sederajat", "SMA", "SMK", "MA", "SMA IPA", "SMA IPS"],
+      "sinonim": ["SLTA", "SLTA Sederajat", "SMA", "SMK", "MA", "SMA IPA", "SMA IPS", "SMK Teknik", "SMK Kesehatan", "SMK Pertanian", "SMK Pelayaran", "SMK Perikanan", "SMK Kehutanan", "SMK Akuntansi", "SMK Komputer"],
       "serumpun": []
     }
   ]

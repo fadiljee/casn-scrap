@@ -111,13 +111,23 @@ export function computeRankPassProbability(
   return clamp(normalCdf((kMax + 0.5 - mean) / sd), 0, 1);
 }
 
+const dateMsCache = new Map<string, number>();
+function parseIsoDateMs(dateStr: string): number {
+  let ms = dateMsCache.get(dateStr);
+  if (ms === undefined) {
+    ms = Date.parse(`${dateStr}T00:00:00Z`);
+    dateMsCache.set(dateStr, ms);
+  }
+  return ms;
+}
+
 function getGrowthRange(
   tenggatTutup: string,
   referenceDateIso: string,
   modelParams: ModelParamsConfig
 ): { min: number; mode: number; max: number; sisaHari: number } {
-  const close = new Date(`${tenggatTutup}T00:00:00Z`).getTime();
-  const ref = new Date(`${referenceDateIso.slice(0, 10)}T00:00:00Z`).getTime();
+  const close = parseIsoDateMs(tenggatTutup);
+  const ref = parseIsoDateMs(referenceDateIso.slice(0, 10));
   const diffDays = Number.isNaN(close) || Number.isNaN(ref) ? 10 : Math.ceil((close - ref) / 86400000);
   const f = modelParams.faktor_pertumbuhan_pelamar;
   if (diffDays > 14) return { ...f.sisa_hari_gt_14, sisaHari: diffDays };
@@ -208,6 +218,8 @@ function percentile(sorted: number[], p: number): number {
   return sorted[idx];
 }
 
+export type MonteCarloBucketCache = Map<string, { p10: number; p50: number; p90: number }>;
+
 export function estimateProbability(
   profile: UserProfile,
   formasi: FormasiCombined,
@@ -216,7 +228,8 @@ export function estimateProbability(
   modelParams: ModelParamsConfig,
   overrideSkdTotal?: number,
   referenceDateIso = "2026-12-02",
-  iterationsOverride?: number
+  iterationsOverride?: number,
+  mcCache?: MonteCarloBucketCache
 ): ProbabilityResult {
   const sel = modelParams.seleksi;
   const pAdm =
@@ -339,41 +352,74 @@ export function estimateProbability(
     };
   }
 
-  const iterations = iterationsOverride ?? Math.max(5000, sel.monte_carlo_iterations);
-  const rng = mulberry32(hashSeed(`${formasi.index.id}:${skd.total}:${profile.kekuatanSkb}`));
-  const samples = new Array<number>(iterations);
-  const maxTotal = passingGrade.skor_maksimum.total;
+  const bucketKey = mcCache
+    ? `${pAdm}|${skd.mode}|${skd.twk}|${skd.tiu}|${skd.tkp}|${skd.total}|${profile.kekuatanSkb}|${effectiveJenjang}|${formasi.index.jenis_formasi}|${formasi.index.kuota}|${baseApplicantCount}|${growth.min}|${growth.mode}|${growth.max}`
+    : "";
 
-  for (let i = 0; i < iterations; i += 1) {
-    const fGrowth = sampleTriangular(rng, growth.min, growth.mode, growth.max);
-    const rAdmSample = clamp(sampleNormal(rng, sel.r_adm_default, sel.r_adm_sd), 0.35, 0.95);
-    const muSample = clamp(sampleNormal(rng, dist.mu, dist.mu_sd), 220, 460);
-    const sigmaSample = clamp(sampleNormal(rng, dist.sigma, dist.sigma_sd), 22, 85);
-    const scoreJitter = sampleNormal(rng, 0, maxTotal * sel.sigma_u_ratio * 0.35);
-    const sSample = clamp(skd.total + scoreJitter, 0, maxTotal);
+  let p10: number;
+  let p50: number;
+  let p90: number;
 
-    const nSkd = baseApplicantCount * fGrowth * rAdmSample * sel.r_hadir_default;
-    const pRank = computeRankPassProbability(
-      nSkd,
-      formasi.index.kuota,
-      sel.m_skb_default,
-      sSample,
-      muSample,
-      sigmaSample
-    );
-    const pPg = computePassingGradeProb(
-      { ...skd, total: sSample },
-      formasi.index.jenis_formasi,
-      passingGrade,
-      sel.sigma_u_ratio
-    );
-    samples[i] = clamp(pAdm * pPg * pRank * pSkbPoint, 0, 1);
+  const cachedMc = mcCache ? mcCache.get(bucketKey) : undefined;
+  if (cachedMc) {
+    p10 = cachedMc.p10;
+    p50 = cachedMc.p50;
+    p90 = cachedMc.p90;
+  } else {
+    const iterations = iterationsOverride ?? Math.max(5000, sel.monte_carlo_iterations);
+    const seedInput = mcCache
+      ? bucketKey
+      : `${formasi.index.id}:${skd.total}:${profile.kekuatanSkb}`;
+    const rng = mulberry32(hashSeed(seedInput));
+    const samples = new Array<number>(iterations);
+    const maxTotal = passingGrade.skor_maksimum.total;
+    const rule =
+      passingGrade.ambang_batas[formasi.index.jenis_formasi] || passingGrade.ambang_batas.umum;
+    const sdTotal = maxTotal * sel.sigma_u_ratio;
+    const scoreJitterSd = sdTotal * 0.35;
+    const pTiuConst =
+      rule.mode === "total_dan_tiu"
+        ? normalCdf((skd.tiu - rule.tiu) / (passingGrade.skor_maksimum.tiu * sel.sigma_u_ratio))
+        : 1;
+    const pgDependsOnTotal = skd.mode === "total" || rule.mode === "total_dan_tiu";
+    const pAdmSkb = pAdm * pSkbPoint;
+
+    for (let i = 0; i < iterations; i += 1) {
+      const fGrowth = sampleTriangular(rng, growth.min, growth.mode, growth.max);
+      const rAdmSample = clamp(sampleNormal(rng, sel.r_adm_default, sel.r_adm_sd), 0.35, 0.95);
+      const muSample = clamp(sampleNormal(rng, dist.mu, dist.mu_sd), 220, 460);
+      const sigmaSample = clamp(sampleNormal(rng, dist.sigma, dist.sigma_sd), 22, 85);
+      const scoreJitter = sampleNormal(rng, 0, scoreJitterSd);
+      const sSample = clamp(skd.total + scoreJitter, 0, maxTotal);
+
+      const nSkd = baseApplicantCount * fGrowth * rAdmSample * sel.r_hadir_default;
+      const pRank = computeRankPassProbability(
+        nSkd,
+        formasi.index.kuota,
+        sel.m_skb_default,
+        sSample,
+        muSample,
+        sigmaSample
+      );
+      let pPg: number;
+      if (!pgDependsOnTotal) {
+        pPg = pPgPoint;
+      } else if (skd.mode === "total") {
+        pPg = clamp(normalCdf((sSample - rule.total_min) / sdTotal), 0, 1);
+      } else {
+        pPg = clamp(pTiuConst * normalCdf((sSample - rule.total_min) / sdTotal), 0, 1);
+      }
+      samples[i] = clamp(pAdmSkb * pPg * pRank, 0, 1);
+    }
+
+    samples.sort((a, b) => a - b);
+    p10 = percentile(samples, 0.1);
+    p50 = percentile(samples, 0.5);
+    p90 = percentile(samples, 0.9);
+    if (mcCache) {
+      mcCache.set(bucketKey, { p10, p50, p90 });
+    }
   }
-
-  samples.sort((a, b) => a - b);
-  const p10 = percentile(samples, 0.1);
-  const p50 = percentile(samples, 0.5);
-  const p90 = percentile(samples, 0.9);
 
   return {
     p10,
@@ -389,19 +435,39 @@ export function estimateProbability(
   };
 }
 
+function lowerBound(sorted: number[], target: number): number {
+  let lo = 0;
+  let hi = sorted.length;
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1;
+    if (sorted[mid] < target) {
+      lo = mid + 1;
+    } else {
+      hi = mid;
+    }
+  }
+  return lo;
+}
+
 /**
  * PRD 6.9: strategis = 0.5 * (preferensi/100) + 0.5 * percentile(P_akhir_median) among eligible items.
  */
 export function applyStrategicScores(items: EvaluatedFormasi[]): EvaluatedFormasi[] {
-  const eligible = items.filter((it) => it.filter.status !== "TIDAK_LOLOS");
-  const sortedProbs = eligible.map((it) => it.probability.p50).sort((a, b) => a - b);
+  const eligibleProbs: number[] = [];
+  for (let i = 0; i < items.length; i += 1) {
+    if (items[i].filter.status !== "TIDAK_LOLOS") {
+      eligibleProbs.push(items[i].probability.p50);
+    }
+  }
+  eligibleProbs.sort((a, b) => a - b);
+  const denom = Math.max(1, eligibleProbs.length - 1);
 
   return items.map((item) => {
-    if (item.filter.status === "TIDAK_LOLOS" || sortedProbs.length === 0) {
+    if (item.filter.status === "TIDAK_LOLOS" || eligibleProbs.length === 0) {
       return { ...item, strategisScore: 0 };
     }
-    const rankIndex = sortedProbs.findIndex((p) => p >= item.probability.p50);
-    const pct = sortedProbs.length === 1 ? 1 : Math.max(0, rankIndex) / (sortedProbs.length - 1);
+    const rankIndex = lowerBound(eligibleProbs, item.probability.p50);
+    const pct = eligibleProbs.length === 1 ? 1 : rankIndex / denom;
     const score = Math.round((0.5 * (item.preferensiScore / 100) + 0.5 * pct) * 100);
     return { ...item, strategisScore: score };
   });

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import zlib from "node:zlib";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
@@ -16,7 +17,14 @@ function serveAndCopyRootAssets(): Plugin {
           const filePath = path.join(repoRoot, urlPath);
           if (fs.existsSync(filePath) && fs.statSync(filePath).isFile()) {
             res.setHeader("Content-Type", "application/json; charset=utf-8");
-            fs.createReadStream(filePath).pipe(res);
+            res.setHeader("Cache-Control", "public, max-age=300");
+            const acceptEncoding = String(req.headers["accept-encoding"] || "");
+            if (acceptEncoding.includes("gzip")) {
+              res.setHeader("Content-Encoding", "gzip");
+              fs.createReadStream(filePath).pipe(zlib.createGzip({ level: 4 })).pipe(res);
+            } else {
+              fs.createReadStream(filePath).pipe(res);
+            }
             return;
           }
         }

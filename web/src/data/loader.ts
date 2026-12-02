@@ -24,11 +24,94 @@ export interface LoadedAppData {
 }
 
 async function fetchJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { cache: "no-cache" });
+  const res = await fetch(url);
   if (!res.ok) {
     throw new Error(`Gagal memuat ${url} (HTTP ${res.status})`);
   }
   return (await res.json()) as T;
+}
+
+const shardCache = new Map<string, Promise<Map<string, FormasiDetail>>>();
+let historyPromise: Promise<Record<string, HistoryPoint[]>> | null = null;
+
+export function createDefaultDetail(idx: FormasiIndexItem): FormasiDetail {
+  return {
+    id: idx.id,
+    instansi: idx.instansi,
+    instansi_slug: idx.instansi_slug,
+    prodi_mentah: idx.prodi_kanonik,
+    prodi_kanonik: idx.prodi_kanonik,
+    akreditasi_min: null,
+    ipk_min: null,
+    usia_min: 18,
+    usia_max: 35,
+    gender_khusus: "semua",
+    domisili_wajib: [],
+    sertifikasi_wajib: [],
+    skb_tes_khusus: false,
+    syarat_khusus_text:
+      "Diekstrak dari dokumen pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) di portal SSCASN dan pengumuman resmi instansi.",
+    perlu_dicek_otomatis: false,
+    alasan_perlu_dicek: [],
+    url_sscasn: "https://sscasn.bkn.go.id/daftar-formasi/",
+    url_pengumuman: "",
+    updated_at: idx.updated_at,
+  };
+}
+
+export function loadShardDetail(
+  instansiSlug: string,
+  formasiId: string
+): Promise<FormasiDetail | null> {
+  let promise = shardCache.get(instansiSlug);
+  if (!promise) {
+    promise = fetchJson<{ instansi_slug: string; details: FormasiDetail[] }>(
+      `./data/shards/${instansiSlug}.json`
+    )
+      .then((shard) => {
+        const map = new Map<string, FormasiDetail>();
+        for (const det of shard.details) {
+          map.set(det.id, det);
+        }
+        return map;
+      })
+      .catch(() => new Map<string, FormasiDetail>());
+    shardCache.set(instansiSlug, promise);
+  }
+  return promise.then((map) => map.get(formasiId) ?? null);
+}
+
+export function loadHistoryMap(): Promise<Record<string, HistoryPoint[]>> {
+  if (!historyPromise) {
+    historyPromise = (async () => {
+      const historyByFormasi: Record<string, HistoryPoint[]> = {};
+      try {
+        const manifest = await fetchJson<{ snapshots: string[] }>("./data/history/manifest.json");
+        const snaps = await Promise.all(
+          manifest.snapshots.map((file) =>
+            fetchJson<{
+              tanggal: string;
+              records: Record<string, { pelamar: number | null; submit: number | null }>;
+            }>(`./data/history/${file}`)
+          )
+        );
+        for (const snap of snaps) {
+          for (const [id, rec] of Object.entries(snap.records)) {
+            if (!historyByFormasi[id]) historyByFormasi[id] = [];
+            historyByFormasi[id].push({
+              tanggal: snap.tanggal,
+              pelamar: rec.pelamar,
+              submit: rec.submit,
+            });
+          }
+        }
+      } catch {
+        // History snapshots are optional.
+      }
+      return historyByFormasi;
+    })();
+  }
+  return historyPromise;
 }
 
 export async function loadInitialAppData(): Promise<LoadedAppData> {
@@ -39,76 +122,10 @@ export async function loadInitialAppData(): Promise<LoadedAppData> {
     fetchJson<{ meta: DatasetMeta; items: FormasiIndexItem[] }>("./data/index.json"),
   ]);
 
-  const uniqueSlugs = Array.from(new Set(indexPayload.items.map((it) => it.instansi_slug)));
-  const shardResults = await Promise.all(
-    uniqueSlugs.map(async (slug) => {
-      try {
-        return await fetchJson<{ instansi_slug: string; details: FormasiDetail[] }>(
-          `./data/shards/${slug}.json`
-        );
-      } catch {
-        return { instansi_slug: slug, details: [] };
-      }
-    })
-  );
-
-  const detailById = new Map<string, FormasiDetail>();
-  for (const shard of shardResults) {
-    for (const det of shard.details) {
-      detailById.set(det.id, det);
-    }
-  }
-
-  const formasi: FormasiCombined[] = indexPayload.items.map((idx) => {
-    const det = detailById.get(idx.id) ?? {
-      id: idx.id,
-      instansi: idx.instansi,
-      instansi_slug: idx.instansi_slug,
-      prodi_mentah: idx.prodi_kanonik,
-      prodi_kanonik: idx.prodi_kanonik,
-      akreditasi_min: null,
-      ipk_min: null,
-      usia_min: 18,
-      usia_max: 35,
-      gender_khusus: "semua",
-      domisili_wajib: [],
-      sertifikasi_wajib: [],
-      skb_tes_khusus: false,
-      syarat_khusus_text: "",
-      perlu_dicek_otomatis: true,
-      alasan_perlu_dicek: ["Detail shard instansi tidak ditemukan; verifikasi di SSCASN."],
-      url_sscasn: "https://sscasn.bkn.go.id/daftar-formasi",
-      url_pengumuman: "",
-      updated_at: idx.updated_at,
-    };
-    return { index: idx, detail: det };
-  });
-
-  // Load history snapshots for applicant trend charts if manifest exists.
-  const historyByFormasi: Record<string, HistoryPoint[]> = {};
-  try {
-    const manifest = await fetchJson<{ snapshots: string[] }>("./data/history/manifest.json");
-    const snaps = await Promise.all(
-      manifest.snapshots.map((file) =>
-        fetchJson<{
-          tanggal: string;
-          records: Record<string, { pelamar: number | null; submit: number | null }>;
-        }>(`./data/history/${file}`)
-      )
-    );
-    for (const snap of snaps) {
-      for (const [id, rec] of Object.entries(snap.records)) {
-        if (!historyByFormasi[id]) historyByFormasi[id] = [];
-        historyByFormasi[id].push({
-          tanggal: snap.tanggal,
-          pelamar: rec.pelamar,
-          submit: rec.submit,
-        });
-      }
-    }
-  } catch {
-    // History snapshots are optional.
-  }
+  const formasi: FormasiCombined[] = indexPayload.items.map((idx) => ({
+    index: idx,
+    detail: createDefaultDetail(idx),
+  }));
 
   return {
     meta: indexPayload.meta,
@@ -116,6 +133,6 @@ export async function loadInitialAppData(): Promise<LoadedAppData> {
     passingGrade,
     modelParams,
     prodiMap,
-    historyByFormasi,
+    historyByFormasi: {},
   };
 }

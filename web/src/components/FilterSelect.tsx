@@ -35,12 +35,29 @@ export function FilterSelect({
   const searchInputRef = useRef<HTMLInputElement>(null);
   const listboxId = useId();
 
+  const MAX_VISIBLE_OPTIONS = 80;
+
   const normalizedOptions = useMemo(() => {
     const base = emptyOptionLabel ? [{ value: "", label: emptyOptionLabel }, ...options] : options;
     const q = (allowFreeText ? value : query).trim().toLowerCase();
     if (!q) return base;
-    return base.filter((opt) => opt.label.toLowerCase().includes(q));
+    const starts: SelectOption[] = [];
+    const contains: SelectOption[] = [];
+    for (const opt of base) {
+      const lower = opt.label.toLowerCase();
+      if (lower.startsWith(q)) {
+        starts.push(opt);
+      } else if (lower.includes(q)) {
+        contains.push(opt);
+      }
+    }
+    return [...starts, ...contains];
   }, [options, emptyOptionLabel, allowFreeText, value, query]);
+
+  const visibleOptions = useMemo(
+    () => normalizedOptions.slice(0, MAX_VISIBLE_OPTIONS),
+    [normalizedOptions]
+  );
 
   const selectedLabel = useMemo(() => {
     if (allowFreeText) return value;
@@ -93,13 +110,13 @@ export function FilterSelect({
     if (!open) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();
-      setActiveIndex((i) => Math.min(normalizedOptions.length - 1, i + 1));
+      setActiveIndex((i) => Math.min(visibleOptions.length - 1, i + 1));
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
       setActiveIndex((i) => Math.max(0, i - 1));
-    } else if (e.key === "Enter" && activeIndex >= 0 && normalizedOptions[activeIndex]) {
+    } else if (e.key === "Enter" && activeIndex >= 0 && visibleOptions[activeIndex]) {
       e.preventDefault();
-      handleSelect(normalizedOptions[activeIndex].value);
+      handleSelect(visibleOptions[activeIndex].value);
     }
   };
 
@@ -233,43 +250,51 @@ export function FilterSelect({
             aria-label={label}
             className="max-h-56 overflow-y-auto p-1.5"
           >
-            {normalizedOptions.length === 0 ? (
+            {visibleOptions.length === 0 ? (
               <li className="px-3 py-2.5 text-xs text-[var(--muted)]">
                 Tidak ada pilihan yang cocok.
               </li>
             ) : (
-              normalizedOptions.map((opt, idx) => {
-                const isSelected = opt.value === value;
-                const isHighlighted = idx === activeIndex;
-                return (
-                  <li key={`${opt.value}-${opt.label}`} role="presentation">
-                    <button
-                      type="button"
-                      role="option"
-                      aria-selected={isSelected}
-                      onMouseDown={(e) => e.preventDefault()}
-                      onClick={() => handleSelect(opt.value)}
-                      className="flex min-h-[40px] w-full items-center justify-between gap-2 rounded-[10px] px-3 py-2 text-left text-sm transition-colors"
-                      style={{
-                        background: isSelected
-                          ? "var(--sky-100)"
-                          : isHighlighted
-                            ? "var(--surface)"
-                            : "transparent",
-                        color: isSelected ? "var(--primary-deep)" : "var(--ink)",
-                        fontWeight: isSelected ? 600 : 500,
-                      }}
-                    >
-                      <span className="truncate">{opt.label}</span>
-                      {isSelected && (
-                        <span aria-hidden="true" className="shrink-0 text-xs font-bold">
-                          ✓
-                        </span>
-                      )}
-                    </button>
+              <>
+                {visibleOptions.map((opt, idx) => {
+                  const isSelected = opt.value === value;
+                  const isHighlighted = idx === activeIndex;
+                  return (
+                    <li key={`${opt.value}-${opt.label}`} role="presentation">
+                      <button
+                        type="button"
+                        role="option"
+                        aria-selected={isSelected}
+                        onMouseDown={(e) => e.preventDefault()}
+                        onClick={() => handleSelect(opt.value)}
+                        className="flex min-h-[40px] w-full items-center justify-between gap-2 rounded-[10px] px-3 py-2 text-left text-sm transition-colors"
+                        style={{
+                          background: isSelected
+                            ? "var(--sky-100)"
+                            : isHighlighted
+                              ? "var(--surface)"
+                              : "transparent",
+                          color: isSelected ? "var(--primary-deep)" : "var(--ink)",
+                          fontWeight: isSelected ? 600 : 500,
+                        }}
+                      >
+                        <span className="truncate">{opt.label}</span>
+                        {isSelected && (
+                          <span aria-hidden="true" className="shrink-0 text-xs font-bold">
+                            ✓
+                          </span>
+                        )}
+                      </button>
+                    </li>
+                  );
+                })}
+                {normalizedOptions.length > MAX_VISIBLE_OPTIONS && (
+                  <li className="px-3 py-2 text-[11px] text-[var(--muted)]">
+                    Menampilkan {MAX_VISIBLE_OPTIONS} dari{" "}
+                    {normalizedOptions.length.toLocaleString("id-ID")} pilihan — ketik untuk mempersempit.
                   </li>
-                );
-              })
+                )}
+              </>
             )}
           </ul>
         </div>

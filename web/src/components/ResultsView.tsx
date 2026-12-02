@@ -10,6 +10,7 @@ import { buildProdiCatalog } from "../engine/match";
 import type {
   DatasetMeta,
   EvaluatedFormasi,
+  FormasiCombined,
   Jenjang,
   JenisFormasi,
   KekuatanSkb,
@@ -23,6 +24,7 @@ import { ConfidenceDots, OpportunityMeter, StatusBadge } from "./OpportunityMete
 interface ResultsViewProps {
   profile: UserProfile;
   prodiMap: ProdiMapConfig;
+  formasiList: FormasiCombined[];
   results: EvaluatedFormasi[];
   meta: DatasetMeta;
   isComputing: boolean;
@@ -66,6 +68,7 @@ const FAQ_ITEMS = [
 export function ResultsView({
   profile,
   prodiMap,
+  formasiList,
   results,
   meta,
   isComputing,
@@ -96,7 +99,14 @@ export function ResultsView({
   const csvInputRef = useRef<HTMLInputElement>(null);
   const sheetRef = useRef<HTMLDialogElement>(null);
 
-  const prodiCatalog = useMemo(() => buildProdiCatalog(prodiMap), [prodiMap]);
+  const prodiCatalog = useMemo(
+    () => buildProdiCatalog(prodiMap, formasiList),
+    [prodiMap, formasiList]
+  );
+  const prodiOptions = useMemo(
+    () => prodiCatalog.map((p) => ({ value: p, label: p })),
+    [prodiCatalog]
+  );
 
   const allProvinces = useMemo(() => {
     const merged = new Set<string>(INDONESIA_PROVINCES);
@@ -280,7 +290,7 @@ export function ResultsView({
         value={profile.prodi}
         placeholder="Ketik jurusan (kosong = semua)"
         allowFreeText
-        options={prodiCatalog.map((p) => ({ value: p, label: p }))}
+        options={prodiOptions}
         onChange={(v) => updateProfile("prodi", v)}
       />
 

@@ -3,7 +3,13 @@ import { CompareView } from "./components/CompareView";
 import { DetailDialog } from "./components/DetailDialog";
 import { ResultsView } from "./components/ResultsView";
 import { ThemeToggle } from "./components/ThemeToggle";
-import { loadInitialAppData, type LoadedAppData } from "./data/loader";
+import {
+  loadHistoryMap,
+  loadInitialAppData,
+  loadShardDetail,
+  type HistoryPoint,
+  type LoadedAppData,
+} from "./data/loader";
 import { parseFormasiCsv } from "./engine/csvImport";
 import type {
   EvaluatedFormasi,
@@ -86,8 +92,11 @@ export function App() {
   const [isComputing, setIsComputing] = useState(false);
   const [compareIds, setCompareIds] = useState<string[]>([]);
   const [activeDetail, setActiveDetail] = useState<EvaluatedFormasi | null>(null);
+  const [historyMap, setHistoryMap] = useState<Record<string, HistoryPoint[]>>({});
   const [importMessage, setImportMessage] = useState<string | null>(null);
 
+  const appDataRef = useRef<LoadedAppData | null>(null);
+  const hasEvaluatedOnceRef = useRef(false);
   const workerRef = useRef<Worker | null>(null);
   const reqIdRef = useRef(0);
   const toastTimerRef = useRef<number | null>(null);
@@ -172,7 +181,17 @@ export function App() {
       const msg = event.data;
       if (msg.type === "evaluate_all_result") {
         if (msg.requestId === reqIdRef.current) {
-          setResults(msg.results);
+          const currentFormasi = appDataRef.current?.formasi;
+          if (currentFormasi && currentFormasi.length === msg.summaries.length) {
+            const combined: EvaluatedFormasi[] = msg.summaries.map((s, idx) => ({
+              formasi: currentFormasi[idx],
+              filter: s.filter,
+              preferensiScore: s.preferensiScore,
+              probability: s.probability,
+              strategisScore: s.strategisScore,
+            }));
+            setResults(combined);
+          }
           setIsComputing(false);
         }
       } else if (msg.type === "what_if_result") {
@@ -191,24 +210,41 @@ export function App() {
   }, []);
 
   useEffect(() => {
+    appDataRef.current = appData;
+    hasEvaluatedOnceRef.current = false;
+    if (!appData || !workerRef.current) return;
+    const initMsg: WorkerRequest = {
+      type: "init_dataset",
+      formasiList: appData.formasi,
+      passingGrade: appData.passingGrade,
+      modelParams: appData.modelParams,
+      prodiMap: appData.prodiMap,
+    };
+    workerRef.current.postMessage(initMsg);
+  }, [appData]);
+
+  useEffect(() => {
     if (!appData || !workerRef.current) return;
     setIsComputing(true);
-    const timer = window.setTimeout(() => {
+    const delayMs = hasEvaluatedOnceRef.current ? 80 : 0;
+    const run = () => {
       const worker = workerRef.current;
       if (!worker) return;
+      hasEvaluatedOnceRef.current = true;
       const requestId = ++reqIdRef.current;
       const payload: WorkerRequest = {
         type: "evaluate_all",
         requestId,
         profile,
-        formasiList: appData.formasi,
         weights,
-        passingGrade: appData.passingGrade,
-        modelParams: appData.modelParams,
-        prodiMap: appData.prodiMap,
       };
       worker.postMessage(payload);
-    }, 120);
+    };
+    if (delayMs === 0) {
+      run();
+      return;
+    }
+    const timer = window.setTimeout(run, delayMs);
     return () => window.clearTimeout(timer);
   }, [appData, profile, weights]);
 
@@ -269,15 +305,30 @@ export function App() {
           profile,
           formasi: item.formasi,
           overrideSkdTotal: nextSkdTotal,
-          passingGrade: appData.passingGrade,
-          modelParams: appData.modelParams,
-          prodiMap: appData.prodiMap,
         };
         worker.postMessage(payload);
       });
     },
     [appData, profile]
   );
+
+  const handleOpenDetail = useCallback((it: EvaluatedFormasi) => {
+    setActiveDetail(it);
+    const targetId = it.formasi.index.id;
+    const slug = it.formasi.index.instansi_slug;
+    if (slug && appDataRef.current?.meta.dataset_kind !== "imported_csv") {
+      void loadShardDetail(slug, targetId).then((det) => {
+        if (!det) return;
+        setActiveDetail((prev) => {
+          if (!prev || prev.formasi.index.id !== targetId) return prev;
+          return { ...prev, formasi: { ...prev.formasi, detail: det } };
+        });
+      });
+    }
+    void loadHistoryMap().then((map) => {
+      setHistoryMap((prev) => (Object.keys(prev).length > 0 ? prev : map));
+    });
+  }, []);
 
   const compareItems = useMemo(
     () => results.filter((r) => compareIds.includes(r.formasi.index.id)),
@@ -480,6 +531,7 @@ export function App() {
               <ResultsView
                 profile={profile}
                 prodiMap={appData.prodiMap}
+                formasiList={appData.formasi}
                 results={results}
                 meta={appData.meta}
                 isComputing={isComputing}
@@ -522,7 +574,7 @@ export function App() {
                     return [...prev, id];
                   })
                 }
-                onOpenDetail={(it) => setActiveDetail(it)}
+                onOpenDetail={handleOpenDetail}
                 onGoCompare={() => navigate("bandingkan")}
                 onImportCsvFile={handleImportCsvFile}
                 onNotify={notify}
@@ -547,7 +599,7 @@ export function App() {
 
       <DetailDialog
         item={activeDetail}
-        history={activeDetail ? (appData?.historyByFormasi[activeDetail.formasi.index.id] ?? []) : []}
+        history={activeDetail ? (historyMap[activeDetail.formasi.index.id] ?? []) : []}
         initialSkdTotal={currentSkdTotal}
         onRequestWhatIf={handleRequestWhatIf}
         onClose={() => setActiveDetail(null)}

@@ -14,55 +14,155 @@ function normalizeText(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
 }
 
-export function buildProdiCatalog(prodiMap: ProdiMapConfig): string[] {
-  const names = new Set<string>();
-  for (const entry of prodiMap.entries) {
-    names.add(entry.kanonik);
-    for (const s of entry.sinonim) names.add(s);
-    for (const r of entry.serumpun) names.add(r);
+const LOWERCASE_WORDS = new Set(["dan", "di", "ke", "dari", "yang", "untuk", "pada", "atau", "dengan"]);
+const ACRONYM_WORDS = new Set([
+  "S1", "S2", "S3", "D1", "D2", "D3", "D4", "SMA", "SMK", "SLTA", "MA",
+  "PGSD", "PGMI", "PAUD", "PGPAUD", "PIAUD", "PAI", "PBSI", "PPKN", "PKN",
+  "PJOK", "BK", "PLB", "DKV", "PWK", "SDM", "IPA", "IPS", "HI", "K3",
+  "IT", "TI", "SI", "TIK", "BUMN", "RS", "II", "III", "IV",
+]);
+
+function isCleanProdiLabel(raw: string): boolean {
+  const s = raw.trim().replace(/\s+/g, " ");
+  if (s.length < 3 || s.length > 70) return false;
+  if (!/^[A-Za-z]/.test(s)) return false;
+  const firstWord = s.split(" ")[0];
+  if (firstWord.length < 3 && !ACRONYM_WORDS.has(firstWord.toUpperCase())) return false;
+  const lower = s.toLowerCase();
+  if (
+    lower.includes("000.000") ||
+    lower.includes("direktorat jenderal") ||
+    lower.includes("inspektorat jenderal") ||
+    lower.includes("sekretariat jenderal") ||
+    lower.includes("tidak dapat") ||
+    lower.includes("melaksanakan") ||
+    lower.includes("sesuai kualifikasi") ||
+    lower === "laki-laki" ||
+    lower === "perempuan" ||
+    lower === "wanita" ||
+    lower === "pria"
+  ) {
+    return false;
   }
-  return Array.from(names).sort((a, b) => a.localeCompare(b, "id"));
+  return true;
 }
+
+function formatProdiDisplay(raw: string): string {
+  const cleaned = raw.trim().replace(/\s+/g, " ");
+  // If already mixed-case, keep as-is.
+  if (cleaned !== cleaned.toUpperCase() && cleaned !== cleaned.toLowerCase()) {
+    return cleaned;
+  }
+  return cleaned
+    .split(" ")
+    .map((word, idx) => {
+      const upper = word.toUpperCase();
+      if (ACRONYM_WORDS.has(upper)) return upper;
+      const lower = word.toLowerCase();
+      if (idx > 0 && LOWERCASE_WORDS.has(lower)) return lower;
+      return lower.charAt(0).toUpperCase() + lower.slice(1);
+    })
+    .join(" ");
+}
+
+export function buildProdiCatalog(
+  prodiMap: ProdiMapConfig,
+  formasiList?: FormasiCombined[]
+): string[] {
+  const byLower = new Map<string, string>();
+  const add = (label: string) => {
+    const norm = normalizeText(label);
+    if (!norm || byLower.has(norm)) return;
+    byLower.set(norm, formatProdiDisplay(label));
+  };
+
+  for (const entry of prodiMap.entries) {
+    add(entry.kanonik);
+    for (const s of entry.sinonim) add(s);
+    for (const r of entry.serumpun) add(r);
+  }
+
+  if (formasiList) {
+    for (const f of formasiList) {
+      for (const p of f.index.prodi_kanonik) {
+        if (isCleanProdiLabel(p)) add(p);
+      }
+      for (const p of f.detail.prodi_mentah) {
+        if (isCleanProdiLabel(p)) add(p);
+      }
+    }
+  }
+
+  return Array.from(byLower.values()).sort((a, b) => a.localeCompare(b, "id"));
+}
+
+type ResolvedProdi = { kanonik: string | null; serumpunTargets: string[]; fuzzyMatched: boolean };
+
+const prodiResolveCache = new WeakMap<ProdiMapConfig, Map<string, ResolvedProdi>>();
+const prodiFuseCache = new WeakMap<ProdiMapConfig, Fuse<{ label: string; kanonik: string }>>();
 
 export function resolveUserProdi(
   rawProdi: string,
   prodiMap: ProdiMapConfig
-): { kanonik: string | null; serumpunTargets: string[]; fuzzyMatched: boolean } {
+): ResolvedProdi {
   const query = normalizeText(rawProdi);
   if (!query) {
     return { kanonik: null, serumpunTargets: [], fuzzyMatched: false };
   }
 
+  let cache = prodiResolveCache.get(prodiMap);
+  if (!cache) {
+    cache = new Map();
+    prodiResolveCache.set(prodiMap, cache);
+  }
+  const cached = cache.get(query);
+  if (cached) return cached;
+
+  let resolved: ResolvedProdi | null = null;
+
   for (const entry of prodiMap.entries) {
     if (normalizeText(entry.kanonik) === query) {
-      return { kanonik: entry.kanonik, serumpunTargets: entry.serumpun, fuzzyMatched: false };
+      resolved = { kanonik: entry.kanonik, serumpunTargets: entry.serumpun, fuzzyMatched: false };
+      break;
     }
     if (entry.sinonim.some((s) => normalizeText(s) === query)) {
-      return { kanonik: entry.kanonik, serumpunTargets: entry.serumpun, fuzzyMatched: false };
+      resolved = { kanonik: entry.kanonik, serumpunTargets: entry.serumpun, fuzzyMatched: false };
+      break;
     }
   }
 
-  const serumpunHits: string[] = [];
-  for (const entry of prodiMap.entries) {
-    if (entry.serumpun.some((s) => normalizeText(s) === query)) {
-      serumpunHits.push(entry.kanonik);
+  if (!resolved) {
+    const serumpunHits: string[] = [];
+    for (const entry of prodiMap.entries) {
+      if (entry.serumpun.some((s) => normalizeText(s) === query)) {
+        serumpunHits.push(entry.kanonik);
+      }
+    }
+    if (serumpunHits.length > 0) {
+      resolved = { kanonik: null, serumpunTargets: serumpunHits, fuzzyMatched: false };
     }
   }
-  if (serumpunHits.length > 0) {
-    return { kanonik: null, serumpunTargets: serumpunHits, fuzzyMatched: false };
+
+  if (!resolved) {
+    let fuse = prodiFuseCache.get(prodiMap);
+    if (!fuse) {
+      const fuseItems = prodiMap.entries.flatMap((entry) => [
+        { label: entry.kanonik, kanonik: entry.kanonik },
+        ...entry.sinonim.map((s) => ({ label: s, kanonik: entry.kanonik })),
+      ]);
+      fuse = new Fuse(fuseItems, { keys: ["label"], threshold: 0.32, includeScore: true });
+      prodiFuseCache.set(prodiMap, fuse);
+    }
+    const result = fuse.search(query)[0];
+    if (result && (result.score ?? 1) <= 0.32) {
+      resolved = { kanonik: result.item.kanonik, serumpunTargets: [], fuzzyMatched: true };
+    } else {
+      resolved = { kanonik: null, serumpunTargets: [], fuzzyMatched: false };
+    }
   }
 
-  const fuseItems = prodiMap.entries.flatMap((entry) => [
-    { label: entry.kanonik, kanonik: entry.kanonik },
-    ...entry.sinonim.map((s) => ({ label: s, kanonik: entry.kanonik })),
-  ]);
-  const fuse = new Fuse(fuseItems, { keys: ["label"], threshold: 0.32, includeScore: true });
-  const result = fuse.search(query)[0];
-  if (result && (result.score ?? 1) <= 0.32) {
-    return { kanonik: result.item.kanonik, serumpunTargets: [], fuzzyMatched: true };
-  }
-
-  return { kanonik: null, serumpunTargets: [], fuzzyMatched: false };
+  cache.set(query, resolved);
+  return resolved;
 }
 
 export function matchProdi(
@@ -98,29 +198,47 @@ export function matchProdi(
   }
 
   // Fuzzy check against raw formasi prodi list for non-standard names.
-  const fuse = new Fuse(
-    [...formasi.detail.prodi_mentah, ...formasi.index.prodi_kanonik],
-    { threshold: 0.35, includeScore: true }
-  );
-  const hit = fuse.search(query)[0];
-  if (hit && (hit.score ?? 1) <= 0.35) {
-    return "perlu_dicek";
+  // Fast pre-filter: skip Fuse instantiation if no 3-char prefix/substring overlaps.
+  const combinedTargets = [...formasi.detail.prodi_mentah, ...formasi.index.prodi_kanonik];
+  const probe = query.length >= 3 ? query.slice(0, 3) : query;
+  const probeMid = query.length >= 6 ? query.slice(Math.floor(query.length / 2), Math.floor(query.length / 2) + 3) : "";
+  const hasRoughOverlap = combinedTargets.some((t) => {
+    const nt = normalizeText(t);
+    return nt.includes(probe) || (probeMid !== "" && nt.includes(probeMid));
+  });
+  if (hasRoughOverlap) {
+    const fuse = new Fuse(combinedTargets, { threshold: 0.35, includeScore: true });
+    const hit = fuse.search(query)[0];
+    if (hit && (hit.score ?? 1) <= 0.35) {
+      return "perlu_dicek";
+    }
   }
 
   return "tidak_cocok";
 }
 
+const ageCache = new Map<string, number | null>();
+
 export function computeAgeAtDate(birthDateIso: string, targetDateIso: string): number | null {
   if (!birthDateIso || !targetDateIso) return null;
+  const cacheKey = `${birthDateIso}|${targetDateIso}`;
+  if (ageCache.has(cacheKey)) {
+    return ageCache.get(cacheKey) ?? null;
+  }
   const birth = new Date(`${birthDateIso}T00:00:00Z`);
   const target = new Date(`${targetDateIso}T00:00:00Z`);
-  if (Number.isNaN(birth.getTime()) || Number.isNaN(target.getTime())) return null;
+  if (Number.isNaN(birth.getTime()) || Number.isNaN(target.getTime())) {
+    ageCache.set(cacheKey, null);
+    return null;
+  }
 
   let age = target.getUTCFullYear() - birth.getUTCFullYear();
   const monthDiff = target.getUTCMonth() - birth.getUTCMonth();
   if (monthDiff < 0 || (monthDiff === 0 && target.getUTCDate() < birth.getUTCDate())) {
     age -= 1;
   }
+  if (ageCache.size > 500) ageCache.clear();
+  ageCache.set(cacheKey, age);
   return age;
 }
 
