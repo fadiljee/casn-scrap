@@ -472,9 +472,23 @@ export function ResultsView({
                         profile.sertifikasi.filter((item) => item !== s)
                       )
                     }
-                    className="rounded-full bg-[var(--sky-100)] px-2.5 py-1 text-xs font-semibold text-[var(--primary-deep)]"
+                    aria-label={`Hapus sertifikasi ${s}`}
+                    className="inline-flex min-h-[32px] items-center gap-1.5 rounded-full bg-[var(--sky-100)] px-3 py-1 text-xs font-semibold text-[var(--primary-deep)] transition-colors hover:bg-[var(--sky-200)]"
                   >
-                    {s} ×
+                    <span>{s}</span>
+                    <svg
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M18 6 6 18M6 6l12 12" />
+                    </svg>
                   </button>
                 ))}
               </div>

@@ -545,6 +545,7 @@ dialog::backdrop {
   padding: 1rem;
   border-bottom: 1px solid var(--line);
   font-weight: 700;
+  vertical-align: top;
 }
 
 .compare-table tbody th {

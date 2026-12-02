@@ -1,4 +1,9 @@
-import { exportDeadlinesIcs, exportShortlistCsv, formatPct } from "../engine/export";
+import {
+  exportDeadlinesIcs,
+  exportShortlistCsv,
+  formatIndonesianLabel,
+  formatPct,
+} from "../engine/export";
 import type { EvaluatedFormasi } from "../engine/types";
 import { StatusBadge } from "./OpportunityMeter";
 
@@ -172,21 +177,36 @@ export function CompareView({
               <tr>
                 <th scope="col">Aspek</th>
                 {items.map((it) => (
-                  <th key={it.formasi.index.id} scope="col">
-                    <div className="flex items-start justify-between gap-2">
-                      <div>
-                        <div className="font-semibold">{it.formasi.index.jabatan}</div>
-                        <div className="mt-0.5 text-xs font-normal text-[var(--ink-2)]">
+                  <th key={it.formasi.index.id} scope="col" className="min-w-[200px]">
+                    <div className="flex items-start justify-between gap-2.5">
+                      <div className="min-w-0">
+                        <div className="font-semibold leading-snug">
+                          {formatIndonesianLabel(it.formasi.index.jabatan)}
+                        </div>
+                        <div className="mt-1 text-xs font-normal text-[var(--ink-2)]">
                           {it.formasi.index.instansi}
                         </div>
                       </div>
                       <button
                         type="button"
                         onClick={() => onRemove(it.formasi.index.id)}
-                        className="no-print inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--white)] text-sm font-semibold"
-                        aria-label={`Hapus ${it.formasi.index.jabatan} dari perbandingan`}
+                        className="no-print inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--white)] text-[var(--ink-2)] transition-colors hover:border-[var(--st-err-ink)] hover:bg-[var(--st-err-bg)] hover:text-[var(--st-err-ink)]"
+                        aria-label={`Hapus ${formatIndonesianLabel(it.formasi.index.jabatan)} dari perbandingan`}
+                        title="Hapus dari perbandingan"
                       >
-                        ×
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M18 6 6 18M6 6l12 12" />
+                        </svg>
                       </button>
                     </div>
                   </th>

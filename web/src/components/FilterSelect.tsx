@@ -138,9 +138,21 @@ export function FilterSelect({
                   onChange("");
                   setOpen(false);
                 }}
-                className="inline-flex h-7 w-7 items-center justify-center rounded-full text-xs font-bold text-[var(--ink-2)] hover:bg-[var(--surface)]"
+                className="inline-flex h-7 w-7 items-center justify-center rounded-full text-[var(--ink-2)] transition-colors hover:bg-[var(--surface)] hover:text-[var(--ink)]"
               >
-                ×
+                <svg
+                  width="13"
+                  height="13"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M18 6 6 18M6 6l12 12" />
+                </svg>
               </button>
             )}
             <button
