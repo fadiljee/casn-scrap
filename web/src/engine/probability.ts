@@ -242,8 +242,9 @@ export function estimateProbability(
         }
       : baseSkd;
 
+  const effectiveJenjang = profile.jenjang || formasi.index.jenjang[0] || "S1";
   const dist =
-    modelParams.distribusi_skd_nasional[profile.jenjang] || modelParams.distribusi_skd_nasional.S1;
+    modelParams.distribusi_skd_nasional[effectiveJenjang] || modelParams.distribusi_skd_nasional.S1;
   const growth = getGrowthRange(
     formasi.index.tenggat_tutup || modelParams.tanggal_penutupan_default,
     referenceDateIso,
@@ -317,7 +318,7 @@ export function estimateProbability(
   const asumsi: string[] = [
     `Batas peserta ke SKB: ${sel.m_skb_default}x kuota (${sel.m_skb_default * formasi.index.kuota} peserta).`,
     `Proporsi lolos administrasi (r_adm): ${(sel.r_adm_default * 100).toFixed(0)}%, kehadiran SKD: ${(sel.r_hadir_default * 100).toFixed(0)}%.`,
-    `Distribusi skor SKD pesaing (${profile.jenjang}): rata-rata ${dist.mu}, simpangan baku ${dist.sigma}.`,
+    `Distribusi skor SKD pesaing (${effectiveJenjang}): rata-rata ${dist.mu}, simpangan baku ${dist.sigma}.`,
     `Proyeksi pertumbuhan pelamar menuju tutup (${growth.sisaHari} hari): ${growth.min.toFixed(2)}x sampai ${growth.max.toFixed(2)}x.`,
     `Pengali kekuatan SKB (${profile.kekuatanSkb.replace("_", " ")}): ${skbMult.toFixed(1)}x terhadap baseline 1/${sel.m_skb_default}.`,
   ];

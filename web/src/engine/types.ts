@@ -19,13 +19,13 @@ export type KeyakinanLevel = "hijau" | "kuning" | "merah";
 export type PeluangLabel = "Tinggi" | "Sedang" | "Rendah" | "Sangat rendah";
 
 export interface UserProfile {
-  jenjang: Jenjang;
+  jenjang: Jenjang | "";
   prodi: string;
   akreditasi: string;
-  tahunLulus: number;
-  ipk: number;
+  tahunLulus: number | null;
+  ipk: number | null;
   ipkSkala: number;
-  tanggalLahir: string; // YYYY-MM-DD
+  tanggalLahir: string; // YYYY-MM-DD, kosong = tidak difilter
   jenisKelamin: "L" | "P" | "";
   disabilitas: boolean;
   cumlaude: boolean;

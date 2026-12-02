@@ -1,11 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CompareView } from "./components/CompareView";
 import { DetailDialog } from "./components/DetailDialog";
-import { ProfileWizard } from "./components/ProfileWizard";
 import { ResultsView } from "./components/ResultsView";
 import { ThemeToggle } from "./components/ThemeToggle";
 import { loadInitialAppData, type LoadedAppData } from "./data/loader";
-import { INDONESIA_PROVINCES } from "./data/provinces";
 import { parseFormasiCsv } from "./engine/csvImport";
 import type {
   EvaluatedFormasi,
@@ -15,18 +13,18 @@ import type {
 } from "./engine/types";
 import type { WorkerRequest, WorkerResponse } from "./engine/worker";
 
-type RouteView = "profil" | "hasil" | "bandingkan";
+type RouteView = "jelajah" | "bandingkan";
 
-const STORAGE_KEY = "cpns-matcher-profile-v1";
+const STORAGE_KEY = "cpns-matcher-filters-v2";
 
-const DEFAULT_PROFILE: UserProfile = {
-  jenjang: "S1",
+const DEFAULT_FILTER_PROFILE: UserProfile = {
+  jenjang: "",
   prodi: "",
-  akreditasi: "B",
-  tahunLulus: 2024,
-  ipk: 3.25,
+  akreditasi: "",
+  tahunLulus: null,
+  ipk: null,
   ipkSkala: 4,
-  tanggalLahir: "2001-01-15",
+  tanggalLahir: "",
   jenisKelamin: "",
   disabilitas: false,
   cumlaude: false,
@@ -36,42 +34,17 @@ const DEFAULT_PROFILE: UserProfile = {
   preferensiInstansi: [],
   sertifikasi: [],
   skdMode: "kosong",
-  skdTwk: 95,
-  skdTiu: 120,
-  skdTkp: 185,
-  skdTotal: 400,
-  kekuatanSkb: "rata_rata",
-};
-
-const DEMO_PROFILE: UserProfile = {
-  jenjang: "S1",
-  prodi: "Akuntansi",
-  akreditasi: "A",
-  tahunLulus: 2024,
-  ipk: 3.48,
-  ipkSkala: 4,
-  tanggalLahir: "2001-06-20",
-  jenisKelamin: "L",
-  disabilitas: false,
-  cumlaude: false,
-  domisiliProvinsi: "DKI Jakarta",
-  preferensiLokasi: ["DKI Jakarta", "Jawa Barat"],
-  bersediaDiManaSaja: true,
-  preferensiInstansi: ["Kementerian Keuangan", "Pemerintah Provinsi DKI Jakarta"],
-  sertifikasi: [],
-  skdMode: "komponen",
-  skdTwk: 105,
-  skdTiu: 135,
-  skdTkp: 192,
-  skdTotal: 432,
+  skdTwk: null,
+  skdTiu: null,
+  skdTkp: null,
+  skdTotal: null,
   kekuatanSkb: "rata_rata",
 };
 
 function readRouteFromHash(): RouteView {
   const hash = window.location.hash.replace(/^#\/?/, "");
-  if (hash === "hasil") return "hasil";
   if (hash === "bandingkan") return "bandingkan";
-  return "profil";
+  return "jelajah";
 }
 
 export function App() {
@@ -91,11 +64,11 @@ export function App() {
   const [profile, setProfile] = useState<UserProfile>(() => {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) return { ...DEFAULT_PROFILE, ...JSON.parse(raw) };
+      if (raw) return { ...DEFAULT_FILTER_PROFILE, ...JSON.parse(raw) };
     } catch {
       // ignore storage errors
     }
-    return DEFAULT_PROFILE;
+    return DEFAULT_FILTER_PROFILE;
   });
 
   const [weights, setWeights] = useState<PreferenceWeights>({
@@ -116,7 +89,7 @@ export function App() {
   const pendingWhatIfRef = useRef<Map<number, (res: ProbabilityResult) => void>>(new Map());
 
   const navigate = useCallback((next: RouteView) => {
-    window.location.hash = `#/${next}`;
+    window.location.hash = next === "jelajah" ? "#/" : `#/${next}`;
     setRoute(next);
     window.scrollTo({ top: 0 });
   }, []);
@@ -151,8 +124,10 @@ export function App() {
     worker.onmessage = (event: MessageEvent<WorkerResponse>) => {
       const msg = event.data;
       if (msg.type === "evaluate_all_result") {
-        setResults(msg.results);
-        setIsComputing(false);
+        if (msg.requestId === reqIdRef.current) {
+          setResults(msg.results);
+          setIsComputing(false);
+        }
       } else if (msg.type === "what_if_result") {
         const resolver = pendingWhatIfRef.current.get(msg.requestId);
         if (resolver) {
@@ -168,6 +143,29 @@ export function App() {
     };
   }, []);
 
+  // Automatically re-evaluate probabilities whenever data or filters change (debounced slightly for smooth typing).
+  useEffect(() => {
+    if (!appData || !workerRef.current) return;
+    setIsComputing(true);
+    const timer = window.setTimeout(() => {
+      const worker = workerRef.current;
+      if (!worker) return;
+      const requestId = ++reqIdRef.current;
+      const payload: WorkerRequest = {
+        type: "evaluate_all",
+        requestId,
+        profile,
+        formasiList: appData.formasi,
+        weights,
+        passingGrade: appData.passingGrade,
+        modelParams: appData.modelParams,
+        prodiMap: appData.prodiMap,
+      };
+      worker.postMessage(payload);
+    }, 120);
+    return () => window.clearTimeout(timer);
+  }, [appData, profile, weights]);
+
   useEffect(() => {
     if (!rememberLocal) return;
     try {
@@ -176,33 +174,6 @@ export function App() {
       // ignore storage quota errors
     }
   }, [profile, rememberLocal]);
-
-  const runEvaluation = useCallback(
-    (targetProfile: UserProfile, data: LoadedAppData, targetWeights: PreferenceWeights) => {
-      const worker = workerRef.current;
-      if (!worker) return;
-      setIsComputing(true);
-      const requestId = ++reqIdRef.current;
-      const payload: WorkerRequest = {
-        type: "evaluate_all",
-        requestId,
-        profile: targetProfile,
-        formasiList: data.formasi,
-        weights: targetWeights,
-        passingGrade: data.passingGrade,
-        modelParams: data.modelParams,
-        prodiMap: data.prodiMap,
-      };
-      worker.postMessage(payload);
-    },
-    []
-  );
-
-  const handleSubmitProfile = () => {
-    if (!appData) return;
-    runEvaluation(profile, appData, weights);
-    navigate("hasil");
-  };
 
   const handleImportCsvFile = async (file: File) => {
     if (!appData) return;
@@ -233,7 +204,6 @@ export function App() {
           parsed.warnings.length > 0 ? ` (${parsed.warnings.length} baris dilewati.)` : ""
         }`
       );
-      runEvaluation(profile, nextData, weights);
     } catch {
       setImportMessage("Gagal membaca file CSV. Pastikan format UTF-8 valid.");
     }
@@ -265,23 +235,6 @@ export function App() {
     [appData, profile]
   );
 
-  const provinces = useMemo(() => {
-    const merged = new Set<string>(INDONESIA_PROVINCES);
-    if (appData) {
-      for (const f of appData.formasi) {
-        if (f.index.lokasi_provinsi && f.index.lokasi_provinsi !== "Nasional") {
-          merged.add(f.index.lokasi_provinsi);
-        }
-      }
-    }
-    return Array.from(merged).sort((a, b) => a.localeCompare(b, "id"));
-  }, [appData]);
-
-  const institutions = useMemo(() => {
-    if (!appData) return [];
-    return Array.from(new Set(appData.formasi.map((f) => f.index.instansi))).sort();
-  }, [appData]);
-
   const compareItems = useMemo(
     () => results.filter((r) => compareIds.includes(r.formasi.index.id)),
     [results, compareIds]
@@ -308,7 +261,7 @@ export function App() {
         Lewati ke konten utama
       </a>
 
-      {/* Anti-phishing bar (PRD Risk R8 & Skill S5) */}
+      {/* Anti-phishing bar */}
       <div className="no-print border-b border-[var(--border)] bg-[var(--surface-alt)] px-4 py-2 text-xs text-[var(--ink-muted)]">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2">
           <span>
@@ -328,7 +281,14 @@ export function App() {
 
       <header className="no-print border-b border-[var(--border)] bg-[var(--surface)]">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3.5">
-          <div className="flex items-center gap-3">
+          <a
+            href="#/"
+            onClick={(e) => {
+              e.preventDefault();
+              navigate("jelajah");
+            }}
+            className="flex items-center gap-3 text-inherit no-underline"
+          >
             <span
               className="inline-flex h-9 w-9 items-center justify-center rounded-[var(--radius-control)] font-bold text-sm"
               style={{ background: "var(--accent)", color: "var(--accent-ink)" }}
@@ -339,30 +299,26 @@ export function App() {
             <div>
               <span className="block text-base font-bold leading-tight">CPNS Matcher</span>
               <span className="block text-xs text-[var(--ink-muted)]">
-                Pencocokan Formasi & Estimasi Peluang 2026
+                Jelajah Formasi & Rasio Peluang CPNS 2026
               </span>
             </div>
-          </div>
+          </a>
 
           <nav aria-label="Navigasi utama" className="flex flex-wrap items-center gap-2">
             {(
               [
-                ["profil", "1. Data Diri"],
-                ["hasil", `2. Hasil${results.length > 0 ? ` (${results.length})` : ""}`],
-                ["bandingkan", `3. Bandingkan (${compareIds.length})`],
+                ["jelajah", "Jelajah Formasi"],
+                ["bandingkan", `Bandingkan (${compareIds.length})`],
               ] as const
             ).map(([key, label]) => {
               const active = route === key;
               return (
                 <a
                   key={key}
-                  href={`#/${key}`}
+                  href={key === "jelajah" ? "#/" : `#/${key}`}
                   aria-current={active ? "page" : undefined}
                   onClick={(e) => {
                     e.preventDefault();
-                    if (key === "hasil" && results.length === 0 && appData && profile.prodi.trim()) {
-                      runEvaluation(profile, appData, weights);
-                    }
                     navigate(key);
                   }}
                   className="inline-flex min-h-[44px] items-center rounded-[var(--radius-control)] border px-3 text-sm font-semibold no-underline"
@@ -404,16 +360,25 @@ export function App() {
 
         {!loadingData && !loadError && appData && (
           <>
-            {route === "profil" && (
-              <ProfileWizard
+            {route === "jelajah" && (
+              <ResultsView
                 profile={profile}
-                weights={weights}
                 prodiMap={appData.prodiMap}
-                provinces={provinces}
-                institutions={institutions}
+                results={results}
+                meta={appData.meta}
+                isComputing={isComputing}
+                compareIds={compareIds}
                 rememberLocal={rememberLocal}
                 onChangeProfile={setProfile}
-                onChangeWeights={setWeights}
+                onResetProfile={() => {
+                  setProfile(DEFAULT_FILTER_PROFILE);
+                  try {
+                    localStorage.removeItem(STORAGE_KEY);
+                  } catch {
+                    // ignore
+                  }
+                  setRememberLocal(false);
+                }}
                 onToggleRememberLocal={(checked) => {
                   setRememberLocal(checked);
                   if (!checked) {
@@ -424,28 +389,6 @@ export function App() {
                     }
                   }
                 }}
-                onClearLocal={() => {
-                  try {
-                    localStorage.removeItem(STORAGE_KEY);
-                  } catch {
-                    // ignore
-                  }
-                  setRememberLocal(false);
-                  setProfile(DEFAULT_PROFILE);
-                  setResults([]);
-                  setCompareIds([]);
-                }}
-                onLoadDemoProfile={() => setProfile(DEMO_PROFILE)}
-                onSubmit={handleSubmitProfile}
-              />
-            )}
-
-            {route === "hasil" && (
-              <ResultsView
-                results={results}
-                meta={appData.meta}
-                isComputing={isComputing}
-                compareIds={compareIds}
                 onToggleCompare={(id) =>
                   setCompareIds((prev) =>
                     prev.includes(id)
@@ -457,7 +400,6 @@ export function App() {
                 }
                 onOpenDetail={(it) => setActiveDetail(it)}
                 onGoCompare={() => navigate("bandingkan")}
-                onEditProfile={() => navigate("profil")}
                 onImportCsvFile={handleImportCsvFile}
                 importMessage={importMessage}
               />
@@ -467,7 +409,7 @@ export function App() {
               <CompareView
                 items={compareItems}
                 onRemove={(id) => setCompareIds((prev) => prev.filter((x) => x !== id))}
-                onBackToResults={() => navigate("hasil")}
+                onBackToResults={() => navigate("jelajah")}
               />
             )}
           </>

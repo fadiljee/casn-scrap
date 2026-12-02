@@ -167,6 +167,31 @@ describe("CPNS Matcher Engine", () => {
     expect(scored[0].strategisScore).toBeGreaterThan(0);
   });
 
+  it("allows empty filter profile on landing explorer and still computes probability range", () => {
+    const emptyProfile: UserProfile = {
+      ...sampleProfile,
+      jenjang: "",
+      prodi: "",
+      akreditasi: "",
+      tahunLulus: null,
+      ipk: null,
+      tanggalLahir: "",
+      jenisKelamin: "",
+      domisiliProvinsi: "",
+      skdMode: "kosong",
+      skdTwk: null,
+      skdTiu: null,
+      skdTkp: null,
+      skdTotal: null,
+    };
+    const filter = evaluateHardFilter(emptyProfile, sampleFormasi, prodiMap, modelParams);
+    expect(filter.status).toBe("LOLOS");
+    const prob = estimateProbability(emptyProfile, sampleFormasi, filter, passingGrade, modelParams);
+    expect(prob.p10).toBeLessThanOrEqual(prob.p50);
+    expect(prob.p50).toBeLessThanOrEqual(prob.p90);
+    expect(prob.rasioSekarang).toBeCloseTo(148 / 5, 2);
+  });
+
   it("parses uploaded CSV safely", () => {
     const csv = [
       "id,instansi,unit_kerja,jabatan,jenis_formasi,lokasi_provinsi,lokasi_detail,jenjang,prodi,kuota,pelamar,submit,tenggat_tutup",

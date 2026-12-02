@@ -140,8 +140,14 @@ export function evaluateHardFilter(
   const alasanGagal: string[] = [];
   const alasanPerluDicek: string[] = [];
 
-  // 1. Jenjang pendidikan
-  if (formasi.index.jenjang.includes(profile.jenjang)) {
+  // 1. Jenjang pendidikan (opsional saat filter belum dipilih)
+  if (!profile.jenjang) {
+    checks.push({
+      kriteria: "Jenjang pendidikan",
+      status: "pass",
+      pesan: `Menerima jenjang: ${formasi.index.jenjang.join(", ")}.`,
+    });
+  } else if (formasi.index.jenjang.includes(profile.jenjang)) {
     checks.push({
       kriteria: "Jenjang pendidikan",
       status: "pass",
@@ -153,9 +159,17 @@ export function evaluateHardFilter(
     checks.push({ kriteria: "Jenjang pendidikan", status: "fail", pesan: msg });
   }
 
-  // 2. Program studi / jurusan
-  const prodiMatch = matchProdi(profile.prodi, formasi, prodiMap);
-  if (prodiMatch === "persis") {
+  // 2. Program studi / jurusan (opsional saat filter prodi kosong)
+  const prodiMatch: ProdiMatchLevel = profile.prodi.trim()
+    ? matchProdi(profile.prodi, formasi, prodiMap)
+    : "persis";
+  if (!profile.prodi.trim()) {
+    checks.push({
+      kriteria: "Jurusan / prodi",
+      status: "pass",
+      pesan: `Kualifikasi prodi: ${formasi.detail.prodi_mentah.join(", ")}.`,
+    });
+  } else if (prodiMatch === "persis") {
     checks.push({
       kriteria: "Jurusan / prodi",
       status: "pass",
@@ -175,8 +189,16 @@ export function evaluateHardFilter(
     checks.push({ kriteria: "Jurusan / prodi", status: "fail", pesan: msg });
   }
 
-  // 3. Akreditasi prodi
-  if (formasi.detail.akreditasi_min) {
+  // 3. Akreditasi prodi (hanya memfilter jika pengguna memilih akreditasi)
+  if (!profile.akreditasi) {
+    checks.push({
+      kriteria: "Akreditasi prodi",
+      status: "pass",
+      pesan: formasi.detail.akreditasi_min
+        ? `Minimum akreditasi: ${formasi.detail.akreditasi_min}.`
+        : "Akreditasi minimum tidak tercantum; cek pengumuman instansi.",
+    });
+  } else if (formasi.detail.akreditasi_min) {
     const minRank = getAkreditasiRank(formasi.detail.akreditasi_min, modelParams.urutan_akreditasi);
     const userRank = getAkreditasiRank(profile.akreditasi, modelParams.urutan_akreditasi);
     if (minRank >= 0 && userRank >= 0) {
@@ -205,19 +227,27 @@ export function evaluateHardFilter(
     alasanPerluDicek.push("Syarat akreditasi minimum tidak tercantum.");
   }
 
-  // 4. IPK
+  // 4. IPK (hanya memfilter jika pengguna mengisi IPK)
   if (formasi.detail.ipk_min !== null) {
-    const normalizedIpk = profile.ipkSkala > 0 ? (profile.ipk / profile.ipkSkala) * 4.0 : profile.ipk;
-    if (normalizedIpk >= formasi.detail.ipk_min) {
+    if (profile.ipk === null) {
       checks.push({
         kriteria: "IPK minimum",
         status: "pass",
-        pesan: `Memenuhi (IPK ${normalizedIpk.toFixed(2)} >= ${formasi.detail.ipk_min.toFixed(2)}).`,
+        pesan: `Syarat IPK minimum: ${formasi.detail.ipk_min.toFixed(2)}.`,
       });
     } else {
-      const msg = `IPK ${normalizedIpk.toFixed(2)} di bawah minimum ${formasi.detail.ipk_min.toFixed(2)}.`;
-      alasanGagal.push(msg);
-      checks.push({ kriteria: "IPK minimum", status: "fail", pesan: msg });
+      const normalizedIpk = profile.ipkSkala > 0 ? (profile.ipk / profile.ipkSkala) * 4.0 : profile.ipk;
+      if (normalizedIpk >= formasi.detail.ipk_min) {
+        checks.push({
+          kriteria: "IPK minimum",
+          status: "pass",
+          pesan: `Memenuhi (IPK ${normalizedIpk.toFixed(2)} >= ${formasi.detail.ipk_min.toFixed(2)}).`,
+        });
+      } else {
+        const msg = `IPK ${normalizedIpk.toFixed(2)} di bawah minimum ${formasi.detail.ipk_min.toFixed(2)}.`;
+        alasanGagal.push(msg);
+        checks.push({ kriteria: "IPK minimum", status: "fail", pesan: msg });
+      }
     }
   } else {
     checks.push({
@@ -227,31 +257,41 @@ export function evaluateHardFilter(
     });
   }
 
-  // 5. Usia pada tanggal penutupan pendaftaran
+  // 5. Usia pada tanggal penutupan pendaftaran (opsional jika tanggal lahir belum diisi)
   const closeDate = formasi.index.tenggat_tutup || modelParams.tanggal_penutupan_default;
-  const age = computeAgeAtDate(profile.tanggalLahir, closeDate);
-  if (age === null) {
-    const msg = "Tanggal lahir belum valid untuk menghitung usia saat penutupan.";
-    alasanPerluDicek.push(msg);
-    checks.push({ kriteria: "Batas usia", status: "check", pesan: msg });
-  } else if (age >= formasi.detail.usia_min && age <= formasi.detail.usia_max) {
+  if (!profile.tanggalLahir) {
     checks.push({
       kriteria: "Batas usia",
       status: "pass",
-      pesan: `Usia ${age} tahun pada ${closeDate} (rentang ${formasi.detail.usia_min} sampai ${formasi.detail.usia_max} tahun).`,
+      pesan: `Rentang usia: ${formasi.detail.usia_min} sampai ${formasi.detail.usia_max} tahun (per ${closeDate}).`,
     });
   } else {
-    const msg = `Usia ${age} tahun di luar rentang ${formasi.detail.usia_min} sampai ${formasi.detail.usia_max} tahun pada ${closeDate}.`;
-    alasanGagal.push(msg);
-    checks.push({ kriteria: "Batas usia", status: "fail", pesan: msg });
+    const age = computeAgeAtDate(profile.tanggalLahir, closeDate);
+    if (age === null) {
+      const msg = "Tanggal lahir belum valid untuk menghitung usia saat penutupan.";
+      alasanPerluDicek.push(msg);
+      checks.push({ kriteria: "Batas usia", status: "check", pesan: msg });
+    } else if (age >= formasi.detail.usia_min && age <= formasi.detail.usia_max) {
+      checks.push({
+        kriteria: "Batas usia",
+        status: "pass",
+        pesan: `Usia ${age} tahun pada ${closeDate} (rentang ${formasi.detail.usia_min} sampai ${formasi.detail.usia_max} tahun).`,
+      });
+    } else {
+      const msg = `Usia ${age} tahun di luar rentang ${formasi.detail.usia_min} sampai ${formasi.detail.usia_max} tahun pada ${closeDate}.`;
+      alasanGagal.push(msg);
+      checks.push({ kriteria: "Batas usia", status: "fail", pesan: msg });
+    }
   }
 
   // 6. Jenis formasi (gender, disabilitas, cumlaude, domisili)
   if (formasi.detail.gender_khusus !== "semua") {
     if (!profile.jenisKelamin) {
-      const msg = `Formasi khusus jenis kelamin ${formasi.detail.gender_khusus === "L" ? "Pria" : "Wanita"}; isi jenis kelamin untuk kepastian.`;
-      alasanPerluDicek.push(msg);
-      checks.push({ kriteria: "Syarat jenis kelamin", status: "check", pesan: msg });
+      checks.push({
+        kriteria: "Syarat jenis kelamin",
+        status: "check",
+        pesan: `Formasi khusus ${formasi.detail.gender_khusus === "L" ? "Pria" : "Wanita"}.`,
+      });
     } else if (profile.jenisKelamin !== formasi.detail.gender_khusus) {
       const msg = `Formasi khusus ${formasi.detail.gender_khusus === "L" ? "Pria" : "Wanita"}.`;
       alasanGagal.push(msg);
@@ -261,20 +301,14 @@ export function evaluateHardFilter(
     }
   }
 
-  if (formasi.index.jenis_formasi === "disabilitas" && !profile.disabilitas) {
-    const msg = "Formasi khusus jalur Penyandang Disabilitas.";
-    alasanGagal.push(msg);
-    checks.push({ kriteria: "Jalur afirmasi", status: "fail", pesan: msg });
-  } else if (formasi.index.jenis_formasi === "cumlaude" && !profile.cumlaude) {
-    const msg = "Formasi khusus jalur Lulusan Terbaik (Cumlaude).";
-    alasanGagal.push(msg);
-    checks.push({ kriteria: "Jalur afirmasi", status: "fail", pesan: msg });
-  } else if (formasi.detail.domisili_wajib.length > 0) {
-    if (!profile.domisiliProvinsi) {
-      const msg = `Formasi mensyaratkan domisili/asal daerah (${formasi.detail.domisili_wajib.join(", ")}).`;
-      alasanPerluDicek.push(msg);
-      checks.push({ kriteria: "Domisili / daerah", status: "check", pesan: msg });
-    } else if (
+  if (formasi.index.jenis_formasi === "disabilitas" && profile.disabilitas) {
+    checks.push({ kriteria: "Jalur afirmasi", status: "pass", pesan: "Sesuai jalur Penyandang Disabilitas." });
+  } else if (formasi.index.jenis_formasi === "cumlaude" && profile.cumlaude) {
+    checks.push({ kriteria: "Jalur afirmasi", status: "pass", pesan: "Sesuai jalur Lulusan Terbaik (Cumlaude)." });
+  }
+
+  if (formasi.detail.domisili_wajib.length > 0 && profile.domisiliProvinsi) {
+    if (
       !formasi.detail.domisili_wajib.some(
         (prov) => normalizeText(prov) === normalizeText(profile.domisiliProvinsi)
       )
@@ -289,24 +323,38 @@ export function evaluateHardFilter(
         pesan: `Sesuai cakupan daerah (${profile.domisiliProvinsi}).`,
       });
     }
+  } else if (formasi.detail.domisili_wajib.length > 0) {
+    checks.push({
+      kriteria: "Domisili / daerah",
+      status: "check",
+      pesan: `Khusus domisili: ${formasi.detail.domisili_wajib.join(", ")}.`,
+    });
   }
 
-  // 7. Sertifikasi wajib
+  // 7. Sertifikasi wajib (hanya memfilter bila pengguna mengisi daftar sertifikasi, atau tampilkan syaratnya)
   if (formasi.detail.sertifikasi_wajib.length > 0) {
-    const owned = profile.sertifikasi.map(normalizeText);
-    const missing = formasi.detail.sertifikasi_wajib.filter(
-      (req) => !owned.some((own) => own.includes(normalizeText(req)) || normalizeText(req).includes(own))
-    );
-    if (missing.length === 0) {
+    if (profile.sertifikasi.length === 0) {
       checks.push({
         kriteria: "Sertifikasi wajib",
-        status: "pass",
-        pesan: `Memiliki sertifikasi yang disyaratkan (${formasi.detail.sertifikasi_wajib.join(", ")}).`,
+        status: "check",
+        pesan: `Membutuhkan sertifikasi wajib: ${formasi.detail.sertifikasi_wajib.join(", ")}.`,
       });
     } else {
-      const msg = `Membutuhkan sertifikasi wajib: ${missing.join(", ")}.`;
-      alasanGagal.push(msg);
-      checks.push({ kriteria: "Sertifikasi wajib", status: "fail", pesan: msg });
+      const owned = profile.sertifikasi.map(normalizeText);
+      const missing = formasi.detail.sertifikasi_wajib.filter(
+        (req) => !owned.some((own) => own.includes(normalizeText(req)) || normalizeText(req).includes(own))
+      );
+      if (missing.length === 0) {
+        checks.push({
+          kriteria: "Sertifikasi wajib",
+          status: "pass",
+          pesan: `Memiliki sertifikasi yang disyaratkan (${formasi.detail.sertifikasi_wajib.join(", ")}).`,
+        });
+      } else {
+        const msg = `Membutuhkan sertifikasi wajib: ${missing.join(", ")}.`;
+        alasanGagal.push(msg);
+        checks.push({ kriteria: "Sertifikasi wajib", status: "fail", pesan: msg });
+      }
     }
   }
 
