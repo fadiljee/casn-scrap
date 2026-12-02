@@ -277,31 +277,33 @@ export function App() {
         Lewati ke konten utama
       </a>
 
-      {/* Sticky floating pill navbar (DESIGN.md Section 4.1 & 5) */}
-      <header className="no-print sticky top-3 z-40 px-4">
-        <div className="container-max px-0">
-          <div className="floating-nav flex items-center justify-between gap-3 px-3 py-2 sm:px-4">
+      {/* Fixed floating pill navbar over sky hero (DESIGN.md Section 4.1 & 5) */}
+      <header className="no-print fixed inset-x-0 top-3 z-40 px-4">
+        <div className="mx-auto max-w-[1120px]">
+          <div className="floating-nav flex items-center justify-between gap-2 px-2.5 py-1.5 sm:px-3.5 md:grid md:grid-cols-[1fr_auto_1fr] md:items-center">
             <a
               href="#/"
               onClick={(e) => {
                 e.preventDefault();
                 navigate("jelajah", "beranda");
               }}
-              className="flex items-center gap-2.5 text-inherit no-underline"
+              className="flex shrink-0 items-center gap-2.5 justify-self-start text-inherit no-underline"
             >
               <span
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white"
+                className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white"
                 aria-hidden="true"
               >
                 CM
               </span>
-              <span className="text-base font-bold tracking-tight">CPNS Matcher</span>
+              <span className="text-sm font-bold tracking-tight whitespace-nowrap sm:text-base">
+                CPNS Matcher
+              </span>
             </a>
 
-            {/* Desktop center pill nav */}
+            {/* Desktop mathematically-centered pill nav */}
             <nav
               aria-label="Navigasi utama"
-              className="hidden items-center gap-1 rounded-full bg-[var(--surface)] p-1 md:flex"
+              className="hidden items-center justify-self-center gap-1 rounded-full bg-[var(--surface)] p-1 md:flex"
             >
               <a
                 href="#/"
@@ -310,7 +312,7 @@ export function App() {
                   e.preventDefault();
                   navigate("jelajah", "beranda");
                 }}
-                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold no-underline transition-colors"
+                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap no-underline transition-colors"
                 style={{
                   background: route === "jelajah" ? "var(--white)" : "transparent",
                   color: route === "jelajah" ? "var(--ink)" : "var(--ink-2)",
@@ -325,7 +327,7 @@ export function App() {
                   e.preventDefault();
                   navigate("jelajah", "jelajah");
                 }}
-                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
               >
                 Formasi
               </a>
@@ -335,7 +337,7 @@ export function App() {
                   e.preventDefault();
                   navigate("jelajah", "cara-kerja");
                 }}
-                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
               >
                 Cara kerja
               </a>
@@ -345,17 +347,21 @@ export function App() {
                   e.preventDefault();
                   navigate("jelajah", "tanya-jawab");
                 }}
-                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+                className="inline-flex h-9 items-center rounded-full px-3.5 text-sm font-semibold whitespace-nowrap text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
               >
                 Tanya jawab
               </a>
             </nav>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center justify-self-end gap-2">
               <button
                 type="button"
                 onClick={() => navigate("bandingkan")}
-                className={route === "bandingkan" ? "btn-primary px-4 text-sm" : "btn-tertiary px-4"}
+                className={
+                  route === "bandingkan"
+                    ? "btn-primary min-h-[40px] px-3.5 text-xs sm:text-sm"
+                    : "btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
+                }
               >
                 Bandingkan ({compareIds.length})
               </button>
@@ -365,9 +371,9 @@ export function App() {
                 aria-expanded={mobileMenuOpen}
                 aria-label="Buka menu navigasi"
                 onClick={() => setMobileMenuOpen((v) => !v)}
-                className="btn-tertiary px-3 md:hidden"
+                className="btn-tertiary min-h-[40px] px-3 text-xs md:hidden"
               >
-                Menu
+                {mobileMenuOpen ? "Tutup" : "Menu"}
               </button>
             </div>
           </div>
@@ -425,7 +431,7 @@ export function App() {
 
       <main id="main-content" className="flex-1">
         {loadingData && (
-          <div className="container-max py-16">
+          <div className="container-max pt-28 pb-16">
             <div role="status" className="card-elevated mx-auto max-w-2xl p-8 space-y-4">
               <p className="text-sm font-semibold text-[var(--ink-2)]">
                 Memuat data formasi CPNS 2026...
@@ -438,7 +444,7 @@ export function App() {
         )}
 
         {!loadingData && loadError && (
-          <div className="container-max py-16">
+          <div className="container-max pt-28 pb-16">
             <div role="alert" className="card-elevated mx-auto max-w-xl p-8 text-center">
               <h1 className="text-xl font-semibold text-[var(--st-err-ink)]">
                 Data formasi belum bisa dimuat

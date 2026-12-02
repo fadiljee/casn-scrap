@@ -54,7 +54,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={handleToggle}
-      className="btn-tertiary px-3"
+      className="btn-tertiary min-h-[40px] px-3 text-xs sm:text-sm"
       aria-label={rendered === "dark" ? "Ganti ke tema terang" : "Ganti ke tema gelap"}
       title={rendered === "dark" ? "Ganti ke tema terang" : "Ganti ke tema gelap"}
     >

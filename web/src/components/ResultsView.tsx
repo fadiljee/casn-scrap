@@ -585,8 +585,8 @@ export function ResultsView({
         }}
       />
 
-      {/* Section 1: Sky Gradient Hero (DESIGN.md Section 4.1) */}
-      <section id="beranda" className="hero-sky pt-10 pb-14 sm:pt-14 sm:pb-20">
+      {/* Section 1: Sky Gradient Hero (bleeds cleanly behind fixed floating pill nav) */}
+      <section id="beranda" className="hero-sky pt-24 pb-14 sm:pt-32 sm:pb-20">
         <div className="container-max">
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="text-4xl font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[56px] sm:leading-[60px]">
@@ -809,14 +809,14 @@ export function ResultsView({
                     <button
                       type="button"
                       onClick={() => sheetRef.current?.showModal()}
-                      className="btn-primary text-sm lg:hidden"
+                      className="btn-primary min-h-[40px] px-4 text-xs sm:text-sm lg:hidden"
                     >
                       Filter{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
                     </button>
                     <button
                       type="button"
                       onClick={() => csvInputRef.current?.click()}
-                      className="btn-tertiary"
+                      className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
                     >
                       Impor CSV
                     </button>
@@ -826,7 +826,7 @@ export function ResultsView({
                         downloadCsvTemplate();
                         onNotify("Template CSV diunduh");
                       }}
-                      className="btn-tertiary"
+                      className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
                     >
                       Template CSV
                     </button>
@@ -837,7 +837,7 @@ export function ResultsView({
                           exportShortlistCsv(filtered.slice(0, 200));
                           onNotify("Daftar formasi (CSV) diunduh");
                         }}
-                        className="btn-tertiary"
+                        className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
                       >
                         Unduh CSV
                       </button>
@@ -847,7 +847,7 @@ export function ResultsView({
                         type="button"
                         onClick={onGoCompare}
                         disabled={compareIds.length < 2}
-                        className="btn-primary text-sm"
+                        className="btn-primary min-h-[40px] px-4 text-xs sm:text-sm"
                       >
                         Bandingkan ({compareIds.length}/5)
                       </button>
