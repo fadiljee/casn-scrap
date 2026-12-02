@@ -1,4 +1,5 @@
 import { useMemo, useRef, useState } from "react";
+import { INDONESIA_PROVINCES } from "../data/provinces";
 import { exportDeadlinesIcs, exportShortlistCsv, formatPct } from "../engine/export";
 import type { DatasetMeta, EvaluatedFormasi, JenisFormasi } from "../engine/types";
 
@@ -78,10 +79,15 @@ export function ResultsView({
     () => Array.from(new Set(results.map((r) => r.formasi.index.instansi))).sort(),
     [results]
   );
-  const provinsiOptions = useMemo(
-    () => Array.from(new Set(results.map((r) => r.formasi.index.lokasi_provinsi))).sort(),
-    [results]
-  );
+  const provinsiOptions = useMemo(() => {
+    const merged = new Set<string>(INDONESIA_PROVINCES);
+    for (const r of results) {
+      if (r.formasi.index.lokasi_provinsi && r.formasi.index.lokasi_provinsi !== "Nasional") {
+        merged.add(r.formasi.index.lokasi_provinsi);
+      }
+    }
+    return Array.from(merged).sort((a, b) => a.localeCompare(b, "id"));
+  }, [results]);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
