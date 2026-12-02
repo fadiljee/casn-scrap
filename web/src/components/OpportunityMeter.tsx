@@ -38,27 +38,21 @@ export function OpportunityMeter({
 }
 
 export function StatusBadge({ label }: { label: PeluangLabel | "Perlu dicek" }) {
-  const map: Record<
-    PeluangLabel | "Perlu dicek",
-    { ink: string; bg: string; icon: string }
-  > = {
-    Tinggi: { ink: "var(--st-tinggi-ink)", bg: "var(--st-tinggi-bg)", icon: "●" },
-    Sedang: { ink: "var(--st-sedang-ink)", bg: "var(--st-sedang-bg)", icon: "▲" },
-    Rendah: { ink: "var(--st-rendah-ink)", bg: "var(--st-rendah-bg)", icon: "◆" },
-    "Sangat rendah": { ink: "var(--st-sangat-ink)", bg: "var(--st-sangat-bg)", icon: "○" },
-    "Perlu dicek": { ink: "var(--st-cek-ink)", bg: "var(--st-cek-bg)", icon: "?" },
+  const map: Record<PeluangLabel | "Perlu dicek", { ink: string; bg: string }> = {
+    Tinggi: { ink: "var(--st-tinggi-ink)", bg: "var(--st-tinggi-bg)" },
+    Sedang: { ink: "var(--st-sedang-ink)", bg: "var(--st-sedang-bg)" },
+    Rendah: { ink: "var(--st-rendah-ink)", bg: "var(--st-rendah-bg)" },
+    "Sangat rendah": { ink: "var(--st-sangat-ink)", bg: "var(--st-sangat-bg)" },
+    "Perlu dicek": { ink: "var(--st-cek-ink)", bg: "var(--st-cek-bg)" },
   };
   const cfg = map[label];
 
   return (
     <span
-      className="inline-flex h-[26px] items-center gap-1.5 rounded-full px-2.5 text-xs font-semibold"
+      className="inline-flex h-[26px] items-center rounded-full px-2.5 text-xs font-semibold"
       style={{ color: cfg.ink, background: cfg.bg }}
     >
-      <span aria-hidden="true" className="text-[10px] leading-none">
-        {cfg.icon}
-      </span>
-      <span>{label}</span>
+      {label}
     </span>
   );
 }
