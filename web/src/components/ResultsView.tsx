@@ -1094,7 +1094,7 @@ export function ResultsView({
                         disabled={safePage <= 1}
                         onClick={() => {
                           setPage((p) => Math.max(1, p - 1));
-                          document.getElementById("jelajah")?.scrollIntoView();
+                          document.getElementById("jelajah")?.scrollIntoView({ behavior: "smooth", block: "start" });
                         }}
                         className="btn-tertiary"
                       >
@@ -1108,7 +1108,7 @@ export function ResultsView({
                         disabled={safePage >= totalPages}
                         onClick={() => {
                           setPage((p) => Math.min(totalPages, p + 1));
-                          document.getElementById("jelajah")?.scrollIntoView();
+                          document.getElementById("jelajah")?.scrollIntoView({ behavior: "smooth", block: "start" });
                         }}
                         className="btn-tertiary"
                       >

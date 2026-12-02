@@ -103,10 +103,10 @@ export function App() {
     setRoute(next);
     if (sectionId) {
       window.setTimeout(() => {
-        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 40);
     } else {
-      window.scrollTo({ top: 0 });
+      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   }, []);
 

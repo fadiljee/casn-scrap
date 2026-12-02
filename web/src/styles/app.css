@@ -87,6 +87,11 @@
     line-height: 1.6;
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  section[id] {
+    scroll-margin-top: 88px;
   }
 
   body {
@@ -95,6 +100,7 @@
     background: var(--white);
     color: var(--ink);
     overflow-x: clip;
+    overscroll-behavior-y: none;
   }
 
   /* Base interaction affordances (R-39) */
@@ -174,13 +180,15 @@
     background-image: var(--grad-cloud), var(--grad-cloud-2), var(--grad-hero);
   }
 
-  /* Floating pill navbar */
+  /* Floating pill navbar (own GPU layer to avoid scroll repaints) */
   .floating-nav {
     background: var(--white);
     border: 1px solid var(--line);
     border-radius: var(--radius-pill);
     box-shadow: var(--shadow-float);
     min-height: 56px;
+    transform: translateZ(0);
+    will-change: transform;
   }
 
   /* Cards */
@@ -196,12 +204,14 @@
     border: 1px solid var(--line);
     border-radius: var(--radius-card);
     box-shadow: var(--shadow-card);
-    transition: transform 180ms ease, box-shadow 180ms ease;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 230px;
+    transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease;
   }
 
   .card-interactive:hover {
     transform: translateY(-2px);
-    box-shadow: var(--shadow-card-hover);
+    border-color: var(--sky-300);
   }
 
   .card-highlight {
