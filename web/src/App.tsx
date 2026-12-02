@@ -360,14 +360,14 @@ export function App() {
               })}
             </nav>
 
-            <div className="flex shrink-0 items-center justify-self-end gap-2">
+            <div className="flex shrink-0 items-center justify-self-end gap-1.5 sm:gap-2">
               <button
                 type="button"
                 onClick={() => navigate("bandingkan")}
                 className={
                   route === "bandingkan"
-                    ? "btn-primary min-h-[40px] px-3.5 text-xs sm:text-sm"
-                    : "btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
+                    ? "btn-primary hidden min-h-[40px] px-3.5 text-sm sm:inline-flex"
+                    : "btn-tertiary hidden min-h-[40px] px-3.5 text-sm sm:inline-flex"
                 }
               >
                 Bandingkan ({compareIds.length})
@@ -431,6 +431,16 @@ export function App() {
               >
                 Tanya jawab
               </a>
+              <button
+                type="button"
+                onClick={() => navigate("bandingkan")}
+                className="mt-1 flex min-h-[44px] items-center justify-between rounded-[12px] bg-[var(--sky-100)] px-3 text-sm font-semibold text-[var(--primary-deep)]"
+              >
+                <span>Bandingkan formasi</span>
+                <span className="tabular-num rounded-full bg-[var(--white)] px-2.5 py-0.5 text-xs">
+                  {compareIds.length}/5
+                </span>
+              </button>
             </nav>
           )}
         </div>

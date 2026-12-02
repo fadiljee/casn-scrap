@@ -421,6 +421,31 @@
     inset: auto 1rem 4px;
     border-block-end: 2px solid var(--primary);
   }
+
+  /* Mobile 2-row horizontal swipeable province rail, wrapped grid on sm+ */
+  .province-rail {
+    display: grid;
+    grid-template-rows: repeat(2, auto);
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    scroll-snap-type: x proximity;
+  }
+
+  .province-rail > button {
+    scroll-snap-align: start;
+  }
+
+  @media (min-width: 640px) {
+    .province-rail {
+      display: flex;
+      flex-wrap: wrap;
+      overflow-x: visible;
+      padding-bottom: 0;
+    }
+  }
 }
 
 /* Capsule bar motif animation (once on load, ~900ms) */
@@ -461,8 +486,8 @@
 dialog.modal-dialog:modal {
   overscroll-behavior: contain;
   margin: auto;
-  width: min(94vw, 880px);
-  max-height: 90dvh;
+  width: min(96vw, 880px);
+  max-height: 92dvh;
   padding: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius-card);

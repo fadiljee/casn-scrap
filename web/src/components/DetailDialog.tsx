@@ -95,34 +95,34 @@ export function DetailDialog({
       {item && activeProb && (
         <div className="flex max-h-[88dvh] flex-col">
           {/* Header */}
-          <div className="flex flex-wrap items-start justify-between gap-4 border-b border-[var(--line)] p-5 sm:p-6">
+          <div className="flex items-start justify-between gap-3 border-b border-[var(--line)] p-4 sm:p-6">
             <div className="min-w-0 flex-1">
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex flex-wrap items-center gap-1.5">
                 <StatusBadge label={activeProb.label} />
                 {item.filter.status === "PERLU_DICEK" && <StatusBadge label="Perlu dicek" />}
                 <ConfidenceDots level={activeProb.keyakinan} />
               </div>
-              <h1 id="detail-dialog-title" className="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
+              <h1 id="detail-dialog-title" className="mt-2 text-lg font-semibold tracking-tight sm:text-2xl">
                 {formatIndonesianLabel(item.formasi.index.jabatan)}
               </h1>
-              <p className="mt-1 text-sm text-[var(--ink-2)]">
+              <p className="mt-1 text-xs text-[var(--ink-2)] sm:text-sm">
                 {item.formasi.index.instansi} · {item.formasi.index.unit_kerja}
               </p>
             </div>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-2">
               <a
                 href={item.formasi.detail.url_sscasn}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary text-sm"
+                className="btn-primary hidden text-sm sm:inline-flex"
               >
                 Buka di SSCASN
               </a>
               <button
                 type="button"
                 onClick={() => dialogRef.current?.close()}
-                className="btn-tertiary"
+                className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
                 aria-label="Tutup detail formasi"
               >
                 Tutup
@@ -130,22 +130,22 @@ export function DetailDialog({
             </div>
           </div>
 
-          {/* 2-column body on desktop, probability first on mobile (DESIGN.md Section 4.4) */}
-          <div className="overflow-y-auto p-5 sm:p-6">
-            <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          {/* 2-column body on desktop, probability first on mobile */}
+          <div className="overflow-y-auto p-4 sm:p-6">
+            <div className="grid grid-cols-1 gap-5 lg:grid-cols-12 lg:gap-6">
               {/* Right on desktop, first on mobile: Peluang lolos */}
-              <section aria-labelledby="sec-peluang" className="space-y-5 lg:order-2 lg:col-span-7">
-                <div className="panel-inner p-5">
+              <section aria-labelledby="sec-peluang" className="space-y-4 lg:order-2 lg:col-span-7">
+                <div className="panel-inner p-4 sm:p-5">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h2 id="sec-peluang" className="text-sm font-semibold text-[var(--ink-2)]">
                       Perkiraan peluang lolos
                     </h2>
                     <span className="text-xs text-[var(--ink-2)]">
-                      Rentang persentil 10 sampai 90
+                      Persentil 10 sampai 90
                     </span>
                   </div>
 
-                  <p className="tabular-num mt-2 text-4xl font-bold tracking-tight">
+                  <p className="tabular-num mt-2 text-2xl font-bold tracking-tight sm:text-4xl">
                     {loadingWhatIf
                       ? "Menghitung..."
                       : `${formatPct(activeProb.p10)} sampai ${formatPct(activeProb.p90)}`}
@@ -297,14 +297,14 @@ export function DetailDialog({
           </div>
 
           {/* Footer actions */}
-          <div className="flex flex-wrap items-center justify-between gap-2 border-t border-[var(--line)] p-4 sm:px-6">
+          <div className="grid grid-cols-2 gap-2 border-t border-[var(--line)] p-4 sm:flex sm:items-center sm:justify-between sm:px-6">
             <a
               href={item.formasi.detail.url_sscasn}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-tertiary"
+              className="btn-primary min-h-[42px] px-3 text-xs sm:btn-tertiary sm:text-sm"
             >
-              Portal resmi SSCASN
+              Portal SSCASN
             </a>
             <button
               type="button"
@@ -312,9 +312,9 @@ export function DetailDialog({
                 exportDeadlinesIcs([item]);
                 onNotify("Pengingat kalender (.ics) diunduh");
               }}
-              className="btn-tertiary"
+              className="btn-tertiary min-h-[42px] px-3 text-xs sm:text-sm"
             >
-              Simpan pengingat (.ics)
+              Pengingat (.ics)
             </button>
           </div>
         </div>

@@ -587,28 +587,28 @@ export function ResultsView({
       />
 
       {/* Section 1: Sky Gradient Hero (bleeds cleanly behind fixed floating pill nav) */}
-      <section id="beranda" className="hero-sky pt-24 pb-14 sm:pt-32 sm:pb-20">
+      <section id="beranda" className="hero-sky pt-24 pb-10 sm:pt-32 sm:pb-20">
         <div className="container-max">
           <div className="mx-auto max-w-3xl text-center">
-            <h1 className="text-4xl font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[56px] sm:leading-[60px]">
+            <h1 className="text-[32px] leading-[38px] font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[56px] sm:leading-[60px]">
               Temukan formasi CPNS yang cocok untukmu
             </h1>
-            <p className="mx-auto mt-4 max-w-xl text-base text-[var(--ink-2)]">
+            <p className="mx-auto mt-3.5 max-w-xl text-sm text-[var(--ink-2)] sm:mt-4 sm:text-base">
               Saring langsung menurut provinsi, jurusan, domisili, dan syarat lain. Lihat perkiraan
               rasio persaingan serta rentang peluang lolosnya di browser tanpa login.
             </p>
-            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-              <a href="#jelajah" className="btn-primary">
+            <div className="mt-6 flex flex-col items-stretch justify-center gap-2.5 sm:mt-7 sm:flex-row sm:items-center sm:gap-3">
+              <a href="#jelajah" className="btn-primary w-full sm:w-auto">
                 Jelajahi formasi
               </a>
-              <a href="#cara-kerja" className="btn-secondary-dark">
+              <a href="#cara-kerja" className="btn-secondary-dark w-full sm:w-auto">
                 Cara kerjanya
               </a>
             </div>
           </div>
 
-          {/* Real live preview card with vertical capsule motif (DESIGN.md Section 4.1 & 10) */}
-          <div className="card-elevated mx-auto mt-10 max-w-3xl p-5 sm:p-7">
+          {/* Real live preview card with vertical capsule motif */}
+          <div className="card-elevated mx-auto mt-8 max-w-3xl p-4 sm:mt-10 sm:p-7">
             <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-12">
               <div className="space-y-2 sm:col-span-6">
                 <span className="text-xs font-medium text-[var(--ink-2)]">
@@ -646,27 +646,27 @@ export function ResultsView({
       </section>
 
       {/* Section 2: All 38 Provinces Explorer */}
-      <section id="jelajah" aria-labelledby="prov-heading" className="py-10 sm:py-14">
-        <div className="container-max space-y-8">
-          <div className="card-elevated p-5 sm:p-6">
-            <div className="flex flex-wrap items-center justify-between gap-3">
+      <section id="jelajah" aria-labelledby="prov-heading" className="py-8 sm:py-14">
+        <div className="container-max space-y-6 sm:space-y-8">
+          <div className="card-elevated p-4 sm:p-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
               <div>
-                <h2 id="prov-heading" className="text-xl font-semibold tracking-tight sm:text-2xl">
+                <h2 id="prov-heading" className="text-lg font-semibold tracking-tight sm:text-2xl">
                   Pilih wilayah penempatan (38 provinsi)
                 </h2>
-                <p className="mt-1 text-sm text-[var(--ink-2)]">
-                  Pilih satu provinsi untuk menyaring daftar formasi dan melihat rasio peluangnya.
+                <p className="mt-0.5 text-xs text-[var(--ink-2)] sm:text-sm">
+                  Geser atau cari provinsi untuk menyaring daftar formasi dan rasio peluangnya.
                 </p>
               </div>
 
-              <div className="flex flex-wrap items-center gap-2">
+              <div className="flex items-center gap-2">
                 <label htmlFor="prov-search-box" className="visually-hidden">
                   Cari provinsi
                 </label>
                 <input
                   id="prov-search-box"
                   type="search"
-                  className="field-input min-h-[44px] w-48 py-2 text-sm"
+                  className="field-input min-h-[44px] w-full py-2 text-sm sm:w-52"
                   placeholder="Cari provinsi..."
                   value={provinceSearch}
                   onChange={(e) => setProvinceSearch(e.target.value)}
@@ -678,15 +678,15 @@ export function ResultsView({
                       setFilterProvinsi("");
                       setPage(1);
                     }}
-                    className="btn-tertiary"
+                    className="btn-tertiary min-h-[44px] px-3 text-xs sm:text-sm"
                   >
-                    Semua provinsi
+                    Reset
                   </button>
                 )}
               </div>
             </div>
 
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="province-rail mt-4">
               <button
                 type="button"
                 aria-pressed={filterProvinsi === ""}
@@ -791,69 +791,70 @@ export function ResultsView({
             {/* Right column: toolbar + results list */}
             <div className="min-w-0 space-y-5">
               {/* Top results toolbar */}
-              <div className="card-elevated p-4 sm:p-5 space-y-4">
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <div>
+              <div className="card-elevated p-4 sm:p-5 space-y-3.5">
+                <div className="flex items-center justify-between gap-3">
+                  <div className="min-w-0">
                     <p className="text-sm font-semibold">
                       <span className="tabular-num">{filtered.length.toLocaleString("id-ID")}</span>{" "}
                       formasi cocok{filterProvinsi ? ` di ${filterProvinsi}` : ""}
                     </p>
-                    <p className="text-xs text-[var(--ink-2)]">
+                    <p className="truncate text-xs text-[var(--ink-2)]">
                       Sumber:{" "}
                       {meta.dataset_kind === "imported_csv"
                         ? "CSV impor pengguna"
-                        : "Pengumuman resmi CPNS 2026 (PDF instansi)"}
+                        : "Pengumuman resmi CPNS 2026"}
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => sheetRef.current?.showModal()}
-                      className="btn-primary min-h-[40px] px-4 text-xs sm:text-sm lg:hidden"
-                    >
-                      Filter{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => csvInputRef.current?.click()}
-                      className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
-                    >
-                      Impor CSV
-                    </button>
+                  <button
+                    type="button"
+                    onClick={() => sheetRef.current?.showModal()}
+                    className="btn-primary min-h-[40px] px-4 text-xs lg:hidden"
+                  >
+                    Filter{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
+                  </button>
+                </div>
+
+                <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
+                  <button
+                    type="button"
+                    onClick={() => csvInputRef.current?.click()}
+                    className="btn-tertiary min-h-[40px] px-3 text-xs sm:text-sm"
+                  >
+                    Impor CSV
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      downloadCsvTemplate();
+                      onNotify("Template CSV diunduh");
+                    }}
+                    className="btn-tertiary min-h-[40px] px-3 text-xs sm:text-sm"
+                  >
+                    Template CSV
+                  </button>
+                  {filtered.length > 0 && (
                     <button
                       type="button"
                       onClick={() => {
-                        downloadCsvTemplate();
-                        onNotify("Template CSV diunduh");
+                        exportShortlistCsv(filtered.slice(0, 200));
+                        onNotify("Daftar formasi (CSV) diunduh");
                       }}
-                      className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
+                      className="btn-tertiary min-h-[40px] px-3 text-xs sm:text-sm"
                     >
-                      Template CSV
+                      Unduh CSV
                     </button>
-                    {filtered.length > 0 && (
-                      <button
-                        type="button"
-                        onClick={() => {
-                          exportShortlistCsv(filtered.slice(0, 200));
-                          onNotify("Daftar formasi (CSV) diunduh");
-                        }}
-                        className="btn-tertiary min-h-[40px] px-3.5 text-xs sm:text-sm"
-                      >
-                        Unduh CSV
-                      </button>
-                    )}
-                    {compareIds.length > 0 && (
-                      <button
-                        type="button"
-                        onClick={onGoCompare}
-                        disabled={compareIds.length < 2}
-                        className="btn-primary min-h-[40px] px-4 text-xs sm:text-sm"
-                      >
-                        Bandingkan ({compareIds.length}/5)
-                      </button>
-                    )}
-                  </div>
+                  )}
+                  {compareIds.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={onGoCompare}
+                      disabled={compareIds.length < 2}
+                      className="btn-primary min-h-[40px] px-3.5 text-xs sm:text-sm"
+                    >
+                      Bandingkan ({compareIds.length}/5)
+                    </button>
+                  )}
                 </div>
 
                 {importMessage && (
@@ -974,10 +975,10 @@ export function ResultsView({
                     const isCompared = compareIds.includes(idx.id);
 
                     return (
-                      <article key={idx.id} className="card-interactive p-5 sm:p-6">
-                        <div className="flex flex-wrap items-start justify-between gap-3">
+                      <article key={idx.id} className="card-interactive p-4 sm:p-6">
+                        <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                           <div className="min-w-0 flex-1">
-                            <div className="flex flex-wrap items-center gap-2">
+                            <div className="flex flex-wrap items-center gap-1.5">
                               <StatusBadge label={prob.label} />
                               {item.filter.status === "PERLU_DICEK" && (
                                 <StatusBadge label="Perlu dicek" />
@@ -987,10 +988,10 @@ export function ResultsView({
                               </span>
                             </div>
 
-                            <h3 className="mt-2.5 text-lg font-semibold leading-snug sm:text-xl">
+                            <h3 className="mt-2.5 text-base font-semibold leading-snug sm:text-xl">
                               {formatIndonesianLabel(idx.jabatan)}
                             </h3>
-                            <p className="mt-1 text-sm text-[var(--ink-2)]">
+                            <p className="mt-1 text-xs text-[var(--ink-2)] sm:text-sm">
                               {idx.instansi} · {idx.lokasi_provinsi}
                             </p>
                             <p className="mt-1 text-xs text-[var(--muted)]">
@@ -1005,14 +1006,16 @@ export function ResultsView({
                             </p>
                           </div>
 
-                          <div className="text-left sm:text-right">
-                            <span className="block text-xs text-[var(--ink-2)]">
-                              Perkiraan peluang lolos
-                            </span>
-                            <span className="tabular-num text-xl font-bold text-[var(--ink)] sm:text-2xl">
-                              {formatPct(prob.p10)} sampai {formatPct(prob.p90)}
-                            </span>
-                            <span className="block text-xs text-[var(--ink-2)]">
+                          <div className="flex items-baseline justify-between gap-2 rounded-[14px] bg-[var(--surface)] px-3.5 py-2.5 sm:block sm:bg-transparent sm:p-0 sm:text-right">
+                            <div>
+                              <span className="block text-[11px] text-[var(--ink-2)] sm:text-xs">
+                                Perkiraan peluang lolos
+                              </span>
+                              <span className="tabular-num text-lg font-bold text-[var(--ink)] sm:text-2xl">
+                                {formatPct(prob.p10)} sampai {formatPct(prob.p90)}
+                              </span>
+                            </div>
+                            <span className="shrink-0 text-xs text-[var(--ink-2)] sm:block">
                               Median{" "}
                               <strong className="tabular-num text-[var(--ink)]">
                                 {formatPct(prob.p50)}
@@ -1022,13 +1025,13 @@ export function ResultsView({
                         </div>
 
                         {/* Meter peluang */}
-                        <div className="mt-4">
+                        <div className="mt-3.5">
                           <OpportunityMeter p10={prob.p10} p50={prob.p50} p90={prob.p90} />
                         </div>
 
                         {/* Key numbers row */}
-                        <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--ink-2)]">
-                          <div className="flex flex-wrap gap-x-4 gap-y-1">
+                        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-2)]">
+                          <div className="flex flex-wrap gap-x-3.5 gap-y-1">
                             <span>
                               Kuota <strong className="tabular-num text-[var(--ink)]">{idx.kuota}</strong>
                             </span>
@@ -1057,12 +1060,12 @@ export function ResultsView({
                         )}
 
                         {/* Actions row */}
-                        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--line)] pt-4">
-                          <div className="flex flex-wrap gap-2">
+                        <div className="mt-4 flex flex-col gap-3 border-t border-[var(--line)] pt-3.5 sm:flex-row sm:items-center sm:justify-between">
+                          <div className="grid grid-cols-2 gap-2 sm:flex">
                             <button
                               type="button"
                               onClick={() => onOpenDetail(item)}
-                              className="btn-tertiary"
+                              className="btn-tertiary min-h-[42px] w-full sm:w-auto"
                             >
                               Lihat alasan
                             </button>
@@ -1071,18 +1074,22 @@ export function ResultsView({
                               aria-pressed={isCompared}
                               disabled={!isCompared && compareIds.length >= 5}
                               onClick={() => onToggleCompare(idx.id)}
-                              className={isCompared ? "btn-primary text-sm" : "btn-tertiary"}
+                              className={
+                                isCompared
+                                  ? "btn-primary min-h-[42px] w-full text-sm sm:w-auto"
+                                  : "btn-tertiary min-h-[42px] w-full sm:w-auto"
+                              }
                             >
                               {isCompared ? "Dipilih ✓" : "Bandingkan"}
                             </button>
                           </div>
 
-                          <div className="flex flex-wrap gap-3 text-xs font-semibold">
+                          <div className="flex justify-center sm:justify-end text-xs font-semibold">
                             <a
                               href={det.url_sscasn}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="text-[var(--primary-deep)] underline"
+                              className="inline-flex min-h-[36px] items-center text-[var(--primary-deep)] underline"
                             >
                               Buka di SSCASN
                             </a>
@@ -1128,8 +1135,8 @@ export function ResultsView({
         </div>
       </section>
 
-      {/* Section 3: Cara kerjanya (3 cards, middle highlighted blue per DESIGN.md Section 4.1) */}
-      <section id="cara-kerja" aria-labelledby="how-heading" className="bg-[var(--surface)] py-16 sm:py-24">
+      {/* Section 3: Cara kerjanya */}
+      <section id="cara-kerja" aria-labelledby="how-heading" className="bg-[var(--surface)] py-12 sm:py-24">
         <div className="container-max">
           <div className="mx-auto max-w-xl text-center">
             <h2 id="how-heading" className="text-3xl font-semibold tracking-tight sm:text-[40px] sm:leading-[44px]">
@@ -1186,8 +1193,8 @@ export function ResultsView({
         </div>
       </section>
 
-      {/* Section 4: Tanya jawab (Product-specific accordion per DESIGN.md Section 4.1 & R-28) */}
-      <section id="tanya-jawab" aria-labelledby="faq-heading" className="py-16 sm:py-24">
+      {/* Section 4: Tanya jawab */}
+      <section id="tanya-jawab" aria-labelledby="faq-heading" className="py-12 sm:py-24">
         <div className="container-max">
           <div className="mx-auto max-w-xl text-center">
             <h2 id="faq-heading" className="text-3xl font-semibold tracking-tight sm:text-[40px] sm:leading-[44px]">
