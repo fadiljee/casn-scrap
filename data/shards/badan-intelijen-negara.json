@@ -1,0 +1,540 @@
+{
+  "instansi_slug": "badan-intelijen-negara",
+  "updated_at": "2026-12-02T03:03:37+00:00",
+  "details": [
+    {
+      "id": "badan-intelijen-ne-1439",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "EKONOMI",
+        "SUBBAGIAN BELANJA PEGAWAI",
+        "1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ekonomi Pembangunan",
+        "SUBBAGIAN BELANJA PEGAWAI",
+        "1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1440",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "EKONOMI",
+        "SUBBAGIAN EVALUASI DAN 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ekonomi Pembangunan",
+        "SUBBAGIAN EVALUASI DAN 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1441",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "EKONOMI",
+        "SUBBAGIAN ANGGARAN OPERAS I 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Ekonomi Pembangunan",
+        "SUBBAGIAN ANGGARAN OPERAS I 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1442",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "EKONOMI",
+        "AKUNTANSI",
+        "BIRO HUKUM",
+        "ORGANISASI DAN 2 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Ekonomi Pembangunan",
+        "Akuntansi",
+        "BIRO HUKUM",
+        "ORGANISASI DAN 2 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1443",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "!LMU HUKUM",
+        "HUKUM 2 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "!LMU HUKUM",
+        "HUKUM 2 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1444",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "ILMU POLITIK",
+        "SUBDIREKTORATSUMATERA 2 LAKI-LAKI"
+      ],
+      "prodi_kanonik": [
+        "ILMU POLITIK",
+        "SUBDIREKTORATSUMATERA 2 LAKI-LAKI"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1445",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "ILMU SOSIOLOGI",
+        "SUBDIREKTORAT NUSA TENGGARA 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "ILMU SOSIOLOGI",
+        "SUBDIREKTORAT NUSA TENGGARA 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1446",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "SOSIOLOGI"
+      ],
+      "prodi_kanonik": [
+        "SOSIOLOGI"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1447",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "TEKNIK KOMPUTER",
+        "SUBDIREKTORAT MONITORING 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "SUBDIREKTORAT MONITORING 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1448",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "EKONOMI",
+        "MANAJEMEN",
+        "SUBDIREKTORAT ANALISIS DAN 1 LAKI-LAKl",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Ekonomi Pembangunan",
+        "Manajemen",
+        "SUBDIREKTORAT ANALISIS DAN 1 LAKI-LAKl",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1449",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "KOMPUTER",
+        "JARINGAN",
+        "SUBDIREKTORAT KOMUNITAS 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "KOMPUTER",
+        "JARINGAN",
+        "SUBDIREKTORAT KOMUNITAS 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1450",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "AKUNTANSI BIDANG PENGEMBANGAN 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "AKUNTANSI BIDANG PENGEMBANGAN 1 LAKI-LAKI",
+        "PEREMPUAN"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1451",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "BAGIAN OPERASIONAL"
+      ],
+      "prodi_kanonik": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "BAGIAN OPERASIONAL"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1452",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "BAGIAN OPERASIONAL"
+      ],
+      "prodi_kanonik": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "BAGIAN OPERASIONAL"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1453",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "KOORDINATOR WILAYAH",
+        "SADAN 1 LAKI-LAKI"
+      ],
+      "prodi_kanonik": [
+        "ILMU POLITIK",
+        "SOSIOLOGI",
+        "KOORDINATOR WILAYAH",
+        "SADAN 1 LAKI-LAKI"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1454",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "BIOLOGI",
+        "KlMIA",
+        "UNIT LABORATORIUM"
+      ],
+      "prodi_kanonik": [
+        "BIOLOGI",
+        "KlMIA",
+        "UNIT LABORATORIUM"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1455",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "BISNIS",
+        "PUSAT PENGABDIAN MASYARAKAT"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "BISNIS",
+        "PUSAT PENGABDIAN MASYARAKAT"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-intelijen-ne-1456",
+      "instansi": "Badan Intelijen Negara",
+      "instansi_slug": "badan-intelijen-negara",
+      "prodi_mentah": [
+        "SOSIAL",
+        "POLITIK",
+        "BAGIAN RES I MEN TARUNA &"
+      ],
+      "prodi_kanonik": [
+        "SOSIAL",
+        "POLITIK",
+        "BAGIAN RES I MEN TARUNA &"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1VE9VeWaG_2pq4mh8ll6hpHkbS2GK99ZO/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    }
+  ]
+}

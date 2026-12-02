@@ -106,6 +106,8 @@ export function ResultsView({
   const [minKuota, setMinKuota] = useState(1);
   const [showIneligible, setShowIneligible] = useState(false);
   const [sertInput, setSertInput] = useState("");
+  const [page, setPage] = useState(1);
+  const PAGE_SIZE = 24;
   const csvInputRef = useRef<HTMLInputElement>(null);
 
   const prodiCatalog = useMemo(() => buildProdiCatalog(prodiMap), [prodiMap]);
@@ -171,6 +173,13 @@ export function ResultsView({
         return b.formasi.index.kuota - a.formasi.index.kuota || b.probability.p50 - a.probability.p50;
       });
   }, [results, showIneligible, filterInstansi, filterProvinsi, filterJenis, minKuota, search, tab]);
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const pagedItems = useMemo(
+    () => filtered.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE),
+    [filtered, safePage]
+  );
 
   const eligibleCount = useMemo(
     () => results.filter((r) => r.filter.status !== "TIDAK_LOLOS").length,
@@ -292,7 +301,7 @@ export function ResultsView({
               ? "Dataset sampel tervalidasi (bukan live API SSCASN)"
               : meta.dataset_kind === "imported_csv"
                 ? "File CSV impor pengguna"
-                : "Scrape publik"}
+                : "Pengumuman resmi CPNS 2026 (PDF instansi)"}
           </span>
           <span>
             Cocok syarat aktif: <strong className="mono-num text-[var(--ink)]">{eligibleCount}/{results.length}</strong>
@@ -806,7 +815,40 @@ export function ResultsView({
       {/* Results list */}
       {!isComputing && filtered.length > 0 && (
         <section aria-label="Daftar formasi hasil filter" className="space-y-4">
-          {filtered.map((item) => {
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-muted)]">
+            <span>
+              Menampilkan{" "}
+              <strong className="mono-num text-[var(--ink)]">
+                {(safePage - 1) * PAGE_SIZE + 1} - {Math.min(safePage * PAGE_SIZE, filtered.length)}
+              </strong>{" "}
+              dari <strong className="mono-num text-[var(--ink)]">{filtered.length}</strong> formasi
+            </span>
+            {totalPages > 1 && (
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  disabled={safePage <= 1}
+                  onClick={() => setPage((p) => Math.max(1, p - 1))}
+                  className="btn-secondary min-h-[36px] px-3 py-1 text-xs"
+                >
+                  Sebelumnya
+                </button>
+                <span className="mono-num font-semibold text-[var(--ink)]">
+                  Hal {safePage}/{totalPages}
+                </span>
+                <button
+                  type="button"
+                  disabled={safePage >= totalPages}
+                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                  className="btn-secondary min-h-[36px] px-3 py-1 text-xs"
+                >
+                  Berikutnya
+                </button>
+              </div>
+            )}
+          </div>
+
+          {pagedItems.map((item) => {
             const idx = item.formasi.index;
             const det = item.formasi.detail;
             const prob = item.probability;
@@ -957,6 +999,36 @@ export function ResultsView({
               </article>
             );
           })}
+
+          {totalPages > 1 && (
+            <div className="flex items-center justify-center gap-3 pt-2">
+              <button
+                type="button"
+                disabled={safePage <= 1}
+                onClick={() => {
+                  setPage((p) => Math.max(1, p - 1));
+                  window.scrollTo({ top: 0 });
+                }}
+                className="btn-secondary text-sm"
+              >
+                Halaman sebelumnya
+              </button>
+              <span className="mono-num text-sm font-semibold">
+                {safePage} / {totalPages}
+              </span>
+              <button
+                type="button"
+                disabled={safePage >= totalPages}
+                onClick={() => {
+                  setPage((p) => Math.min(totalPages, p + 1));
+                  window.scrollTo({ top: 0 });
+                }}
+                className="btn-secondary text-sm"
+              >
+                Halaman berikutnya
+              </button>
+            </div>
+          )}
         </section>
       )}
     </div>

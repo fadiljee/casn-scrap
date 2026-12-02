@@ -215,7 +215,8 @@ export function estimateProbability(
   passingGrade: PassingGradeConfig,
   modelParams: ModelParamsConfig,
   overrideSkdTotal?: number,
-  referenceDateIso = "2026-12-02"
+  referenceDateIso = "2026-12-02",
+  iterationsOverride?: number
 ): ProbabilityResult {
   const sel = modelParams.seleksi;
   const pAdm =
@@ -338,7 +339,7 @@ export function estimateProbability(
     };
   }
 
-  const iterations = Math.max(5000, sel.monte_carlo_iterations);
+  const iterations = iterationsOverride ?? Math.max(5000, sel.monte_carlo_iterations);
   const rng = mulberry32(hashSeed(`${formasi.index.id}:${skd.total}:${profile.kekuatanSkb}`));
   const samples = new Array<number>(iterations);
   const maxTotal = passingGrade.skor_maksimum.total;

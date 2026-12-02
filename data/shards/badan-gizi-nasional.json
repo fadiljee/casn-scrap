@@ -1,0 +1,913 @@
+{
+  "instansi_slug": "badan-gizi-nasional",
+  "updated_at": "2026-12-02T03:03:37+00:00",
+  "details": [
+    {
+      "id": "badan-gizi-nasiona-0930",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0931",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0932",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0933",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0934",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Ilmu Komputer"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0935",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Administrasi Publik"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0936",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0937",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0938",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Ilmu Komputer"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0939",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Ilmu Komputer"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0940",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "Matematika"
+      ],
+      "prodi_kanonik": [
+        "Statistika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0941",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "HUKUM",
+        "ILMU HUKUM",
+        "HUKUM Sekretariat Utama – Biro Hukum dan"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum",
+        "HUKUM Sekretariat Utama – Biro Hukum dan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0942",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI PUBLIK",
+        "ADMINISTRASI Deputi Bidang Promosi dan Kerja Sama –"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "ADMINISTRASI Deputi Bidang Promosi dan Kerja Sama –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0943",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI PUBLIK",
+        "ADMINISTRASI Deputi Bidang Promosi dan Kerja Sama –"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "ADMINISTRASI Deputi Bidang Promosi dan Kerja Sama –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0944",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "PSIKOLOGI",
+        "MANAJEMEN"
+      ],
+      "prodi_kanonik": [
+        "PSIKOLOGI",
+        "Manajemen"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0945",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "ADMINISTRASI PUBLIK",
+        "Deputi Bidang Sistem dan Tata Kelola –"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "Administrasi Publik",
+        "Deputi Bidang Sistem dan Tata Kelola –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0946",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "SISTEM INFORMASI",
+        "Pusat Data dan Sistem Informasi –"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "Sistem Informasi",
+        "Pusat Data dan Sistem Informasi –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0947",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "AKUNTANSI",
+        "Inspektorat Utama – Inspektorat I"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi",
+        "Inspektorat Utama – Inspektorat I"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0948",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "INFORMATIKA",
+        "ILMU KOMPUTER",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0949",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI PUBLIK",
+        "EKONOMI",
+        "KPPG Kelas II Pegunungan Arfak –"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Ekonomi Pembangunan",
+        "KPPG Kelas II Pegunungan Arfak –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0950",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI PUBLIK",
+        "ADMINISTRASI Deputi Bidang Pemantauan dan"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "ADMINISTRASI Deputi Bidang Pemantauan dan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0951",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ILMU HUKUM",
+        "HUKUM",
+        "TEKNIK KPPG Kelas I Aceh – Bagian Umum dan"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum",
+        "TEKNIK KPPG Kelas I Aceh – Bagian Umum dan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0952",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI NEGARA",
+        "ILMU KPPG Kelas I Nusa Tenggara Barat –"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "ILMU KPPG Kelas I Nusa Tenggara Barat –"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0953",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "HUKUM",
+        "ILMU HUKUM"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0954",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI PUBLIK",
+        "EKONOMI",
+        "KPPG Kelas II Dogiyai – Subbagian Tata"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Ekonomi Pembangunan",
+        "KPPG Kelas II Dogiyai – Subbagian Tata"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0955",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "AKUNTANSI"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "Akuntansi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0956",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "MANAJEMEN",
+        "ADMINISTRASI PUBLIK"
+      ],
+      "prodi_kanonik": [
+        "Manajemen",
+        "Administrasi Publik"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0957",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "HUKUM",
+        "ILMU HUKUM",
+        "HUKUM Sekretariat Utama – Biro Hukum dan"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum",
+        "HUKUM Sekretariat Utama – Biro Hukum dan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0958",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ILMU EKONOMI",
+        "ADMINISTRASI Sekretariat Utama – Biro Sumber Daya"
+      ],
+      "prodi_kanonik": [
+        "Ekonomi Pembangunan",
+        "ADMINISTRASI Sekretariat Utama – Biro Sumber Daya"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0959",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ADMINISTRASI NEGARA",
+        "Deputi Bidang Penyediaan dan Penyaluran"
+      ],
+      "prodi_kanonik": [
+        "Administrasi Publik",
+        "Deputi Bidang Penyediaan dan Penyaluran"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0960",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "INFORMATIKA"
+      ],
+      "prodi_kanonik": [
+        "Teknik Informatika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0961",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "ILMU PERPUSTAKAAN",
+        "ILMU Sekretariat Utama – Biro Umum dan"
+      ],
+      "prodi_kanonik": [
+        "ILMU PERPUSTAKAAN",
+        "ILMU Sekretariat Utama – Biro Umum dan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0962",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "KEAMANAN SISTEM INFORMASI",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "prodi_kanonik": [
+        "KEAMANAN SISTEM INFORMASI",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "badan-gizi-nasiona-0963",
+      "instansi": "Badan Gizi Nasional",
+      "instansi_slug": "badan-gizi-nasional",
+      "prodi_mentah": [
+        "MATEMATIKA",
+        "SAINS DATA",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "prodi_kanonik": [
+        "Statistika",
+        "Teknik Informatika",
+        "Pusat Data dan Sistem Informasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1xL19D6Hk1BImMRPhVbIZTfLiiP89t1eJ/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    }
+  ]
+}

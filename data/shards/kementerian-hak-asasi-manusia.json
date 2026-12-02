@@ -1,0 +1,31 @@
+{
+  "instansi_slug": "kementerian-hak-asasi-manusia",
+  "updated_at": "2026-12-02T03:03:37+00:00",
+  "details": [
+    {
+      "id": "kementerian-hak-as-1438",
+      "instansi": "Kementerian Hak Asasi Manusia",
+      "instansi_slug": "kementerian-hak-asasi-manusia",
+      "prodi_mentah": [
+        "AHLI"
+      ],
+      "prodi_kanonik": [
+        "AHLI"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1e8rU9-tkd4rY1mZ52DTcsgoi4bQgOZaN/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    }
+  ]
+}

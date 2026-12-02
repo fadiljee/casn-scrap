@@ -1,8 +1,8 @@
 {
-  "versi": "2026.0-referensi-2024",
-  "sumber_regulasi": "Referensi Kepmen PANRB No. 321 Tahun 2024 tentang Nilai Ambang Batas SKD Pengadaan PNS (menunggu verifikasi Kepmen PANRB CPNS 2026)",
-  "berlaku_dari": "2024-08-01",
-  "status_verifikasi": "perlu_verifikasi_cpns_2026",
+  "versi": "2026.1-kepmen-674-2026",
+  "sumber_regulasi": "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan Pegawai Negeri Sipil dan Nilai Ambang Batas Seleksi Kompetensi Dasar Tahun Anggaran 2026 (diverifikasi dari Pengumuman Resmi CPNS 2026 Kemenkum & Kemenkeu)",
+  "berlaku_dari": "2026-11-27",
+  "status_verifikasi": "terverifikasi",
   "skor_maksimum": {
     "twk": 150,
     "tiu": 175,

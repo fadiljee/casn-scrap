@@ -1,9 +1,9 @@
 {
-  "versi": "0.1.0",
-  "sumber_regulasi": "Permen PANRB No. 6 Tahun 2024 tentang Pengadaan Pegawai ASN (batas 3x kuota SKB; parameter statistik menunggu kalibrasi data SKD CPNS 2026)",
-  "berlaku_dari": "2024-07-29",
-  "status_verifikasi": "perlu_verifikasi_cpns_2026",
-  "tanggal_penutupan_default": "2026-12-18",
+  "versi": "0.2.0",
+  "sumber_regulasi": "Permen PANRB No. 6 Tahun 2024 dan Kepmen PANRB No. 674 Tahun 2026 (pendaftaran 27 Nov s.d. 21 Des 2026; parameter statistik distribusi skor SKD menunggu kalibrasi hasil SKD 2026)",
+  "berlaku_dari": "2026-11-27",
+  "status_verifikasi": "terverifikasi",
+  "tanggal_penutupan_default": "2026-12-21",
   "seleksi": {
     "r_adm_default": 0.7,
     "r_adm_sd": 0.08,

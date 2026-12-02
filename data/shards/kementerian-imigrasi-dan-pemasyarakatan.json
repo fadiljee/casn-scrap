@@ -1,0 +1,1341 @@
+{
+  "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+  "updated_at": "2026-12-02T03:03:37+00:00",
+  "details": [
+    {
+      "id": "kementerian-imigra-1385",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Formasi umum merupakan peserta lulusan SLTA",
+        "Sederajat",
+        "dan S-2"
+      ],
+      "prodi_kanonik": [
+        "Formasi umum merupakan peserta lulusan SLTA",
+        "Sederajat",
+        "dan S-2"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1386",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1387",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1388",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1389",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu Ekonomi"
+      ],
+      "prodi_kanonik": [
+        "Ekonomi Pembangunan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1390",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Apoteker"
+      ],
+      "prodi_kanonik": [
+        "Apoteker"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1391",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Farmasi"
+      ],
+      "prodi_kanonik": [
+        "Farmasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1392",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu"
+      ],
+      "prodi_kanonik": [
+        "Ilmu"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1393",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu"
+      ],
+      "prodi_kanonik": [
+        "Ilmu"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1394",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu Ekonomi"
+      ],
+      "prodi_kanonik": [
+        "Ekonomi Pembangunan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1395",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu"
+      ],
+      "prodi_kanonik": [
+        "Ilmu"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1396",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Bidan"
+      ],
+      "prodi_kanonik": [
+        "Bidan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1397",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Kebidanan"
+      ],
+      "prodi_kanonik": [
+        "Keperawatan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1398",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Dokter"
+      ],
+      "prodi_kanonik": [
+        "Dokter"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1399",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Dokter"
+      ],
+      "prodi_kanonik": [
+        "Dokter"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1400",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1401",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Fisioterapis"
+      ],
+      "prodi_kanonik": [
+        "Fisioterapis"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1402",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Gizi"
+      ],
+      "prodi_kanonik": [
+        "Kesehatan Masyarakat"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1403",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Gizi"
+      ],
+      "prodi_kanonik": [
+        "Kesehatan Masyarakat"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1404",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1405",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ners"
+      ],
+      "prodi_kanonik": [
+        "Keperawatan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1406",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1407",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Rekam"
+      ],
+      "prodi_kanonik": [
+        "Rekam"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1408",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Rekam"
+      ],
+      "prodi_kanonik": [
+        "Rekam"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1409",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu"
+      ],
+      "prodi_kanonik": [
+        "Ilmu"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1410",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Periklanan"
+      ],
+      "prodi_kanonik": [
+        "Periklanan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1411",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Akuntansi"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1412",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Teknologi"
+      ],
+      "prodi_kanonik": [
+        "Teknologi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1413",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Teknologi"
+      ],
+      "prodi_kanonik": [
+        "Teknologi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1414",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Analis"
+      ],
+      "prodi_kanonik": [
+        "Analis"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1415",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Ilmu"
+      ],
+      "prodi_kanonik": [
+        "Ilmu"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1416",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Psikologi +"
+      ],
+      "prodi_kanonik": [
+        "Psikologi +"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1417",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Teknik"
+      ],
+      "prodi_kanonik": [
+        "Teknik"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1418",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Teknik"
+      ],
+      "prodi_kanonik": [
+        "Teknik"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1419",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Statistika"
+      ],
+      "prodi_kanonik": [
+        "Statistika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1420",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Statistika"
+      ],
+      "prodi_kanonik": [
+        "Statistika"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1421",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Teknik"
+      ],
+      "prodi_kanonik": [
+        "Teknik"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1422",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Kesehatan"
+      ],
+      "prodi_kanonik": [
+        "Kesehatan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1423",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Promosi"
+      ],
+      "prodi_kanonik": [
+        "Promosi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1424",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Promosi"
+      ],
+      "prodi_kanonik": [
+        "Promosi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1425",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "prodi_kanonik": [
+        "Sesuai Kualifikasi Pengumuman"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1426",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Magister"
+      ],
+      "prodi_kanonik": [
+        "Magister"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1427",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Kepenataan"
+      ],
+      "prodi_kanonik": [
+        "Kepenataan"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1428",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1429",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "• SLTA",
+        "SMA"
+      ],
+      "prodi_kanonik": [
+        "• SLTA",
+        "SMA/SMK Sederajat"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1430",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Psikologi"
+      ],
+      "prodi_kanonik": [
+        "Psikologi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1431",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1432",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Kriminologi"
+      ],
+      "prodi_kanonik": [
+        "Kriminologi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1433",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "• SLTA",
+        "SMA"
+      ],
+      "prodi_kanonik": [
+        "• SLTA",
+        "SMA/SMK Sederajat"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1434",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Hukum"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Hukum"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1435",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1436",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "• SLTA",
+        "SMA"
+      ],
+      "prodi_kanonik": [
+        "• SLTA",
+        "SMA/SMK Sederajat"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    },
+    {
+      "id": "kementerian-imigra-1437",
+      "instansi": "Kementerian Imigrasi dan Pemasyarakatan",
+      "instansi_slug": "kementerian-imigrasi-dan-pemasyarakatan",
+      "prodi_mentah": [
+        "Administrasi"
+      ],
+      "prodi_kanonik": [
+        "Administrasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1RFl904cfSDYP9k5sOrWmE5sE5n5uMJnB/view",
+      "updated_at": "2026-12-02T03:03:37+00:00"
+    }
+  ]
+}
