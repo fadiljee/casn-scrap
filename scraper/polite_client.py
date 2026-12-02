@@ -3,11 +3,12 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib import error, request, robotparser
+from urllib import error, request
 from urllib.parse import urlparse
 
 DEFAULT_USER_AGENT = "CPNSMatcherBot/0.1 (public-data-check; +https://github.com/cpns-matcher/cpns-matcher)"
@@ -30,6 +31,82 @@ class FetchResult:
     from_cache: bool
 
 
+class RobotsRules:
+    """RFC 9309 robots.txt evaluator with longest-match precedence and $/* support."""
+
+    def __init__(self, raw_text: str) -> None:
+        self._groups: list[tuple[list[str], list[tuple[bool, str]]]] = []
+        current_agents: list[str] = []
+        current_rules: list[tuple[bool, str]] = []
+        seen_rule = False
+
+        for raw_line in raw_text.splitlines():
+            line = raw_line.split("#", 1)[0].strip()
+            if not line or ":" not in line:
+                continue
+            key, val = line.split(":", 1)
+            key = key.strip().lower()
+            val = val.strip()
+
+            if key == "user-agent":
+                if seen_rule and current_agents:
+                    self._groups.append((current_agents, current_rules))
+                    current_agents = []
+                    current_rules = []
+                    seen_rule = False
+                current_agents.append(val.lower())
+            elif key in {"allow", "disallow"}:
+                if current_agents:
+                    seen_rule = True
+                    if val:
+                        current_rules.append((key == "allow", val))
+
+        if current_agents:
+            self._groups.append((current_agents, current_rules))
+
+    @staticmethod
+    def _matches(pattern: str, path: str) -> bool:
+        anchored_end = pattern.endswith("$")
+        body = pattern[:-1] if anchored_end else pattern
+        regex = "^" + ".*".join(re.escape(part) for part in body.split("*"))
+        if anchored_end:
+            regex += "$"
+        return re.match(regex, path) is not None
+
+    def can_fetch(self, user_agent: str, url: str) -> bool:
+        ua = user_agent.lower()
+        parsed = urlparse(url)
+        path = parsed.path or "/"
+        if parsed.query:
+            path = f"{path}?{parsed.query}"
+
+        specific_rules: list[tuple[bool, str]] = []
+        wildcard_rules: list[tuple[bool, str]] = []
+        best_agent_len = 0
+
+        for agents, rules in self._groups:
+            for agent in agents:
+                if agent == "*":
+                    wildcard_rules.extend(rules)
+                elif agent in ua:
+                    if len(agent) > best_agent_len:
+                        best_agent_len = len(agent)
+                        specific_rules = list(rules)
+                    elif len(agent) == best_agent_len:
+                        specific_rules.extend(rules)
+
+        active_rules = specific_rules if specific_rules else wildcard_rules
+        best_len = -1
+        best_allow = True
+        for is_allow, pattern in active_rules:
+            if self._matches(pattern, path):
+                plen = len(pattern)
+                if plen > best_len or (plen == best_len and is_allow):
+                    best_len = plen
+                    best_allow = is_allow
+        return best_allow
+
+
 class PoliteHttpClient:
     """Rate-limited, robots.txt-compliant HTTP client with disk cache and backoff."""
 
@@ -48,7 +125,7 @@ class PoliteHttpClient:
         self.max_retries = max_retries
         self.timeout_sec = timeout_sec
         self._last_request_at = 0.0
-        self._robots_cache: dict[str, robotparser.RobotFileParser] = {}
+        self._robots_cache: dict[str, RobotsRules] = {}
 
     @staticmethod
     def ensure_enabled() -> None:
@@ -62,28 +139,25 @@ class PoliteHttpClient:
             time.sleep(self.min_interval_sec - elapsed)
         self._last_request_at = time.monotonic()
 
-    def get_robot_parser(self, base_url: str, raw_robots: str | None = None) -> robotparser.RobotFileParser:
+    def get_robot_parser(self, base_url: str, raw_robots: str | None = None) -> RobotsRules:
         parsed = urlparse(base_url)
         origin = f"{parsed.scheme}://{parsed.netloc}"
         if origin in self._robots_cache and raw_robots is None:
             return self._robots_cache[origin]
 
-        rp = robotparser.RobotFileParser()
-        robots_url = f"{origin}/robots.txt"
-        rp.set_url(robots_url)
-
         if raw_robots is not None:
-            rp.parse(raw_robots.splitlines())
+            rules = RobotsRules(raw_robots)
         else:
             self.ensure_enabled()
             self._wait_rate_limit()
+            robots_url = f"{origin}/robots.txt"
             req = request.Request(robots_url, headers={"User-Agent": self.user_agent})
             with request.urlopen(req, timeout=self.timeout_sec) as resp:
                 text = resp.read().decode("utf-8", errors="replace")
-            rp.parse(text.splitlines())
+            rules = RobotsRules(text)
 
-        self._robots_cache[origin] = rp
-        return rp
+        self._robots_cache[origin] = rules
+        return rules
 
     def is_allowed(self, url: str, raw_robots: str | None = None) -> bool:
         rp = self.get_robot_parser(url, raw_robots=raw_robots)

@@ -24,6 +24,7 @@ class ScraperTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             client = PoliteHttpClient(cache_dir=Path(tmp))
             self.assertTrue(client.is_allowed("https://sscasn.bkn.go.id/daftar-formasi", raw_robots=raw_robots))
+            self.assertFalse(client.is_allowed("https://sscasn.bkn.go.id/daftar-formasi/extra", raw_robots=raw_robots))
             self.assertFalse(client.is_allowed("https://sscasn.bkn.go.id/api/formasi", raw_robots=raw_robots))
 
     def test_kill_switch_blocks_fetch(self) -> None:
