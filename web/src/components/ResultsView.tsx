@@ -1,6 +1,11 @@
 import { useMemo, useRef, useState } from "react";
 import { INDONESIA_PROVINCES } from "../data/provinces";
-import { exportDeadlinesIcs, exportShortlistCsv, formatPct } from "../engine/export";
+import {
+  downloadCsvTemplate,
+  exportDeadlinesIcs,
+  exportShortlistCsv,
+  formatPct,
+} from "../engine/export";
 import { buildProdiCatalog } from "../engine/match";
 import type {
   DatasetMeta,
@@ -242,6 +247,13 @@ export function ResultsView({
               className="btn-secondary text-sm"
             >
               Impor CSV formasi
+            </button>
+            <button
+              type="button"
+              onClick={downloadCsvTemplate}
+              className="btn-secondary text-sm"
+            >
+              Unduh template CSV
             </button>
             {filtered.length > 0 && (
               <>

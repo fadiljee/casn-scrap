@@ -107,6 +107,73 @@ export function exportDeadlinesIcs(items: EvaluatedFormasi[]): void {
   downloadBlob(lines.join("\r\n"), "tenggat-cpns-2026.ics", "text/calendar;charset=utf-8");
 }
 
+export function downloadCsvTemplate(): void {
+  const headers = [
+    "id",
+    "instansi",
+    "unit_kerja",
+    "jabatan",
+    "jenis_formasi",
+    "lokasi_provinsi",
+    "lokasi_detail",
+    "jenjang",
+    "prodi",
+    "kuota",
+    "pelamar",
+    "submit",
+    "gaji_min_juta",
+    "gaji_max_juta",
+    "tenggat_tutup",
+    "akreditasi_min",
+    "ipk_min",
+    "usia_min",
+    "usia_max",
+    "gender_khusus",
+    "domisili_wajib",
+    "sertifikasi_wajib",
+    "skb_tes_khusus",
+    "syarat_khusus_text",
+    "url_sscasn",
+    "url_pengumuman",
+  ];
+
+  const exampleRows = [
+    [
+      "contoh-01",
+      "Kementerian Contoh",
+      "Direktorat Data",
+      "Pranata Komputer Ahli Pertama",
+      "umum",
+      "DKI Jakarta",
+      "Jakarta Pusat",
+      "S1|D4",
+      "Teknik Informatika|Sistem Informasi",
+      "5",
+      "120",
+      "95",
+      "8.5",
+      "12.0",
+      "2026-12-18",
+      "B",
+      "3.00",
+      "18",
+      "35",
+      "semua",
+      "",
+      "",
+      "false",
+      "SKB menggunakan CAT BKN.",
+      "https://sscasn.bkn.go.id/daftar-formasi",
+      "https://contoh.go.id/pengumuman-cpns",
+    ],
+  ];
+
+  const csvContent = `\uFEFF${headers.join(",")}\n${exampleRows
+    .map((r) => r.map(escapeCsv).join(","))
+    .join("\n")}\n`;
+  downloadBlob(csvContent, "template-formasi-cpns-2026.csv", "text/csv;charset=utf-8");
+}
+
 function downloadBlob(content: string, filename: string, mimeType: string): void {
   const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);
