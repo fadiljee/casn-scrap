@@ -1,6 +1,6 @@
 {
   "instansi_slug": "kementerian-kesehatan",
-  "updated_at": "2026-12-02T03:08:34+00:00",
+  "updated_at": "2026-12-02T03:09:19+00:00",
   "details": [
     {
       "id": "kementerian-keseha-0201",
@@ -25,7 +25,7 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1XqbfZUPjgIJ_hKvq3Fm1lddtU7bR0x4y/view",
-      "updated_at": "2026-12-02T03:08:34+00:00"
+      "updated_at": "2026-12-02T03:09:19+00:00"
     },
     {
       "id": "kementerian-keseha-0202",
@@ -50,7 +50,7 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1XqbfZUPjgIJ_hKvq3Fm1lddtU7bR0x4y/view",
-      "updated_at": "2026-12-02T03:08:34+00:00"
+      "updated_at": "2026-12-02T03:09:19+00:00"
     },
     {
       "id": "kementerian-keseha-0203",
@@ -81,7 +81,7 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1XqbfZUPjgIJ_hKvq3Fm1lddtU7bR0x4y/view",
-      "updated_at": "2026-12-02T03:08:34+00:00"
+      "updated_at": "2026-12-02T03:09:19+00:00"
     },
     {
       "id": "kementerian-keseha-0204",
@@ -114,7 +114,7 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1XqbfZUPjgIJ_hKvq3Fm1lddtU7bR0x4y/view",
-      "updated_at": "2026-12-02T03:08:34+00:00"
+      "updated_at": "2026-12-02T03:09:19+00:00"
     }
   ]
 }

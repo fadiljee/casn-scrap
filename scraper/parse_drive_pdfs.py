@@ -770,9 +770,9 @@ def parse_bkkbn(files: list[dict[str, Any]], instansi: str) -> list[dict[str, An
                     loc_buf = []
                 elif "Perwakilan" in clean_left:
                     loc_buf = [clean_left]
-        m = re.match(
-            r"^([A-Z][A-Za-z0-9\s\-/()]+?)\s{2,}(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s*$",
-            right,
+        m = re.search(
+            r"([A-Z][A-Za-z0-9\s\-/()]{5,}?)\s{2,}(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s*$",
+            line[42:],
         )
         if m:
             jab = m.group(1).strip()
