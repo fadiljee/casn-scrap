@@ -1,16 +1,16 @@
 {
   "instansi_slug": "kementerian-hukum",
-  "updated_at": "2026-12-02T03:03:37+00:00",
+  "updated_at": "2026-12-02T03:08:34+00:00",
   "details": [
     {
-      "id": "kementerian-hukum-1382",
+      "id": "kementerian-hukum-1924",
       "instansi": "Kementerian Hukum",
       "instansi_slug": "kementerian-hukum",
       "prodi_mentah": [
-        "Sistem Informasi Unit Pusat dan"
+        "Ilmu Hukum"
       ],
       "prodi_kanonik": [
-        "Sistem Informasi Unit Pusat dan"
+        "Ilmu Hukum"
       ],
       "akreditasi_min": null,
       "ipk_min": null,
@@ -25,17 +25,17 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
-      "updated_at": "2026-12-02T03:03:37+00:00"
+      "updated_at": "2026-12-02T03:08:34+00:00"
     },
     {
-      "id": "kementerian-hukum-1383",
+      "id": "kementerian-hukum-1925",
       "instansi": "Kementerian Hukum",
       "instansi_slug": "kementerian-hukum",
       "prodi_mentah": [
-        "Hukum Unit Pusat dan"
+        "Hukum"
       ],
       "prodi_kanonik": [
-        "Hukum Unit Pusat dan"
+        "Ilmu Hukum"
       ],
       "akreditasi_min": null,
       "ipk_min": null,
@@ -50,17 +50,17 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
-      "updated_at": "2026-12-02T03:03:37+00:00"
+      "updated_at": "2026-12-02T03:08:34+00:00"
     },
     {
-      "id": "kementerian-hukum-1384",
+      "id": "kementerian-hukum-1926",
       "instansi": "Kementerian Hukum",
       "instansi_slug": "kementerian-hukum",
       "prodi_mentah": [
-        "Sistem Informasi Unit Pusat dan"
+        "Teknik Mesin"
       ],
       "prodi_kanonik": [
-        "Sistem Informasi Unit Pusat dan"
+        "Teknik Mesin"
       ],
       "akreditasi_min": null,
       "ipk_min": null,
@@ -75,7 +75,82 @@
       "alasan_perlu_dicek": [],
       "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
       "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
-      "updated_at": "2026-12-02T03:03:37+00:00"
+      "updated_at": "2026-12-02T03:08:34+00:00"
+    },
+    {
+      "id": "kementerian-hukum-1927",
+      "instansi": "Kementerian Hukum",
+      "instansi_slug": "kementerian-hukum",
+      "prodi_mentah": [
+        "Desain Komunikasi Visual"
+      ],
+      "prodi_kanonik": [
+        "Ilmu Komunikasi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
+      "updated_at": "2026-12-02T03:08:34+00:00"
+    },
+    {
+      "id": "kementerian-hukum-1928",
+      "instansi": "Kementerian Hukum",
+      "instansi_slug": "kementerian-hukum",
+      "prodi_mentah": [
+        "Bahasa Inggris"
+      ],
+      "prodi_kanonik": [
+        "Bahasa Inggris"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
+      "updated_at": "2026-12-02T03:08:34+00:00"
+    },
+    {
+      "id": "kementerian-hukum-1929",
+      "instansi": "Kementerian Hukum",
+      "instansi_slug": "kementerian-hukum",
+      "prodi_mentah": [
+        "Akuntansi Sektor Publik"
+      ],
+      "prodi_kanonik": [
+        "Akuntansi"
+      ],
+      "akreditasi_min": null,
+      "ipk_min": null,
+      "usia_min": 18,
+      "usia_max": 35,
+      "gender_khusus": "semua",
+      "domisili_wajib": [],
+      "sertifikasi_wajib": [],
+      "skb_tes_khusus": false,
+      "syarat_khusus_text": "Diekstrak dari PDF pengumuman resmi CPNS 2026. Verifikasi syarat lengkap (IPK, akreditasi, berkas khusus) pada tautan pengumuman PDF.",
+      "perlu_dicek_otomatis": false,
+      "alasan_perlu_dicek": [],
+      "url_sscasn": "https://sscasn.bkn.go.id/daftar-formasi/",
+      "url_pengumuman": "https://drive.google.com/file/d/1Q5oOLII7WS_4popSPi4gEK179nXXyDof/view",
+      "updated_at": "2026-12-02T03:08:34+00:00"
     }
   ]
 }

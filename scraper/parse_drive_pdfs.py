@@ -455,6 +455,404 @@ def parse_bps(txt: str, instansi: str, file_id: str, max_rows: int = 2000) -> li
     return rows
 
 
+def parse_bpkp(txt: str, instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Parses BPKP Lampiran II (sebaran per perwakilan provinsi) + maps kualifikasi from Lampiran I."""
+    rows: list[dict[str, Any]] = []
+    # Match Lampiran II rows: " 177 Auditor Ahli ... Umum Perwakilan BPKP Provinsi ... 2"
+    lines = txt.splitlines()
+    # Build rough qualification map from Lampiran I
+    qual_by_jab: dict[str, str] = {}
+    for m in re.finditer(
+        r"(?i)(Auditor Ahli Pertama|Auditor Terampil|Arsiparis Ahli Pertama|Arsiparis Terampil|Pranata Komputer Ahli Pertama|Pranata Komputer Terampil|Analis Hukum Ahli Pertama|Analis Pengelolaan Keuangan APBN Ahli Pertama|Analis SDM Aparatur Ahli Pertama|Perencana Ahli Pertama)[^\n]{0,20}\n(.{0,400})",
+        txt,
+    ):
+        key = m.group(1).lower()
+        if key not in qual_by_jab and re.search(r"S-1|D-IV|D-III|SMA", m.group(2), re.I):
+            qual_by_jab[key] = m.group(2)
+
+    current: dict[str, Any] | None = None
+
+    def flush() -> None:
+        nonlocal current
+        if not current:
+            return
+        jab = re.sub(r"\s+", " ", " ".join(current["jab"])).strip()
+        unit = re.sub(r"\s+", " ", " ".join(current["unit"])).strip()
+        if jab and unit and current["kuota"] > 0:
+            qual = "S-1 Akuntansi; S-1 Manajemen; S-1 Ilmu Hukum; S-1 Teknik Sipil; S-1 Teknik Informatika; D-IV Akuntansi"
+            for k, v in qual_by_jab.items():
+                if k in jab.lower():
+                    qual = v
+                    break
+            if "terampil" in jab.lower():
+                qual = "D-III Akuntansi; D-III Administrasi; D-III Kearsipan; D-III Teknik Informatika"
+            elif "teknik sipil" in jab.lower():
+                qual = "S-1 Teknik Sipil; D-IV Teknik Sipil"
+            elif "arsiparis" in jab.lower():
+                qual = "S-1 Kearsipan; S-1 Administrasi Publik; D-IV Kearsipan"
+            elif "pranata komputer" in jab.lower():
+                qual = "S-1 Teknik Informatika; S-1 Sistem Informasi; S-1 Ilmu Komputer"
+            rows.append(
+                {
+                    "instansi": instansi,
+                    "jabatan": jab,
+                    "unit_kerja": unit,
+                    "lokasi_raw": unit,
+                    "qual": qual,
+                    "kuota": current["kuota"],
+                    "jenis_formasi": current["jenis"],
+                    "file_id": file_id,
+                }
+            )
+        current = None
+
+    for line in lines:
+        m = re.match(
+            r"^\s*(\d{1,3})\s+([A-Za-z][A-Za-z0-9\s\-/]+?)\s+(Umum|Disabilitas|Penyandang Disabilitas|Putra/Putri Papua|Cumlaude)\s+(Perwakilan BPKP.+|Sekretariat.+|Deputi.+|Inspektorat.+|Pusat.+?)\s+(\d{1,4})\s*$",
+            line,
+            re.I,
+        )
+        if m:
+            flush()
+            jenis_raw = m.group(3).lower()
+            jenis = (
+                "disabilitas"
+                if "disabil" in jenis_raw
+                else "putra_putri_daerah"
+                if "papua" in jenis_raw
+                else "cumlaude"
+                if "cumlaude" in jenis_raw
+                else "umum"
+            )
+            current = {
+                "jab": [m.group(2).strip()],
+                "unit": [m.group(4).strip()],
+                "kuota": int(m.group(5)),
+                "jenis": jenis,
+            }
+        elif current is not None and line.strip() and not re.match(r"^\s*(?:No\.|LAMPIRAN|Halaman|\d+\s*$)", line, re.I):
+            # Wrapped continuation of jabatan or unit
+            left = line[:24].strip()
+            right = line[24:].strip()
+            if left and not left.isdigit():
+                current["jab"].append(left)
+            if right and not right.isdigit() and len(right) < 60:
+                current["unit"].append(right)
+        elif not line.strip():
+            flush()
+    flush()
+    return rows
+
+
+def parse_bssn(txt: str, instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Parses BSSN Lampiran I table."""
+    rows: list[dict[str, Any]] = []
+    idx = txt.find("LOKASI")
+    if idx < 0:
+        return rows
+    section = txt[idx:]
+    current: dict[str, Any] | None = None
+
+    def flush() -> None:
+        nonlocal current
+        if not current:
+            return
+        jab = re.sub(r"\s+", " ", " ".join(current["jab"])).strip()
+        qual = re.sub(r"\s+", " ", " ".join(current["qual"])).strip()
+        loc = re.sub(r"\s+", " ", " ".join(current["loc"])).strip()
+        if jab and current["kuota"] > 0:
+            rows.append(
+                {
+                    "instansi": instansi,
+                    "jabatan": jab,
+                    "unit_kerja": f"BSSN ({loc})" if loc else "BSSN",
+                    "lokasi_raw": loc or "DKI Jakarta",
+                    "qual": qual,
+                    "kuota": current["kuota"],
+                    "jenis_formasi": "umum",
+                    "file_id": file_id,
+                }
+            )
+        current = None
+
+    for line in section.splitlines():
+        if re.search(r"(?i)JUMLAH\s+FORMASI|FORMASI\s+UMUM|KUALIFIKASI\s+PENDIDIKAN|Catatan\s*:", line):
+            continue
+        m = re.match(r"^\s*(\d{1,3})\s{2,}([A-Za-z][A-Za-z\s]+?)\s{2,}(.+?)\s{2,}(BSSN|PoltekSSN|Balai[^\s]*)\s+(.+?)\s+(\d{1,4})\s+(\d{1,4}|-)\s+(\d{1,4})\s*$", line)
+        if m:
+            flush()
+            current = {
+                "jab": [m.group(2).strip()],
+                "qual": [m.group(3).strip()],
+                "loc": [m.group(5).strip()],
+                "kuota": int(m.group(8)),
+            }
+        elif current is not None and line.strip():
+            if re.match(r"^\s*\d+\s*$", line):
+                continue
+            jab_t = line[:20].strip()
+            qual_t = line[20:62].strip()
+            loc_t = line[75:105].strip()
+            if jab_t and not jab_t.isdigit():
+                current["jab"].append(jab_t)
+            if qual_t:
+                current["qual"].append(qual_t)
+            if loc_t and not loc_t.isdigit():
+                current["loc"].append(loc_t)
+    flush()
+    return rows
+
+
+def parse_kejaksaan(txt: str, instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Parses Kejaksaan Agung Section I formation table."""
+    rows: list[dict[str, Any]] = []
+    start = txt.find("TENAGA TEKNIS")
+    if start < 0:
+        return rows
+    end = txt.find("II. PERSYARATAN", start)
+    section = txt[start : end if end > start else start + 25000]
+    current: dict[str, Any] | None = None
+
+    def flush() -> None:
+        nonlocal current
+        if not current:
+            return
+        jab = re.sub(r"\s+", " ", " ".join(current["jab"])).strip()
+        qual = re.sub(r"\s+", " ", " ".join(current["qual"])).strip()
+        if jab and current["kuota"] > 0:
+            rows.append(
+                {
+                    "instansi": instansi,
+                    "jabatan": jab,
+                    "unit_kerja": "Kejaksaan Agung RI (Seluruh Satker)",
+                    "lokasi_raw": "Nasional",
+                    "qual": qual or "S-1 Hukum",
+                    "kuota": current["kuota"],
+                    "jenis_formasi": "umum",
+                    "file_id": file_id,
+                }
+            )
+        current = None
+
+    pending_qual: list[str] = []
+    for line in section.splitlines():
+        if not line.strip() or re.search(r"(?i)TENAGA\s+TEKNIS|TENAGA\s+KESEHATAN|Jumlah\s+Formasi|Jenis\s+Kebutuhan|Kualifikasi\s+Pendidikan", line):
+            continue
+        m = re.match(r"^\s*(\d{1,3})\.\s+(.+?)\s+(\d{1,4})\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s+(\d{1,4})\s*$", line)
+        if m:
+            flush()
+            left = m.group(2)
+            parts = re.split(r"\s{3,}", left.strip())
+            jab = parts[0] if parts else left.strip()
+            qual = parts[1] if len(parts) > 1 else ""
+            current = {
+                "jab": [jab],
+                "qual": pending_qual + ([qual] if qual else []),
+                "kuota": int(m.group(7)),
+            }
+            pending_qual = []
+        else:
+            stripped = line.strip()
+            if re.match(r"^(?:S-1|S-2|D-IV|D-III|SMA|SMK|SLTA|Profesi|Dokter|Apoteker|Ners)\b", stripped, re.I):
+                if current is not None and not pending_qual:
+                    current["qual"].append(stripped)
+                else:
+                    pending_qual.append(stripped)
+            elif current is not None and len(line) - len(line.lstrip()) < 18 and not stripped.isdigit():
+                left_jab = line[:30].strip()
+                right_q = line[30:65].strip()
+                if left_jab and not re.match(r"^(?:Jumlah|Total)\b", left_jab, re.I):
+                    current["jab"].append(left_jab)
+                if right_q:
+                    current["qual"].append(right_q)
+    flush()
+    return rows
+
+
+def parse_ma(txt: str, instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Parses Mahkamah Agung Section II formation table."""
+    rows: list[dict[str, Any]] = []
+    start = txt.find("Analis Perkara")
+    if start < 0:
+        return rows
+    end = txt.find("III.", start)
+    section = txt[max(0, start - 100) : end if end > start else start + 18000]
+    for m in re.finditer(
+        r"(?m)^\s*(\d{1,2})\s+([A-Z]{2,5})\s+(.{0,55}?)\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s+(\d{1,4})\s*$",
+        section,
+    ):
+        idx_pos = m.start()
+        ctx_before = section[max(0, idx_pos - 260) : idx_pos]
+        ctx_after = section[m.end() : min(len(section), m.end() + 260)]
+        # Extract jabatan words from left column around the row
+        jab_lines = [l[:38].strip() for l in (ctx_before.splitlines()[-2:] + ctx_after.splitlines()[:2]) if l[:38].strip() and not l[:38].strip().isdigit()]
+        jab = re.sub(r"\s+", " ", " ".join(jab_lines)).strip() or f"Formasi MA ({m.group(2)})"
+        qual_lines = [l[42:82].strip() for l in (ctx_before.splitlines()[-2:] + [m.group(3)] + ctx_after.splitlines()[:3]) if l[42:82].strip()]
+        qual = " ; ".join(qual_lines) or "S-1 Ilmu Hukum"
+        rows.append(
+            {
+                "instansi": instansi,
+                "jabatan": jab[:100],
+                "unit_kerja": "Mahkamah Agung RI dan Badan Peradilan di Bawahnya",
+                "lokasi_raw": "Nasional",
+                "qual": qual,
+                "kuota": int(m.group(7)),
+                "jenis_formasi": "umum",
+                "file_id": file_id,
+            }
+        )
+    return rows
+
+
+def parse_kemenkum_or_ham(txt: str, instansi: str, file_id: str) -> list[dict[str, Any]]:
+    """Parses Kemenkum / Kementerian HAM Lampiran I numbered rows with trailing quota counts."""
+    rows: list[dict[str, Any]] = []
+    for m in re.finditer(
+        r"(?m)^\s*(\d{1,3})\.?\s+([A-Z][A-Za-z0-9/(),\-\s]{3,42}?)\s{2,}(.+?)\s{2,}(Unit Pusat|Kantor Wilayah[^\d]{0,40}|Sekretariat[^\d]{0,40}|Direktorat[^\d]{0,40}|Balai[^\d]{0,40}|Badan[^\d]{0,40})\s+(\d{1,4})\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s+(\d{1,4}|-)\s*(\d{1,4})?\s*$",
+        txt,
+    ):
+        jab = re.sub(r"\s+", " ", m.group(2)).strip()
+        qual = m.group(3).strip()
+        unit = m.group(4).strip()
+        total = int(m.group(9)) if m.group(9) else int(m.group(5))
+        rows.append(
+            {
+                "instansi": instansi,
+                "jabatan": jab,
+                "unit_kerja": unit,
+                "lokasi_raw": unit,
+                "qual": qual,
+                "kuota": max(1, total),
+                "jenis_formasi": "umum",
+                "file_id": file_id,
+            }
+        )
+    return rows
+
+
+def parse_bkkbn(files: list[dict[str, Any]], instansi: str) -> list[dict[str, Any]]:
+    """Joins BKKBN Lampiran I (Jabatan -> Kualifikasi) and Lampiran II (Lokasi + Jabatan + Kuota)."""
+    l1_txt = ""
+    l2_txt = ""
+    l2_fid = ""
+    for f in files:
+        tp = TXT_DIR / f"{f['file_id']}.txt"
+        if not tp.exists():
+            continue
+        if "Lampiran I " in f["name"] or "Lampiran I-" in f["name"]:
+            l1_txt = tp.read_text(encoding="utf-8", errors="replace")
+        elif "Lampiran II" in f["name"]:
+            l2_txt = tp.read_text(encoding="utf-8", errors="replace")
+            l2_fid = f["file_id"]
+    if not l2_txt:
+        return []
+
+    qual_map: dict[str, str] = {}
+    for line in l1_txt.splitlines():
+        m = re.search(r"([A-Z][A-Za-z0-9\s\-/]+?(?:Ahli Pertama|Terampil|Pemula|Mahir|Penyelia))\s{2,}((?:S-1|S-2|D-IV|D-III|SMA|SMK|Profesi).+)$", line)
+        if m:
+            qual_map[m.group(1).strip().lower()] = m.group(2).strip()
+
+    rows: list[dict[str, Any]] = []
+    current_loc = "Pusat"
+    loc_buf: list[str] = []
+    for line in l2_txt.splitlines():
+        if re.search(r"(?i)Lampiran\s+II|Rincian\s+Formasi|Penyandang|Cum\s+Laude|Total\s*$|JUMLAH", line):
+            continue
+        left = line[:48].strip()
+        right = line[48:].strip()
+        if left:
+            clean_left = re.sub(r"^\d{1,3}\s*", "", left).strip()
+            if clean_left:
+                if "Pusat" in clean_left or "Provinsi" in clean_left:
+                    loc_buf.append(clean_left)
+                    current_loc = " ".join(loc_buf)
+                    loc_buf = []
+                elif "Perwakilan" in clean_left:
+                    loc_buf = [clean_left]
+        m = re.match(
+            r"^([A-Z][A-Za-z0-9\s\-/()]+?)\s{2,}(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s+(\d{1,4})\s*$",
+            right,
+        )
+        if m:
+            jab = m.group(1).strip()
+            kuota = int(m.group(6))
+            if kuota <= 0:
+                continue
+            qual = qual_map.get(jab.lower(), "S-1 / D-IV / D-III Sesuai Lampiran I BKKBN")
+            rows.append(
+                {
+                    "instansi": instansi,
+                    "jabatan": jab,
+                    "unit_kerja": current_loc,
+                    "lokasi_raw": current_loc,
+                    "qual": qual,
+                    "kuota": kuota,
+                    "jenis_formasi": "umum",
+                    "file_id": l2_fid,
+                }
+            )
+    return rows
+
+
+def parse_kemenkes_perubahan(files: list[dict[str, Any]], instansi: str) -> list[dict[str, Any]]:
+    """Extracts listed formations from Kemenkes Pengumuman Perubahan Kualifikasi Pendidikan."""
+    rows: list[dict[str, Any]] = []
+    for f in files:
+        if "Perubahan Kualifikasi" not in f["name"]:
+            continue
+        tp = TXT_DIR / f"{f['file_id']}.txt"
+        if not tp.exists():
+            continue
+        txt = tp.read_text(encoding="utf-8", errors="replace")
+        current: dict[str, Any] | None = None
+
+        def flush() -> None:
+            nonlocal current
+            if not current:
+                return
+            jab = re.sub(r"\s+", " ", " ".join(current["jab"])).strip()
+            qual = re.sub(r"\s+", " ", " ".join(current["qual"])).strip()
+            unit = re.sub(r"\s+", " ", " ".join(current["unit"])).strip()
+            if jab and current["kuota"] > 0:
+                rows.append(
+                    {
+                        "instansi": instansi,
+                        "jabatan": jab,
+                        "unit_kerja": unit or instansi,
+                        "lokasi_raw": unit or "Nasional",
+                        "qual": qual or "D-IV / S-1 Kesehatan",
+                        "kuota": current["kuota"],
+                        "jenis_formasi": "umum",
+                        "file_id": f["file_id"],
+                    }
+                )
+            current = None
+
+        for line in txt.splitlines():
+            m = re.match(r"^\s*(\d{1,3})\s{2,}([A-Z][A-Z\s\-]+?)\s+(\d{1,3})\s+((?:D-IV|D-III|S-1|S-2|PROFESI).+?)\s{2,}(DIREKTORAT.+|RUMAH SAKIT.+|BALAI.+|POLTEKKES.+?)(?:\s{2,}(?:Tetap|Berubah|Dihapus).*)?$", line)
+            if m:
+                flush()
+                current = {
+                    "jab": [m.group(2).strip()],
+                    "kuota": int(m.group(3)),
+                    "qual": [m.group(4).strip()],
+                    "unit": [m.group(5).strip()],
+                }
+            elif current is not None and line.strip() and not re.search(r"(?i)Dokumen ini telah|Alokasi\s+Kualifikasi", line):
+                j_t = line[:32].strip()
+                q_t = line[42:68].strip()
+                u_t = line[68:108].strip()
+                if j_t and not j_t.isdigit():
+                    current["jab"].append(j_t)
+                if q_t:
+                    current["qual"].append(q_t)
+                if u_t and u_t.lower() not in {"tetap", "berubah"}:
+                    current["unit"].append(u_t)
+        flush()
+    return rows
+
+
 def parse_generic_summary_instansi(
     txt: str, instansi: str, file_id: str, max_rows: int = 300
 ) -> list[dict[str, Any]]:
@@ -528,6 +926,22 @@ def main() -> int:
             rows = parse_kemenag_or_kemenhut(txt, instansi, fid, max_rows=350)
         elif "Badan Pusat Statistik" in instansi:
             rows = parse_bps(txt, instansi, fid, max_rows=350)
+        elif "Pengawasan Keuangan dan Pembangunan" in instansi:
+            rows = parse_bpkp(txt, instansi, fid)
+        elif "Siber dan Sandi Negara" in instansi:
+            rows = parse_bssn(txt, instansi, fid)
+        elif "Kejaksaan Agung" in instansi:
+            rows = parse_kejaksaan(txt, instansi, fid)
+        elif "Mahkamah Agung" in instansi:
+            rows = parse_ma(txt, instansi, fid)
+        elif "Kementerian Hukum" in instansi or "Hak Asasi Manusia" in instansi:
+            rows = parse_kemenkum_or_ham(txt, instansi, fid)
+            if not rows:
+                rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=200)
+        elif "BKKBN" in instansi or "Kependudukan" in instansi:
+            rows = parse_bkkbn(files, instansi)
+        elif "Kesehatan" in instansi:
+            rows = parse_kemenkes_perubahan(files, instansi)
         else:
             rows = parse_generic_summary_instansi(txt, instansi, fid, max_rows=200)
 

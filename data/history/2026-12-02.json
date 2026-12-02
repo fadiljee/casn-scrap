@@ -1,6 +1,6 @@
 {
   "tanggal": "2026-12-02",
-  "updated_at": "2026-12-02T03:03:37+00:00",
+  "updated_at": "2026-12-02T03:08:34+00:00",
   "dataset_kind": "public_scrape",
   "records": {
     "kementerian-pendid-0001": {
@@ -803,19 +803,19 @@
       "pelamar": null,
       "submit": null
     },
-    "kementerian-agama-0201": {
+    "kementerian-keseha-0201": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-agama-0202": {
+    "kementerian-keseha-0202": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-agama-0203": {
+    "kementerian-keseha-0203": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-agama-0204": {
+    "kementerian-keseha-0204": {
       "pelamar": null,
       "submit": null
     },
@@ -2203,19 +2203,19 @@
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kehuta-0551": {
+    "kementerian-agama-0551": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kehuta-0552": {
+    "kementerian-agama-0552": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kehuta-0553": {
+    "kementerian-agama-0553": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kehuta-0554": {
+    "kementerian-agama-0554": {
       "pelamar": null,
       "submit": null
     },
@@ -3603,3523 +3603,5695 @@
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0901": {
+    "kementerian-kehuta-0901": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0902": {
+    "kementerian-kehuta-0902": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0903": {
+    "kementerian-kehuta-0903": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0904": {
+    "kementerian-kehuta-0904": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0905": {
+    "badan-pengawasan-k-0905": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0906": {
+    "badan-pengawasan-k-0906": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0907": {
+    "badan-pengawasan-k-0907": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0908": {
+    "badan-pengawasan-k-0908": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0909": {
+    "badan-pengawasan-k-0909": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0910": {
+    "badan-pengawasan-k-0910": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0911": {
+    "badan-pengawasan-k-0911": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0912": {
+    "badan-pengawasan-k-0912": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0913": {
+    "badan-pengawasan-k-0913": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0914": {
+    "badan-pengawasan-k-0914": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0915": {
+    "badan-pengawasan-k-0915": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0916": {
+    "badan-pengawasan-k-0916": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0917": {
+    "badan-pengawasan-k-0917": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0918": {
+    "badan-pengawasan-k-0918": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0919": {
+    "badan-pengawasan-k-0919": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0920": {
+    "badan-pengawasan-k-0920": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0921": {
+    "badan-pengawasan-k-0921": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0922": {
+    "badan-pengawasan-k-0922": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0923": {
+    "badan-pengawasan-k-0923": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0924": {
+    "badan-pengawasan-k-0924": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0925": {
+    "badan-pengawasan-k-0925": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0926": {
+    "badan-pengawasan-k-0926": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0927": {
+    "badan-pengawasan-k-0927": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0928": {
+    "badan-pengawasan-k-0928": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kopera-0929": {
+    "badan-pengawasan-k-0929": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0930": {
+    "badan-pengawasan-k-0930": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0931": {
+    "badan-pengawasan-k-0931": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0932": {
+    "badan-pengawasan-k-0932": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0933": {
+    "badan-pengawasan-k-0933": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0934": {
+    "badan-pengawasan-k-0934": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0935": {
+    "badan-pengawasan-k-0935": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0936": {
+    "badan-pengawasan-k-0936": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0937": {
+    "badan-pengawasan-k-0937": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0938": {
+    "badan-pengawasan-k-0938": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0939": {
+    "badan-pengawasan-k-0939": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0940": {
+    "badan-pengawasan-k-0940": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0941": {
+    "badan-pengawasan-k-0941": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0942": {
+    "badan-pengawasan-k-0942": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0943": {
+    "badan-pengawasan-k-0943": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0944": {
+    "badan-pengawasan-k-0944": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0945": {
+    "badan-pengawasan-k-0945": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0946": {
+    "badan-pengawasan-k-0946": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0947": {
+    "badan-pengawasan-k-0947": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0948": {
+    "badan-pengawasan-k-0948": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0949": {
+    "badan-pengawasan-k-0949": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0950": {
+    "badan-pengawasan-k-0950": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0951": {
+    "badan-pengawasan-k-0951": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0952": {
+    "badan-pengawasan-k-0952": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0953": {
+    "badan-pengawasan-k-0953": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0954": {
+    "badan-pengawasan-k-0954": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0955": {
+    "badan-pengawasan-k-0955": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0956": {
+    "badan-pengawasan-k-0956": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0957": {
+    "badan-pengawasan-k-0957": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0958": {
+    "badan-pengawasan-k-0958": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0959": {
+    "badan-pengawasan-k-0959": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0960": {
+    "badan-pengawasan-k-0960": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0961": {
+    "badan-pengawasan-k-0961": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0962": {
+    "badan-pengawasan-k-0962": {
       "pelamar": null,
       "submit": null
     },
-    "badan-gizi-nasiona-0963": {
+    "badan-pengawasan-k-0963": {
       "pelamar": null,
       "submit": null
     },
-    "mahkamah-agung-0964": {
+    "badan-pengawasan-k-0964": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0965": {
+    "badan-pengawasan-k-0965": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0966": {
+    "badan-pengawasan-k-0966": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0967": {
+    "badan-pengawasan-k-0967": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0968": {
+    "badan-pengawasan-k-0968": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0969": {
+    "badan-pengawasan-k-0969": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0970": {
+    "badan-pengawasan-k-0970": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0971": {
+    "badan-pengawasan-k-0971": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0972": {
+    "badan-pengawasan-k-0972": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0973": {
+    "badan-pengawasan-k-0973": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0974": {
+    "badan-pengawasan-k-0974": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0975": {
+    "badan-pengawasan-k-0975": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0976": {
+    "badan-pengawasan-k-0976": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0977": {
+    "badan-pengawasan-k-0977": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0978": {
+    "badan-pengawasan-k-0978": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0979": {
+    "badan-pengawasan-k-0979": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0980": {
+    "badan-pengawasan-k-0980": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0981": {
+    "badan-pengawasan-k-0981": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0982": {
+    "badan-pengawasan-k-0982": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0983": {
+    "badan-pengawasan-k-0983": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0984": {
+    "badan-pengawasan-k-0984": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0985": {
+    "badan-pengawasan-k-0985": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0986": {
+    "badan-pengawasan-k-0986": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0987": {
+    "badan-pengawasan-k-0987": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0988": {
+    "badan-pengawasan-k-0988": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0989": {
+    "badan-pengawasan-k-0989": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0990": {
+    "badan-pengawasan-k-0990": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0991": {
+    "badan-pengawasan-k-0991": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0992": {
+    "badan-pengawasan-k-0992": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0993": {
+    "badan-pengawasan-k-0993": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0994": {
+    "badan-pengawasan-k-0994": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0995": {
+    "badan-pengawasan-k-0995": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0996": {
+    "badan-pengawasan-k-0996": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0997": {
+    "badan-pengawasan-k-0997": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0998": {
+    "badan-pengawasan-k-0998": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-0999": {
+    "badan-pengawasan-k-0999": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1000": {
+    "badan-pengawasan-k-1000": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1001": {
+    "badan-pengawasan-k-1001": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1002": {
+    "badan-pengawasan-k-1002": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1003": {
+    "badan-pengawasan-k-1003": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1004": {
+    "badan-pengawasan-k-1004": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1005": {
+    "badan-pengawasan-k-1005": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1006": {
+    "badan-pengawasan-k-1006": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1007": {
+    "badan-pengawasan-k-1007": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1008": {
+    "badan-pengawasan-k-1008": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1009": {
+    "badan-pengawasan-k-1009": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1010": {
+    "badan-pengawasan-k-1010": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1011": {
+    "badan-pengawasan-k-1011": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1012": {
+    "badan-pengawasan-k-1012": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1013": {
+    "badan-pengawasan-k-1013": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1014": {
+    "badan-pengawasan-k-1014": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1015": {
+    "badan-pengawasan-k-1015": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1016": {
+    "badan-pengawasan-k-1016": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1017": {
+    "badan-pengawasan-k-1017": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1018": {
+    "badan-pengawasan-k-1018": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1019": {
+    "badan-pengawasan-k-1019": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1020": {
+    "badan-pengawasan-k-1020": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1021": {
+    "badan-pengawasan-k-1021": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1022": {
+    "badan-pengawasan-k-1022": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1023": {
+    "badan-pengawasan-k-1023": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1024": {
+    "badan-pengawasan-k-1024": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1025": {
+    "badan-pengawasan-k-1025": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1026": {
+    "badan-pengawasan-k-1026": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1027": {
+    "badan-pengawasan-k-1027": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1028": {
+    "badan-pengawasan-k-1028": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1029": {
+    "badan-pengawasan-k-1029": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1030": {
+    "badan-pengawasan-k-1030": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1031": {
+    "badan-pengawasan-k-1031": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1032": {
+    "badan-pengawasan-k-1032": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1033": {
+    "badan-pengawasan-k-1033": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1034": {
+    "badan-pengawasan-k-1034": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1035": {
+    "badan-pengawasan-k-1035": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1036": {
+    "badan-pengawasan-k-1036": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1037": {
+    "badan-pengawasan-k-1037": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1038": {
+    "badan-pengawasan-k-1038": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1039": {
+    "badan-pengawasan-k-1039": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1040": {
+    "badan-pengawasan-k-1040": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1041": {
+    "badan-pengawasan-k-1041": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1042": {
+    "badan-pengawasan-k-1042": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1043": {
+    "badan-pengawasan-k-1043": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1044": {
+    "badan-pengawasan-k-1044": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1045": {
+    "badan-pengawasan-k-1045": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1046": {
+    "badan-pengawasan-k-1046": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1047": {
+    "badan-pengawasan-k-1047": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1048": {
+    "badan-pengawasan-k-1048": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1049": {
+    "badan-pengawasan-k-1049": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1050": {
+    "badan-pengawasan-k-1050": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1051": {
+    "badan-pengawasan-k-1051": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1052": {
+    "badan-pengawasan-k-1052": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1053": {
+    "badan-pengawasan-k-1053": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1054": {
+    "badan-pengawasan-k-1054": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1055": {
+    "badan-pengawasan-k-1055": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1056": {
+    "badan-pengawasan-k-1056": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1057": {
+    "badan-pengawasan-k-1057": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1058": {
+    "badan-pengawasan-k-1058": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1059": {
+    "badan-pengawasan-k-1059": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1060": {
+    "badan-pengawasan-k-1060": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1061": {
+    "badan-pengawasan-k-1061": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1062": {
+    "badan-pengawasan-k-1062": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1063": {
+    "badan-pengawasan-k-1063": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1064": {
+    "badan-pengawasan-k-1064": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1065": {
+    "badan-pengawasan-k-1065": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1066": {
+    "badan-pengawasan-k-1066": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1067": {
+    "badan-pengawasan-k-1067": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1068": {
+    "badan-pengawasan-k-1068": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1069": {
+    "badan-pengawasan-k-1069": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1070": {
+    "badan-pengawasan-k-1070": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1071": {
+    "badan-pengawasan-k-1071": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1072": {
+    "badan-pengawasan-k-1072": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1073": {
+    "badan-pengawasan-k-1073": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1074": {
+    "badan-pengawasan-k-1074": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1075": {
+    "badan-pengawasan-k-1075": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1076": {
+    "badan-pengawasan-k-1076": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1077": {
+    "badan-pengawasan-k-1077": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1078": {
+    "badan-pengawasan-k-1078": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1079": {
+    "badan-pengawasan-k-1079": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1080": {
+    "badan-pengawasan-k-1080": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1081": {
+    "badan-pengawasan-k-1081": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1082": {
+    "badan-pengawasan-k-1082": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1083": {
+    "badan-pengawasan-k-1083": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1084": {
+    "badan-pengawasan-k-1084": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1085": {
+    "badan-pengawasan-k-1085": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1086": {
+    "badan-pengawasan-k-1086": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1087": {
+    "badan-pengawasan-k-1087": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1088": {
+    "badan-pengawasan-k-1088": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1089": {
+    "badan-pengawasan-k-1089": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1090": {
+    "badan-pengawasan-k-1090": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1091": {
+    "badan-pengawasan-k-1091": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1092": {
+    "badan-pengawasan-k-1092": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1093": {
+    "badan-pengawasan-k-1093": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1094": {
+    "badan-pengawasan-k-1094": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1095": {
+    "badan-pengawasan-k-1095": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1096": {
+    "badan-pengawasan-k-1096": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1097": {
+    "badan-pengawasan-k-1097": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1098": {
+    "badan-pengawasan-k-1098": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1099": {
+    "badan-pengawasan-k-1099": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1100": {
+    "badan-pengawasan-k-1100": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1101": {
+    "badan-pengawasan-k-1101": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1102": {
+    "badan-pengawasan-k-1102": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1103": {
+    "badan-pengawasan-k-1103": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1104": {
+    "badan-pengawasan-k-1104": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1105": {
+    "badan-pengawasan-k-1105": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1106": {
+    "badan-pengawasan-k-1106": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1107": {
+    "badan-pengawasan-k-1107": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1108": {
+    "badan-pengawasan-k-1108": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1109": {
+    "badan-pengawasan-k-1109": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1110": {
+    "badan-pengawasan-k-1110": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1111": {
+    "badan-pengawasan-k-1111": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1112": {
+    "badan-pengawasan-k-1112": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1113": {
+    "badan-pengawasan-k-1113": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1114": {
+    "badan-pengawasan-k-1114": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1115": {
+    "badan-pengawasan-k-1115": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1116": {
+    "badan-pengawasan-k-1116": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1117": {
+    "badan-pengawasan-k-1117": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1118": {
+    "badan-pengawasan-k-1118": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1119": {
+    "badan-pengawasan-k-1119": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1120": {
+    "badan-pengawasan-k-1120": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1121": {
+    "badan-pengawasan-k-1121": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1122": {
+    "badan-pengawasan-k-1122": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1123": {
+    "badan-pengawasan-k-1123": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1124": {
+    "badan-pengawasan-k-1124": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1125": {
+    "badan-pengawasan-k-1125": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1126": {
+    "badan-pengawasan-k-1126": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1127": {
+    "badan-pengawasan-k-1127": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1128": {
+    "badan-pengawasan-k-1128": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1129": {
+    "badan-pengawasan-k-1129": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1130": {
+    "badan-pengawasan-k-1130": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1131": {
+    "badan-pengawasan-k-1131": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1132": {
+    "badan-pengawasan-k-1132": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1133": {
+    "badan-pengawasan-k-1133": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1134": {
+    "badan-pengawasan-k-1134": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1135": {
+    "badan-pengawasan-k-1135": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1136": {
+    "badan-pengawasan-k-1136": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1137": {
+    "badan-pengawasan-k-1137": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1138": {
+    "badan-pengawasan-k-1138": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1139": {
+    "badan-pengawasan-k-1139": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1140": {
+    "badan-pengawasan-k-1140": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1141": {
+    "badan-pengawasan-k-1141": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1142": {
+    "badan-pengawasan-k-1142": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1143": {
+    "badan-pengawasan-k-1143": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1144": {
+    "badan-pengawasan-k-1144": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1145": {
+    "badan-pengawasan-k-1145": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1146": {
+    "badan-pengawasan-k-1146": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1147": {
+    "badan-pengawasan-k-1147": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1148": {
+    "badan-pengawasan-k-1148": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1149": {
+    "badan-pengawasan-k-1149": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1150": {
+    "badan-pengawasan-k-1150": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1151": {
+    "badan-pengawasan-k-1151": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1152": {
+    "badan-pengawasan-k-1152": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1153": {
+    "badan-pengawasan-k-1153": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1154": {
+    "badan-pengawasan-k-1154": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1155": {
+    "badan-pengawasan-k-1155": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1156": {
+    "badan-pengawasan-k-1156": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1157": {
+    "badan-pengawasan-k-1157": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1158": {
+    "badan-pengawasan-k-1158": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1159": {
+    "badan-pengawasan-k-1159": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1160": {
+    "badan-pengawasan-k-1160": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1161": {
+    "badan-pengawasan-k-1161": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1162": {
+    "badan-pengawasan-k-1162": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1163": {
+    "badan-pengawasan-k-1163": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1164": {
+    "badan-pengawasan-k-1164": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1165": {
+    "badan-pengawasan-k-1165": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1166": {
+    "badan-pengawasan-k-1166": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1167": {
+    "badan-pengawasan-k-1167": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1168": {
+    "badan-pengawasan-k-1168": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1169": {
+    "badan-pengawasan-k-1169": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1170": {
+    "badan-pengawasan-k-1170": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1171": {
+    "badan-pengawasan-k-1171": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1172": {
+    "badan-pengawasan-k-1172": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1173": {
+    "badan-pengawasan-k-1173": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1174": {
+    "badan-pengawasan-k-1174": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1175": {
+    "badan-pengawasan-k-1175": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1176": {
+    "badan-pengawasan-k-1176": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1177": {
+    "badan-pengawasan-k-1177": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1178": {
+    "badan-pengawasan-k-1178": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1179": {
+    "badan-pengawasan-k-1179": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1180": {
+    "badan-pengawasan-k-1180": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1181": {
+    "badan-pengawasan-k-1181": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1182": {
+    "badan-pengawasan-k-1182": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1183": {
+    "badan-pengawasan-k-1183": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1184": {
+    "badan-pengawasan-k-1184": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1185": {
+    "badan-pengawasan-k-1185": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1186": {
+    "badan-pengawasan-k-1186": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1187": {
+    "badan-pengawasan-k-1187": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1188": {
+    "badan-pengawasan-k-1188": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1189": {
+    "badan-pengawasan-k-1189": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1190": {
+    "badan-pengawasan-k-1190": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1191": {
+    "badan-pengawasan-k-1191": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1192": {
+    "badan-pengawasan-k-1192": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1193": {
+    "badan-pengawasan-k-1193": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1194": {
+    "badan-pengawasan-k-1194": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1195": {
+    "badan-pengawasan-k-1195": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1196": {
+    "badan-pengawasan-k-1196": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1197": {
+    "badan-pengawasan-k-1197": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1198": {
+    "badan-pengawasan-k-1198": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1199": {
+    "badan-pengawasan-k-1199": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1200": {
+    "badan-pengawasan-k-1200": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1201": {
+    "badan-pengawasan-k-1201": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1202": {
+    "badan-pengawasan-k-1202": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1203": {
+    "badan-pengawasan-k-1203": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1204": {
+    "badan-pengawasan-k-1204": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1205": {
+    "badan-pengawasan-k-1205": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1206": {
+    "badan-pengawasan-k-1206": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1207": {
+    "badan-pengawasan-k-1207": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1208": {
+    "badan-pengawasan-k-1208": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1209": {
+    "badan-pengawasan-k-1209": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1210": {
+    "badan-pengawasan-k-1210": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1211": {
+    "badan-pengawasan-k-1211": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1212": {
+    "badan-pengawasan-k-1212": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1213": {
+    "badan-pengawasan-k-1213": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1214": {
+    "badan-pengawasan-k-1214": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1215": {
+    "badan-pengawasan-k-1215": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1216": {
+    "badan-pengawasan-k-1216": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1217": {
+    "badan-pengawasan-k-1217": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1218": {
+    "badan-pengawasan-k-1218": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1219": {
+    "badan-pengawasan-k-1219": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1220": {
+    "badan-pengawasan-k-1220": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1221": {
+    "badan-pengawasan-k-1221": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1222": {
+    "badan-pengawasan-k-1222": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1223": {
+    "badan-pengawasan-k-1223": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1224": {
+    "badan-pengawasan-k-1224": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1225": {
+    "badan-pengawasan-k-1225": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1226": {
+    "badan-pengawasan-k-1226": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1227": {
+    "badan-pengawasan-k-1227": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1228": {
+    "badan-pengawasan-k-1228": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1229": {
+    "badan-pengawasan-k-1229": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1230": {
+    "badan-pengawasan-k-1230": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1231": {
+    "badan-pengawasan-k-1231": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1232": {
+    "badan-pengawasan-k-1232": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1233": {
+    "badan-pengawasan-k-1233": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1234": {
+    "badan-pengawasan-k-1234": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1235": {
+    "badan-pengawasan-k-1235": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1236": {
+    "badan-pengawasan-k-1236": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1237": {
+    "badan-pengawasan-k-1237": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1238": {
+    "badan-pengawasan-k-1238": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1239": {
+    "badan-pengawasan-k-1239": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1240": {
+    "badan-pengawasan-k-1240": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1241": {
+    "badan-pengawasan-k-1241": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1242": {
+    "badan-pengawasan-k-1242": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1243": {
+    "badan-pengawasan-k-1243": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1244": {
+    "badan-pengawasan-k-1244": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1245": {
+    "badan-pengawasan-k-1245": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1246": {
+    "badan-pengawasan-k-1246": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1247": {
+    "badan-pengawasan-k-1247": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1248": {
+    "badan-pengawasan-k-1248": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1249": {
+    "badan-pengawasan-k-1249": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1250": {
+    "badan-pengawasan-k-1250": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1251": {
+    "badan-pengawasan-k-1251": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1252": {
+    "badan-pengawasan-k-1252": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1253": {
+    "badan-pengawasan-k-1253": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1254": {
+    "badan-pengawasan-k-1254": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1255": {
+    "badan-pengawasan-k-1255": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1256": {
+    "badan-pengawasan-k-1256": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1257": {
+    "badan-pengawasan-k-1257": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1258": {
+    "badan-pengawasan-k-1258": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1259": {
+    "badan-pengawasan-k-1259": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1260": {
+    "badan-pengawasan-k-1260": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1261": {
+    "badan-pengawasan-k-1261": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1262": {
+    "badan-pengawasan-k-1262": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1263": {
+    "badan-pengawasan-k-1263": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1264": {
+    "badan-pengawasan-k-1264": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1265": {
+    "badan-pengawasan-k-1265": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1266": {
+    "badan-pengawasan-k-1266": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1267": {
+    "badan-pengawasan-k-1267": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1268": {
+    "badan-pengawasan-k-1268": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1269": {
+    "badan-pengawasan-k-1269": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1270": {
+    "badan-pengawasan-k-1270": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1271": {
+    "badan-pengawasan-k-1271": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1272": {
+    "badan-pengawasan-k-1272": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1273": {
+    "badan-pengawasan-k-1273": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1274": {
+    "badan-pengawasan-k-1274": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1275": {
+    "badan-pengawasan-k-1275": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1276": {
+    "badan-pengawasan-k-1276": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1277": {
+    "badan-pengawasan-k-1277": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1278": {
+    "badan-pengawasan-k-1278": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1279": {
+    "badan-pengawasan-k-1279": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1280": {
+    "badan-pengawasan-k-1280": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1281": {
+    "badan-pengawasan-k-1281": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1282": {
+    "badan-pengawasan-k-1282": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1283": {
+    "badan-pengawasan-k-1283": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1284": {
+    "badan-pengawasan-k-1284": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1285": {
+    "badan-pengawasan-k-1285": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1286": {
+    "badan-pengawasan-k-1286": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1287": {
+    "badan-pengawasan-k-1287": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1288": {
+    "badan-pengawasan-k-1288": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1289": {
+    "badan-pengawasan-k-1289": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1290": {
+    "badan-pengawasan-k-1290": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1291": {
+    "badan-pengawasan-k-1291": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1292": {
+    "badan-pengawasan-k-1292": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1293": {
+    "badan-pengawasan-k-1293": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1294": {
+    "badan-pengawasan-k-1294": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1295": {
+    "badan-pengawasan-k-1295": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1296": {
+    "badan-pengawasan-k-1296": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1297": {
+    "badan-pengawasan-k-1297": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1298": {
+    "badan-pengawasan-k-1298": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1299": {
+    "badan-pengawasan-k-1299": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1300": {
+    "badan-pengawasan-k-1300": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1301": {
+    "badan-pengawasan-k-1301": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1302": {
+    "badan-pengawasan-k-1302": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1303": {
+    "badan-pengawasan-k-1303": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1304": {
+    "badan-pengawasan-k-1304": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1305": {
+    "badan-pengawasan-k-1305": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1306": {
+    "badan-pengawasan-k-1306": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1307": {
+    "badan-pengawasan-k-1307": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1308": {
+    "badan-pengawasan-k-1308": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1309": {
+    "badan-pengawasan-k-1309": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1310": {
+    "badan-pengawasan-k-1310": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1311": {
+    "badan-pengawasan-k-1311": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1312": {
+    "badan-pengawasan-k-1312": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1313": {
+    "badan-pengawasan-k-1313": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pusat-statis-1314": {
+    "badan-pengawasan-k-1314": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1315": {
+    "badan-pengawasan-k-1315": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1316": {
+    "badan-pengawasan-k-1316": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1317": {
+    "badan-pengawasan-k-1317": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1318": {
+    "badan-pengawasan-k-1318": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1319": {
+    "badan-pengawasan-k-1319": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1320": {
+    "badan-pengawasan-k-1320": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1321": {
+    "badan-pengawasan-k-1321": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1322": {
+    "badan-pengawasan-k-1322": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1323": {
+    "badan-pengawasan-k-1323": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1324": {
+    "badan-pengawasan-k-1324": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1325": {
+    "badan-pengawasan-k-1325": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1326": {
+    "badan-pengawasan-k-1326": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1327": {
+    "badan-pengawasan-k-1327": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1328": {
+    "badan-pengawasan-k-1328": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1329": {
+    "badan-pengawasan-k-1329": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1330": {
+    "badan-pengawasan-k-1330": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1331": {
+    "badan-pengawasan-k-1331": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1332": {
+    "badan-pengawasan-k-1332": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1333": {
+    "badan-pengawasan-k-1333": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1334": {
+    "badan-pengawasan-k-1334": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1335": {
+    "badan-pengawasan-k-1335": {
       "pelamar": null,
       "submit": null
     },
-    "badan-pemeriksa-ke-1336": {
+    "badan-pengawasan-k-1336": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1337": {
+    "badan-pengawasan-k-1337": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1338": {
+    "badan-pengawasan-k-1338": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1339": {
+    "badan-pengawasan-k-1339": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1340": {
+    "badan-pengawasan-k-1340": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1341": {
+    "badan-pengawasan-k-1341": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1342": {
+    "badan-pengawasan-k-1342": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1343": {
+    "badan-pengawasan-k-1343": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1344": {
+    "badan-pengawasan-k-1344": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1345": {
+    "badan-pengawasan-k-1345": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1346": {
+    "badan-pengawasan-k-1346": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1347": {
+    "badan-pengawasan-k-1347": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1348": {
+    "badan-pengawasan-k-1348": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1349": {
+    "badan-pengawasan-k-1349": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1350": {
+    "badan-pengawasan-k-1350": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1351": {
+    "badan-pengawasan-k-1351": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1352": {
+    "badan-pengawasan-k-1352": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1353": {
+    "badan-pengawasan-k-1353": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1354": {
+    "badan-pengawasan-k-1354": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1355": {
+    "badan-pengawasan-k-1355": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1356": {
+    "badan-pengawasan-k-1356": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1357": {
+    "badan-pengawasan-k-1357": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1358": {
+    "badan-pengawasan-k-1358": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1359": {
+    "badan-pengawasan-k-1359": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1360": {
+    "badan-pengawasan-k-1360": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1361": {
+    "badan-pengawasan-k-1361": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1362": {
+    "badan-pengawasan-k-1362": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1363": {
+    "badan-pengawasan-k-1363": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1364": {
+    "badan-pengawasan-k-1364": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1365": {
+    "badan-pengawasan-k-1365": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1366": {
+    "badan-pengawasan-k-1366": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1367": {
+    "badan-pengawasan-k-1367": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1368": {
+    "badan-pengawasan-k-1368": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1369": {
+    "badan-pengawasan-k-1369": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1370": {
+    "badan-pengawasan-k-1370": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1371": {
+    "badan-pengawasan-k-1371": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1372": {
+    "badan-pengawasan-k-1372": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1373": {
+    "badan-pengawasan-k-1373": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1374": {
+    "badan-pengawasan-k-1374": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1375": {
+    "badan-pengawasan-k-1375": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1376": {
+    "badan-pengawasan-k-1376": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1377": {
+    "badan-pengawasan-k-1377": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1378": {
+    "badan-pengawasan-k-1378": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1379": {
+    "badan-pengawasan-k-1379": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1380": {
+    "badan-pengawasan-k-1380": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kelaut-1381": {
+    "badan-pengawasan-k-1381": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-hukum-1382": {
+    "badan-pengawasan-k-1382": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-hukum-1383": {
+    "badan-pengawasan-k-1383": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-hukum-1384": {
+    "badan-pengawasan-k-1384": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1385": {
+    "badan-pengawasan-k-1385": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1386": {
+    "badan-pengawasan-k-1386": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1387": {
+    "badan-pengawasan-k-1387": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1388": {
+    "badan-pengawasan-k-1388": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1389": {
+    "badan-pengawasan-k-1389": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1390": {
+    "badan-pengawasan-k-1390": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1391": {
+    "badan-pengawasan-k-1391": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1392": {
+    "badan-pengawasan-k-1392": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1393": {
+    "badan-pengawasan-k-1393": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1394": {
+    "badan-pengawasan-k-1394": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1395": {
+    "badan-pengawasan-k-1395": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1396": {
+    "badan-pengawasan-k-1396": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1397": {
+    "badan-pengawasan-k-1397": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1398": {
+    "badan-pengawasan-k-1398": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1399": {
+    "badan-pengawasan-k-1399": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1400": {
+    "badan-pengawasan-k-1400": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1401": {
+    "badan-pengawasan-k-1401": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1402": {
+    "badan-pengawasan-k-1402": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1403": {
+    "badan-pengawasan-k-1403": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1404": {
+    "badan-pengawasan-k-1404": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1405": {
+    "badan-pengawasan-k-1405": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1406": {
+    "kementerian-kopera-1406": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1407": {
+    "kementerian-kopera-1407": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1408": {
+    "kementerian-kopera-1408": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1409": {
+    "kementerian-kopera-1409": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1410": {
+    "kementerian-kopera-1410": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1411": {
+    "kementerian-kopera-1411": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1412": {
+    "kementerian-kopera-1412": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1413": {
+    "kementerian-kopera-1413": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1414": {
+    "kementerian-kopera-1414": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1415": {
+    "kementerian-kopera-1415": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1416": {
+    "kementerian-kopera-1416": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1417": {
+    "kementerian-kopera-1417": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1418": {
+    "kementerian-kopera-1418": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1419": {
+    "kementerian-kopera-1419": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1420": {
+    "kementerian-kopera-1420": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1421": {
+    "kementerian-kopera-1421": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1422": {
+    "kementerian-kopera-1422": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1423": {
+    "kementerian-kopera-1423": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1424": {
+    "kementerian-kopera-1424": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1425": {
+    "kementerian-kopera-1425": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1426": {
+    "kementerian-kopera-1426": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1427": {
+    "kementerian-kopera-1427": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1428": {
+    "kementerian-kopera-1428": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1429": {
+    "kementerian-kopera-1429": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1430": {
+    "kementerian-kopera-1430": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1431": {
+    "kementerian-kopera-1431": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1432": {
+    "kementerian-kopera-1432": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1433": {
+    "kementerian-kopera-1433": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1434": {
+    "kementerian-kopera-1434": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1435": {
+    "badan-gizi-nasiona-1435": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1436": {
+    "badan-gizi-nasiona-1436": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-imigra-1437": {
+    "badan-gizi-nasiona-1437": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-hak-as-1438": {
+    "badan-gizi-nasiona-1438": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1439": {
+    "badan-gizi-nasiona-1439": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1440": {
+    "badan-gizi-nasiona-1440": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1441": {
+    "badan-gizi-nasiona-1441": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1442": {
+    "badan-gizi-nasiona-1442": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1443": {
+    "badan-gizi-nasiona-1443": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1444": {
+    "badan-gizi-nasiona-1444": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1445": {
+    "badan-gizi-nasiona-1445": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1446": {
+    "badan-gizi-nasiona-1446": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1447": {
+    "badan-gizi-nasiona-1447": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1448": {
+    "badan-gizi-nasiona-1448": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1449": {
+    "badan-gizi-nasiona-1449": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1450": {
+    "badan-gizi-nasiona-1450": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1451": {
+    "badan-gizi-nasiona-1451": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1452": {
+    "badan-gizi-nasiona-1452": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1453": {
+    "badan-gizi-nasiona-1453": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1454": {
+    "badan-gizi-nasiona-1454": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1455": {
+    "badan-gizi-nasiona-1455": {
       "pelamar": null,
       "submit": null
     },
-    "badan-intelijen-ne-1456": {
+    "badan-gizi-nasiona-1456": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kepend-1457": {
+    "badan-gizi-nasiona-1457": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kepend-1458": {
+    "badan-gizi-nasiona-1458": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-kepend-1459": {
+    "badan-gizi-nasiona-1459": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1460": {
+    "badan-gizi-nasiona-1460": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1461": {
+    "badan-gizi-nasiona-1461": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1462": {
+    "badan-gizi-nasiona-1462": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1463": {
+    "badan-gizi-nasiona-1463": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1464": {
+    "badan-gizi-nasiona-1464": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1465": {
+    "badan-gizi-nasiona-1465": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1466": {
+    "badan-gizi-nasiona-1466": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1467": {
+    "badan-gizi-nasiona-1467": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1468": {
+    "badan-gizi-nasiona-1468": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1469": {
+    "mahkamah-agung-1469": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1470": {
+    "mahkamah-agung-1470": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1471": {
+    "mahkamah-agung-1471": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1472": {
+    "mahkamah-agung-1472": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1473": {
+    "mahkamah-agung-1473": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1474": {
+    "mahkamah-agung-1474": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1475": {
+    "mahkamah-agung-1475": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1476": {
+    "mahkamah-agung-1476": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1477": {
+    "mahkamah-agung-1477": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1478": {
+    "mahkamah-agung-1478": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1479": {
+    "mahkamah-agung-1479": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1480": {
+    "mahkamah-agung-1480": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1481": {
+    "mahkamah-agung-1481": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1482": {
+    "mahkamah-agung-1482": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1483": {
+    "kejaksaan-agung-1483": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1484": {
+    "kejaksaan-agung-1484": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1485": {
+    "kejaksaan-agung-1485": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1486": {
+    "kejaksaan-agung-1486": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1487": {
+    "kejaksaan-agung-1487": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1488": {
+    "kejaksaan-agung-1488": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1489": {
+    "kejaksaan-agung-1489": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1490": {
+    "kejaksaan-agung-1490": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1491": {
+    "kejaksaan-agung-1491": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1492": {
+    "kejaksaan-agung-1492": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1493": {
+    "kejaksaan-agung-1493": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1494": {
+    "kejaksaan-agung-1494": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1495": {
+    "kejaksaan-agung-1495": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1496": {
+    "kejaksaan-agung-1496": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1497": {
+    "kejaksaan-agung-1497": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1498": {
+    "kejaksaan-agung-1498": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1499": {
+    "kejaksaan-agung-1499": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1500": {
+    "kejaksaan-agung-1500": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1501": {
+    "kejaksaan-agung-1501": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1502": {
+    "kejaksaan-agung-1502": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1503": {
+    "kejaksaan-agung-1503": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1504": {
+    "kejaksaan-agung-1504": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1505": {
+    "kejaksaan-agung-1505": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1506": {
+    "kejaksaan-agung-1506": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1507": {
+    "badan-pusat-statis-1507": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1508": {
+    "badan-pusat-statis-1508": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1509": {
+    "badan-pusat-statis-1509": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1510": {
+    "badan-pusat-statis-1510": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1511": {
+    "badan-pusat-statis-1511": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1512": {
+    "badan-pusat-statis-1512": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1513": {
+    "badan-pusat-statis-1513": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1514": {
+    "badan-pusat-statis-1514": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1515": {
+    "badan-pusat-statis-1515": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1516": {
+    "badan-pusat-statis-1516": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1517": {
+    "badan-pusat-statis-1517": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1518": {
+    "badan-pusat-statis-1518": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1519": {
+    "badan-pusat-statis-1519": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1520": {
+    "badan-pusat-statis-1520": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1521": {
+    "badan-pusat-statis-1521": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1522": {
+    "badan-pusat-statis-1522": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1523": {
+    "badan-pusat-statis-1523": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1524": {
+    "badan-pusat-statis-1524": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1525": {
+    "badan-pusat-statis-1525": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1526": {
+    "badan-pusat-statis-1526": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1527": {
+    "badan-pusat-statis-1527": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1528": {
+    "badan-pusat-statis-1528": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1529": {
+    "badan-pusat-statis-1529": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1530": {
+    "badan-pusat-statis-1530": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1531": {
+    "badan-pusat-statis-1531": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1532": {
+    "badan-pusat-statis-1532": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1533": {
+    "badan-pusat-statis-1533": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1534": {
+    "badan-pusat-statis-1534": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1535": {
+    "badan-pusat-statis-1535": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1536": {
+    "badan-pusat-statis-1536": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1537": {
+    "badan-pusat-statis-1537": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1538": {
+    "badan-pusat-statis-1538": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1539": {
+    "badan-pusat-statis-1539": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1540": {
+    "badan-pusat-statis-1540": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1541": {
+    "badan-pusat-statis-1541": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1542": {
+    "badan-pusat-statis-1542": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1543": {
+    "badan-pusat-statis-1543": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1544": {
+    "badan-pusat-statis-1544": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1545": {
+    "badan-pusat-statis-1545": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1546": {
+    "badan-pusat-statis-1546": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1547": {
+    "badan-pusat-statis-1547": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1548": {
+    "badan-pusat-statis-1548": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1549": {
+    "badan-pusat-statis-1549": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1550": {
+    "badan-pusat-statis-1550": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1551": {
+    "badan-pusat-statis-1551": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1552": {
+    "badan-pusat-statis-1552": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1553": {
+    "badan-pusat-statis-1553": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1554": {
+    "badan-pusat-statis-1554": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1555": {
+    "badan-pusat-statis-1555": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1556": {
+    "badan-pusat-statis-1556": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1557": {
+    "badan-pusat-statis-1557": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1558": {
+    "badan-pusat-statis-1558": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1559": {
+    "badan-pusat-statis-1559": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1560": {
+    "badan-pusat-statis-1560": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1561": {
+    "badan-pusat-statis-1561": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1562": {
+    "badan-pusat-statis-1562": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1563": {
+    "badan-pusat-statis-1563": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1564": {
+    "badan-pusat-statis-1564": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1565": {
+    "badan-pusat-statis-1565": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1566": {
+    "badan-pusat-statis-1566": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1567": {
+    "badan-pusat-statis-1567": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1568": {
+    "badan-pusat-statis-1568": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1569": {
+    "badan-pusat-statis-1569": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1570": {
+    "badan-pusat-statis-1570": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1571": {
+    "badan-pusat-statis-1571": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1572": {
+    "badan-pusat-statis-1572": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1573": {
+    "badan-pusat-statis-1573": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1574": {
+    "badan-pusat-statis-1574": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1575": {
+    "badan-pusat-statis-1575": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1576": {
+    "badan-pusat-statis-1576": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1577": {
+    "badan-pusat-statis-1577": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1578": {
+    "badan-pusat-statis-1578": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1579": {
+    "badan-pusat-statis-1579": {
       "pelamar": null,
       "submit": null
     },
-    "kementerian-keuang-1580": {
+    "badan-pusat-statis-1580": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1581": {
+    "badan-pusat-statis-1581": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1582": {
+    "badan-pusat-statis-1582": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1583": {
+    "badan-pusat-statis-1583": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1584": {
+    "badan-pusat-statis-1584": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1585": {
+    "badan-pusat-statis-1585": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1586": {
+    "badan-pusat-statis-1586": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1587": {
+    "badan-pusat-statis-1587": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1588": {
+    "badan-pusat-statis-1588": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1589": {
+    "badan-pusat-statis-1589": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1590": {
+    "badan-pusat-statis-1590": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1591": {
+    "badan-pusat-statis-1591": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1592": {
+    "badan-pusat-statis-1592": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1593": {
+    "badan-pusat-statis-1593": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1594": {
+    "badan-pusat-statis-1594": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1595": {
+    "badan-pusat-statis-1595": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1596": {
+    "badan-pusat-statis-1596": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1597": {
+    "badan-pusat-statis-1597": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1598": {
+    "badan-pusat-statis-1598": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1599": {
+    "badan-pusat-statis-1599": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1600": {
+    "badan-pusat-statis-1600": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1601": {
+    "badan-pusat-statis-1601": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1602": {
+    "badan-pusat-statis-1602": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1603": {
+    "badan-pusat-statis-1603": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1604": {
+    "badan-pusat-statis-1604": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1605": {
+    "badan-pusat-statis-1605": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1606": {
+    "badan-pusat-statis-1606": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1607": {
+    "badan-pusat-statis-1607": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1608": {
+    "badan-pusat-statis-1608": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1609": {
+    "badan-pusat-statis-1609": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1610": {
+    "badan-pusat-statis-1610": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1611": {
+    "badan-pusat-statis-1611": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1612": {
+    "badan-pusat-statis-1612": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1613": {
+    "badan-pusat-statis-1613": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1614": {
+    "badan-pusat-statis-1614": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1615": {
+    "badan-pusat-statis-1615": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1616": {
+    "badan-pusat-statis-1616": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1617": {
+    "badan-pusat-statis-1617": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1618": {
+    "badan-pusat-statis-1618": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1619": {
+    "badan-pusat-statis-1619": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1620": {
+    "badan-pusat-statis-1620": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1621": {
+    "badan-pusat-statis-1621": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1622": {
+    "badan-pusat-statis-1622": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1623": {
+    "badan-pusat-statis-1623": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1624": {
+    "badan-pusat-statis-1624": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1625": {
+    "badan-pusat-statis-1625": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1626": {
+    "badan-pusat-statis-1626": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1627": {
+    "badan-pusat-statis-1627": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1628": {
+    "badan-pusat-statis-1628": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1629": {
+    "badan-pusat-statis-1629": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1630": {
+    "badan-pusat-statis-1630": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1631": {
+    "badan-pusat-statis-1631": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1632": {
+    "badan-pusat-statis-1632": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1633": {
+    "badan-pusat-statis-1633": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1634": {
+    "badan-pusat-statis-1634": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1635": {
+    "badan-pusat-statis-1635": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1636": {
+    "badan-pusat-statis-1636": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1637": {
+    "badan-pusat-statis-1637": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1638": {
+    "badan-pusat-statis-1638": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1639": {
+    "badan-pusat-statis-1639": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1640": {
+    "badan-pusat-statis-1640": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1641": {
+    "badan-pusat-statis-1641": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1642": {
+    "badan-pusat-statis-1642": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1643": {
+    "badan-pusat-statis-1643": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1644": {
+    "badan-pusat-statis-1644": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1645": {
+    "badan-pusat-statis-1645": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1646": {
+    "badan-pusat-statis-1646": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1647": {
+    "badan-pusat-statis-1647": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1648": {
+    "badan-pusat-statis-1648": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1649": {
+    "badan-pusat-statis-1649": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1650": {
+    "badan-pusat-statis-1650": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1651": {
+    "badan-pusat-statis-1651": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1652": {
+    "badan-pusat-statis-1652": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1653": {
+    "badan-pusat-statis-1653": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1654": {
+    "badan-pusat-statis-1654": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1655": {
+    "badan-pusat-statis-1655": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1656": {
+    "badan-pusat-statis-1656": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1657": {
+    "badan-pusat-statis-1657": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1658": {
+    "badan-pusat-statis-1658": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1659": {
+    "badan-pusat-statis-1659": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1660": {
+    "badan-pusat-statis-1660": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1661": {
+    "badan-pusat-statis-1661": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1662": {
+    "badan-pusat-statis-1662": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1663": {
+    "badan-pusat-statis-1663": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1664": {
+    "badan-pusat-statis-1664": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1665": {
+    "badan-pusat-statis-1665": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1666": {
+    "badan-pusat-statis-1666": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1667": {
+    "badan-pusat-statis-1667": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1668": {
+    "badan-pusat-statis-1668": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1669": {
+    "badan-pusat-statis-1669": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1670": {
+    "badan-pusat-statis-1670": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1671": {
+    "badan-pusat-statis-1671": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1672": {
+    "badan-pusat-statis-1672": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1673": {
+    "badan-pusat-statis-1673": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1674": {
+    "badan-pusat-statis-1674": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1675": {
+    "badan-pusat-statis-1675": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1676": {
+    "badan-pusat-statis-1676": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1677": {
+    "badan-pusat-statis-1677": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1678": {
+    "badan-pusat-statis-1678": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1679": {
+    "badan-pusat-statis-1679": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1680": {
+    "badan-pusat-statis-1680": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1681": {
+    "badan-pusat-statis-1681": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1682": {
+    "badan-pusat-statis-1682": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1683": {
+    "badan-pusat-statis-1683": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1684": {
+    "badan-pusat-statis-1684": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1685": {
+    "badan-pusat-statis-1685": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1686": {
+    "badan-pusat-statis-1686": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1687": {
+    "badan-pusat-statis-1687": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1688": {
+    "badan-pusat-statis-1688": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1689": {
+    "badan-pusat-statis-1689": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1690": {
+    "badan-pusat-statis-1690": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1691": {
+    "badan-pusat-statis-1691": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1692": {
+    "badan-pusat-statis-1692": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1693": {
+    "badan-pusat-statis-1693": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1694": {
+    "badan-pusat-statis-1694": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1695": {
+    "badan-pusat-statis-1695": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1696": {
+    "badan-pusat-statis-1696": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1697": {
+    "badan-pusat-statis-1697": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1698": {
+    "badan-pusat-statis-1698": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1699": {
+    "badan-pusat-statis-1699": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1700": {
+    "badan-pusat-statis-1700": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1701": {
+    "badan-pusat-statis-1701": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1702": {
+    "badan-pusat-statis-1702": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1703": {
+    "badan-pusat-statis-1703": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1704": {
+    "badan-pusat-statis-1704": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1705": {
+    "badan-pusat-statis-1705": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1706": {
+    "badan-pusat-statis-1706": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1707": {
+    "badan-pusat-statis-1707": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1708": {
+    "badan-pusat-statis-1708": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1709": {
+    "badan-pusat-statis-1709": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1710": {
+    "badan-pusat-statis-1710": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1711": {
+    "badan-pusat-statis-1711": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1712": {
+    "badan-pusat-statis-1712": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1713": {
+    "badan-pusat-statis-1713": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1714": {
+    "badan-pusat-statis-1714": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1715": {
+    "badan-pusat-statis-1715": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1716": {
+    "badan-pusat-statis-1716": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1717": {
+    "badan-pusat-statis-1717": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1718": {
+    "badan-pusat-statis-1718": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1719": {
+    "badan-pusat-statis-1719": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1720": {
+    "badan-pusat-statis-1720": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1721": {
+    "badan-pusat-statis-1721": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1722": {
+    "badan-pusat-statis-1722": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1723": {
+    "badan-pusat-statis-1723": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1724": {
+    "badan-pusat-statis-1724": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1725": {
+    "badan-pusat-statis-1725": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1726": {
+    "badan-pusat-statis-1726": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1727": {
+    "badan-pusat-statis-1727": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1728": {
+    "badan-pusat-statis-1728": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1729": {
+    "badan-pusat-statis-1729": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1730": {
+    "badan-pusat-statis-1730": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1731": {
+    "badan-pusat-statis-1731": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1732": {
+    "badan-pusat-statis-1732": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1733": {
+    "badan-pusat-statis-1733": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1734": {
+    "badan-pusat-statis-1734": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1735": {
+    "badan-pusat-statis-1735": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1736": {
+    "badan-pusat-statis-1736": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1737": {
+    "badan-pusat-statis-1737": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1738": {
+    "badan-pusat-statis-1738": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1739": {
+    "badan-pusat-statis-1739": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1740": {
+    "badan-pusat-statis-1740": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1741": {
+    "badan-pusat-statis-1741": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1742": {
+    "badan-pusat-statis-1742": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1743": {
+    "badan-pusat-statis-1743": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1744": {
+    "badan-pusat-statis-1744": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1745": {
+    "badan-pusat-statis-1745": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1746": {
+    "badan-pusat-statis-1746": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1747": {
+    "badan-pusat-statis-1747": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1748": {
+    "badan-pusat-statis-1748": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1749": {
+    "badan-pusat-statis-1749": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1750": {
+    "badan-pusat-statis-1750": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1751": {
+    "badan-pusat-statis-1751": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1752": {
+    "badan-pusat-statis-1752": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1753": {
+    "badan-pusat-statis-1753": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1754": {
+    "badan-pusat-statis-1754": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1755": {
+    "badan-pusat-statis-1755": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1756": {
+    "badan-pusat-statis-1756": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1757": {
+    "badan-pusat-statis-1757": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1758": {
+    "badan-pusat-statis-1758": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1759": {
+    "badan-pusat-statis-1759": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1760": {
+    "badan-pusat-statis-1760": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1761": {
+    "badan-pusat-statis-1761": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1762": {
+    "badan-pusat-statis-1762": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1763": {
+    "badan-pusat-statis-1763": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1764": {
+    "badan-pusat-statis-1764": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1765": {
+    "badan-pusat-statis-1765": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1766": {
+    "badan-pusat-statis-1766": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1767": {
+    "badan-pusat-statis-1767": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1768": {
+    "badan-pusat-statis-1768": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1769": {
+    "badan-pusat-statis-1769": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1770": {
+    "badan-pusat-statis-1770": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1771": {
+    "badan-pusat-statis-1771": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1772": {
+    "badan-pusat-statis-1772": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1773": {
+    "badan-pusat-statis-1773": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1774": {
+    "badan-pusat-statis-1774": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1775": {
+    "badan-pusat-statis-1775": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1776": {
+    "badan-pusat-statis-1776": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1777": {
+    "badan-pusat-statis-1777": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1778": {
+    "badan-pusat-statis-1778": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1779": {
+    "badan-pusat-statis-1779": {
       "pelamar": null,
       "submit": null
     },
-    "kepolisian-negara--1780": {
+    "badan-pusat-statis-1780": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1781": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1782": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1783": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1784": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1785": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1786": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1787": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1788": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1789": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1790": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1791": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1792": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1793": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1794": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1795": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1796": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1797": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1798": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1799": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1800": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1801": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1802": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1803": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1804": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1805": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1806": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1807": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1808": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1809": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1810": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1811": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1812": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1813": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1814": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1815": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1816": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1817": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1818": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1819": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1820": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1821": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1822": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1823": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1824": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1825": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1826": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1827": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1828": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1829": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1830": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1831": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1832": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1833": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1834": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1835": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1836": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1837": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1838": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1839": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1840": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1841": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1842": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1843": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1844": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1845": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1846": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1847": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1848": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1849": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1850": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1851": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1852": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1853": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1854": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1855": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pusat-statis-1856": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1857": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1858": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1859": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1860": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1861": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1862": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1863": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1864": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1865": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1866": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1867": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1868": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1869": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1870": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1871": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1872": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1873": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1874": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1875": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1876": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1877": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-pemeriksa-ke-1878": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1879": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1880": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1881": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1882": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1883": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1884": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1885": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1886": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1887": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1888": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1889": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1890": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1891": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1892": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1893": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1894": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1895": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1896": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1897": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1898": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1899": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1900": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1901": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1902": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1903": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1904": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1905": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1906": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1907": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1908": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1909": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1910": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1911": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1912": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1913": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1914": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1915": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1916": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1917": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1918": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1919": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1920": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1921": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1922": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-kelaut-1923": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1924": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1925": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1926": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1927": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1928": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hukum-1929": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1930": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1931": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1932": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1933": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1934": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1935": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1936": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1937": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1938": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1939": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1940": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1941": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1942": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1943": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1944": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1945": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1946": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1947": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1948": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1949": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1950": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1951": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1952": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1953": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1954": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1955": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1956": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1957": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1958": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1959": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1960": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1961": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1962": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1963": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1964": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1965": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1966": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1967": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1968": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1969": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1970": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1971": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1972": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1973": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1974": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1975": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1976": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1977": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1978": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1979": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1980": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1981": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-imigra-1982": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-hak-as-1983": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1984": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1985": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1986": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1987": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1988": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1989": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1990": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1991": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1992": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1993": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1994": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1995": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1996": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1997": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1998": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-1999": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-2000": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-intelijen-ne-2001": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2002": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2003": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2004": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2005": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2006": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2007": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2008": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2009": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2010": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2011": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2012": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2013": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2014": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2015": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2016": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2017": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2018": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2019": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2020": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2021": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2022": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2023": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2024": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2025": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2026": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2027": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2028": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2029": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2030": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2031": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2032": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2033": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2034": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2035": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2036": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2037": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2038": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2039": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2040": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2041": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2042": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2043": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2044": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2045": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2046": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2047": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2048": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2049": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2050": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2051": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2052": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2053": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2054": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2055": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2056": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2057": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2058": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2059": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2060": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2061": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2062": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2063": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2064": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2065": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2066": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2067": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2068": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2069": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2070": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2071": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2072": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2073": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2074": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2075": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2076": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2077": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2078": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2079": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2080": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2081": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2082": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2083": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2084": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2085": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2086": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2087": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2088": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2089": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2090": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2091": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2092": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2093": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2094": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2095": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2096": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2097": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2098": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2099": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2100": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2101": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2102": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2103": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2104": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2105": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2106": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2107": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2108": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2109": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2110": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2111": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2112": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2113": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2114": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2115": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2116": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2117": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2118": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2119": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2120": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2121": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kementerian-keuang-2122": {
+      "pelamar": null,
+      "submit": null
+    },
+    "badan-siber-dan-sa-2123": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2124": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2125": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2126": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2127": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2128": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2129": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2130": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2131": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2132": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2133": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2134": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2135": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2136": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2137": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2138": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2139": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2140": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2141": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2142": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2143": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2144": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2145": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2146": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2147": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2148": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2149": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2150": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2151": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2152": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2153": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2154": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2155": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2156": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2157": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2158": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2159": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2160": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2161": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2162": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2163": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2164": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2165": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2166": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2167": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2168": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2169": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2170": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2171": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2172": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2173": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2174": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2175": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2176": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2177": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2178": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2179": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2180": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2181": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2182": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2183": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2184": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2185": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2186": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2187": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2188": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2189": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2190": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2191": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2192": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2193": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2194": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2195": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2196": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2197": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2198": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2199": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2200": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2201": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2202": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2203": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2204": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2205": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2206": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2207": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2208": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2209": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2210": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2211": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2212": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2213": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2214": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2215": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2216": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2217": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2218": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2219": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2220": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2221": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2222": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2223": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2224": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2225": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2226": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2227": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2228": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2229": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2230": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2231": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2232": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2233": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2234": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2235": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2236": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2237": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2238": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2239": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2240": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2241": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2242": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2243": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2244": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2245": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2246": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2247": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2248": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2249": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2250": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2251": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2252": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2253": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2254": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2255": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2256": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2257": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2258": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2259": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2260": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2261": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2262": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2263": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2264": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2265": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2266": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2267": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2268": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2269": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2270": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2271": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2272": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2273": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2274": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2275": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2276": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2277": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2278": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2279": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2280": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2281": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2282": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2283": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2284": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2285": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2286": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2287": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2288": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2289": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2290": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2291": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2292": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2293": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2294": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2295": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2296": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2297": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2298": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2299": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2300": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2301": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2302": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2303": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2304": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2305": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2306": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2307": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2308": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2309": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2310": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2311": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2312": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2313": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2314": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2315": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2316": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2317": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2318": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2319": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2320": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2321": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2322": {
+      "pelamar": null,
+      "submit": null
+    },
+    "kepolisian-negara--2323": {
       "pelamar": null,
       "submit": null
     }
