@@ -10,8 +10,87 @@ function escapeCsv(value: string | number | null | undefined): string {
 
 export function formatPct(p: number): string {
   const pct = p * 100;
-  if (pct > 0 && pct < 0.1) return "<0,1%";
+  if (pct <= 0) return "0%";
+  if (pct < 0.1) return "<0,1%";
   return `${pct.toFixed(pct < 10 ? 1 : 0).replace(".", ",")}%`;
+}
+
+const UPPER_ACRONYMS = new Set([
+  "SMA",
+  "SMK",
+  "SLTA",
+  "MA",
+  "ASN",
+  "CPNS",
+  "PNS",
+  "SKD",
+  "SKB",
+  "RI",
+  "BKN",
+  "BPKP",
+  "BPS",
+  "BPK",
+  "BSSN",
+  "BKKBN",
+  "BIN",
+  "KKP",
+  "BGN",
+  "HAM",
+  "IKN",
+  "DKI",
+  "DI",
+  "SDM",
+  "APBN",
+  "APBD",
+  "TI",
+  "IT",
+  "TIU",
+  "TWK",
+  "TKP",
+  "UIN",
+  "IAIN",
+  "STAIN",
+  "RSUP",
+  "RSUD",
+  "UPT",
+  "D-I",
+  "D-II",
+  "D-III",
+  "D-IV",
+  "S-1",
+  "S-2",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "S1",
+  "S2",
+  "IPA",
+  "IPS",
+  "STR",
+  "TOEFL",
+]);
+
+const LOWER_CONNECTORS = new Set(["dan", "atau", "di", "ke", "dari", "pada", "untuk", "yang", "dalam"]);
+
+export function formatIndonesianLabel(text: string): string {
+  const clean = text.trim();
+  if (!clean) return clean;
+  // Only normalize strings that are predominantly ALL CAPS (raw PDF extraction).
+  const letters = clean.replace(/[^A-Za-z]/g, "");
+  if (!letters || letters !== letters.toUpperCase()) return clean;
+
+  return clean
+    .split(/\s+/)
+    .map((word, idx) => {
+      const upper = word.toUpperCase();
+      const stripped = upper.replace(/^[([{"']+|[)\]},"'.:;]+$/g, "");
+      if (UPPER_ACRONYMS.has(stripped)) return word.toUpperCase();
+      const lower = word.toLowerCase();
+      if (idx > 0 && LOWER_CONNECTORS.has(lower)) return lower;
+      return lower.charAt(0).toUpperCase() + lower.slice(1);
+    })
+    .join(" ");
 }
 
 export function exportShortlistCsv(items: EvaluatedFormasi[]): void {

@@ -3,6 +3,7 @@ import { INDONESIA_PROVINCES } from "../data/provinces";
 import {
   downloadCsvTemplate,
   exportShortlistCsv,
+  formatIndonesianLabel,
   formatPct,
 } from "../engine/export";
 import { buildProdiCatalog } from "../engine/match";
@@ -370,8 +371,8 @@ export function ResultsView({
         <input
           id={`${idPrefix}-skd`}
           type="range"
-          min={260}
-          max={520}
+          min={250}
+          max={550}
           step={5}
           value={activeSkdDisplay}
           onChange={(e) => {
@@ -987,13 +988,17 @@ export function ResultsView({
                             </div>
 
                             <h3 className="mt-2.5 text-lg font-semibold leading-snug sm:text-xl">
-                              {idx.jabatan}
+                              {formatIndonesianLabel(idx.jabatan)}
                             </h3>
                             <p className="mt-1 text-sm text-[var(--ink-2)]">
                               {idx.instansi} · {idx.lokasi_provinsi}
                             </p>
                             <p className="mt-1 text-xs text-[var(--muted)]">
-                              Prodi: {det.prodi_mentah.slice(0, 4).join(", ")}
+                              Prodi:{" "}
+                              {det.prodi_mentah
+                                .slice(0, 4)
+                                .map((p) => formatIndonesianLabel(p))
+                                .join(", ")}
                               {det.prodi_mentah.length > 4
                                 ? ` (+${det.prodi_mentah.length - 4} lainnya)`
                                 : ""}
@@ -1032,7 +1037,7 @@ export function ResultsView({
                               <strong className="tabular-num text-[var(--ink)]">
                                 {prob.rasioSekarang
                                   ? `${prob.rasioSekarang.toFixed(1)} : 1`
-                                  : "Estimasi fallback"}
+                                  : "Perkiraan awal"}
                               </strong>
                             </span>
                             <span>

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import type { HistoryPoint } from "../data/loader";
-import { exportDeadlinesIcs, formatPct } from "../engine/export";
+import { exportDeadlinesIcs, formatIndonesianLabel, formatPct } from "../engine/export";
 import type { EvaluatedFormasi, ProbabilityResult } from "../engine/types";
 import { CapsuleScoreChart } from "./CapsuleScoreChart";
 import { ConfidenceDots, OpportunityMeter, StatusBadge } from "./OpportunityMeter";
@@ -103,7 +103,7 @@ export function DetailDialog({
                 <ConfidenceDots level={activeProb.keyakinan} />
               </div>
               <h1 id="detail-dialog-title" className="mt-2 text-xl font-semibold tracking-tight sm:text-2xl">
-                {item.formasi.index.jabatan}
+                {formatIndonesianLabel(item.formasi.index.jabatan)}
               </h1>
               <p className="mt-1 text-sm text-[var(--ink-2)]">
                 {item.formasi.index.instansi} · {item.formasi.index.unit_kerja}
@@ -206,7 +206,7 @@ export function DetailDialog({
                       id="whatif-slider"
                       type="range"
                       min={250}
-                      max={520}
+                      max={550}
                       step={5}
                       value={sliderSkd}
                       onChange={(e) => handleSliderChange(Number(e.target.value))}

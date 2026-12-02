@@ -17,22 +17,27 @@ interface ScoreBin {
 
 function buildScoreBins(userScore: number, mu: number, sigma: number): ScoreBin[] {
   const bins: ScoreBin[] = [];
-  const starts = [240, 270, 300, 330, 360, 390, 420, 450, 480];
+  const starts = [240, 275, 310, 345, 380, 415, 450, 485, 520];
   let maxDensity = 0;
 
   const densities = starts.map((s) => {
-    const mid = s + 15;
+    const mid = s + 17;
     const z = (mid - mu) / Math.max(15, sigma);
     const d = Math.exp(-0.5 * z * z);
     if (d > maxDensity) maxDensity = d;
     return { s, mid, d };
   });
 
-  const clampedScore = Math.max(240, Math.min(509, userScore));
-  for (const item of densities) {
-    const isUserBin = clampedScore >= item.s && clampedScore < item.s + 30;
+  const clampedScore = Math.max(240, Math.min(550, userScore));
+  for (let i = 0; i < densities.length; i += 1) {
+    const item = densities[i];
+    const upper = i === densities.length - 1 ? 550 : item.s + 34;
+    const isUserBin =
+      i === densities.length - 1
+        ? clampedScore >= item.s && clampedScore <= 550
+        : clampedScore >= item.s && clampedScore <= upper;
     bins.push({
-      rangeLabel: `${item.s} sampai ${item.s + 29}`,
+      rangeLabel: `${item.s} sampai ${upper}`,
       mid: item.mid,
       heightPct: Math.max(22, Math.round((item.d / Math.max(1e-6, maxDensity)) * 100)),
       isUserBin,
