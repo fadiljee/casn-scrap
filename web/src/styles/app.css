@@ -542,10 +542,33 @@ dialog::backdrop {
   z-index: 2;
   background: var(--surface);
   color: var(--ink);
-  padding: 1rem;
+  padding: 1rem 1.1rem;
   border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
   font-weight: 700;
   vertical-align: top;
+}
+
+.compare-table thead th:first-child {
+  inset-inline-start: 0;
+  z-index: 3;
+  width: 176px;
+  min-width: 176px;
+  color: var(--ink-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.compare-table thead th:not(:first-child) {
+  min-width: 235px;
+  max-width: 300px;
+}
+
+.compare-table thead th:last-child,
+.compare-table tbody td:last-child {
+  border-right: 0;
 }
 
 .compare-table tbody th {
@@ -553,17 +576,30 @@ dialog::backdrop {
   inset-inline-start: 0;
   z-index: 1;
   background: var(--white);
-  color: var(--ink);
-  padding: 0.95rem 1rem;
+  color: var(--ink-2);
+  padding: 1rem 1.1rem;
   border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  font-size: 0.875rem;
   font-weight: 600;
-  min-width: 165px;
+  width: 176px;
+  min-width: 176px;
+  vertical-align: top;
 }
 
 .compare-table tbody td {
-  padding: 0.95rem 1rem;
+  padding: 1rem 1.1rem;
   border-bottom: 1px solid var(--line);
+  border-right: 1px solid var(--line);
   vertical-align: top;
+  min-width: 235px;
+  max-width: 300px;
+  word-break: break-word;
+}
+
+.compare-table tbody tr:last-child th,
+.compare-table tbody tr:last-child td {
+  border-bottom: 0;
 }
 
 .compare-table tbody tr.row-diff th,
@@ -586,24 +622,53 @@ dialog::backdrop {
   }
 
   .compare-table tbody tr {
-    border-bottom: 2px solid var(--line);
-    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .compare-table tbody tr:last-child {
+    border-bottom: 0;
   }
 
   .compare-table tbody th {
     position: static;
+    width: auto;
+    min-width: 0;
+    border-right: 0;
     border-bottom: 1px solid var(--line);
+    background: var(--surface);
+    padding: 0.65rem 1rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--ink-2);
+  }
+
+  .compare-table tbody tr.row-diff th {
+    background: var(--sky-100);
+    color: var(--primary-deep);
   }
 
   .compare-table tbody td {
+    width: auto;
+    min-width: 0;
+    max-width: none;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 0.8rem 1rem;
+  }
+
+  .compare-table tbody td:last-child {
     border-bottom: 0;
-    padding: 0.45rem 1rem;
   }
 
   .compare-table tbody td::before {
-    content: attr(data-col) ": ";
+    content: attr(data-col);
+    display: block;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--ink-2);
+    margin-bottom: 0.3rem;
+    line-height: 1.35;
   }
 }
 
