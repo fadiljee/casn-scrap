@@ -52,6 +52,8 @@ export function App() {
   const [appData, setAppData] = useState<LoadedAppData | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [loadingData, setLoadingData] = useState(true);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
 
   const [rememberLocal, setRememberLocal] = useState<boolean>(() => {
     try {
@@ -86,12 +88,26 @@ export function App() {
 
   const workerRef = useRef<Worker | null>(null);
   const reqIdRef = useRef(0);
+  const toastTimerRef = useRef<number | null>(null);
   const pendingWhatIfRef = useRef<Map<number, (res: ProbabilityResult) => void>>(new Map());
 
-  const navigate = useCallback((next: RouteView) => {
+  const notify = useCallback((msg: string) => {
+    setToast(msg);
+    if (toastTimerRef.current) window.clearTimeout(toastTimerRef.current);
+    toastTimerRef.current = window.setTimeout(() => setToast(null), 3000);
+  }, []);
+
+  const navigate = useCallback((next: RouteView, sectionId?: string) => {
+    setMobileMenuOpen(false);
     window.location.hash = next === "jelajah" ? "#/" : `#/${next}`;
     setRoute(next);
-    window.scrollTo({ top: 0 });
+    if (sectionId) {
+      window.setTimeout(() => {
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: "smooth" });
+      }, 40);
+    } else {
+      window.scrollTo({ top: 0 });
+    }
   }, []);
 
   useEffect(() => {
@@ -108,7 +124,11 @@ export function App() {
       setAppData(data);
       setWeights(data.modelParams.bobot_preferensi_default);
     } catch (err) {
-      setLoadError(err instanceof Error ? err.message : "Gagal memuat data formasi.");
+      setLoadError(
+        err instanceof Error
+          ? err.message
+          : "Data formasi belum bisa dimuat. Periksa koneksi, lalu coba lagi."
+      );
     } finally {
       setLoadingData(false);
     }
@@ -118,7 +138,6 @@ export function App() {
     void loadData();
   }, [loadData]);
 
-  // Spawn dedicated Web Worker for Monte Carlo simulation.
   useEffect(() => {
     const worker = new Worker(new URL("./engine/worker.ts", import.meta.url), { type: "module" });
     worker.onmessage = (event: MessageEvent<WorkerResponse>) => {
@@ -143,7 +162,6 @@ export function App() {
     };
   }, []);
 
-  // Automatically re-evaluate probabilities whenever data or filters change (debounced slightly for smooth typing).
   useEffect(() => {
     if (!appData || !workerRef.current) return;
     setIsComputing(true);
@@ -171,7 +189,7 @@ export function App() {
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(profile));
     } catch {
-      // ignore storage quota errors
+      // ignore storage errors
     }
   }, [profile, rememberLocal]);
 
@@ -199,11 +217,9 @@ export function App() {
       };
       setAppData(nextData);
       setCompareIds([]);
-      setImportMessage(
-        `Berhasil memuat ${parsed.items.length} formasi dari ${file.name}.${
-          parsed.warnings.length > 0 ? ` (${parsed.warnings.length} baris dilewati.)` : ""
-        }`
-      );
+      const msg = `Berhasil memuat ${parsed.items.length} formasi dari ${file.name}.`;
+      setImportMessage(msg);
+      notify(msg);
     } catch {
       setImportMessage("Gagal membaca file CSV. Pastikan format UTF-8 valid.");
     }
@@ -261,100 +277,177 @@ export function App() {
         Lewati ke konten utama
       </a>
 
-      {/* Anti-phishing bar */}
-      <div className="no-print border-b border-[var(--border)] bg-[var(--surface-alt)] px-4 py-2 text-xs text-[var(--ink-muted)]">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2">
-          <span>
-            Alat bantu tidak resmi (bukan situs BKN/SSCASN). Jangan pernah memasukkan NIK, nomor KK,
-            password SSCASN, atau OTP di sini.
-          </span>
-          <a
-            href="https://sscasn.bkn.go.id"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold text-[var(--accent)] underline"
-          >
-            Portal resmi sscasn.bkn.go.id
-          </a>
-        </div>
-      </div>
-
-      <header className="no-print border-b border-[var(--border)] bg-[var(--surface)]">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-4 py-3.5">
-          <a
-            href="#/"
-            onClick={(e) => {
-              e.preventDefault();
-              navigate("jelajah");
-            }}
-            className="flex items-center gap-3 text-inherit no-underline"
-          >
-            <span
-              className="inline-flex h-9 w-9 items-center justify-center rounded-[var(--radius-control)] font-bold text-sm"
-              style={{ background: "var(--accent)", color: "var(--accent-ink)" }}
-              aria-hidden="true"
+      {/* Sticky floating pill navbar (DESIGN.md Section 4.1 & 5) */}
+      <header className="no-print sticky top-3 z-40 px-4">
+        <div className="container-max px-0">
+          <div className="floating-nav flex items-center justify-between gap-3 px-3 py-2 sm:px-4">
+            <a
+              href="#/"
+              onClick={(e) => {
+                e.preventDefault();
+                navigate("jelajah", "beranda");
+              }}
+              className="flex items-center gap-2.5 text-inherit no-underline"
             >
-              CM
-            </span>
-            <div>
-              <span className="block text-base font-bold leading-tight">CPNS Matcher</span>
-              <span className="block text-xs text-[var(--ink-muted)]">
-                Jelajah Formasi & Rasio Peluang CPNS 2026
+              <span
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary)] text-xs font-bold text-white"
+                aria-hidden="true"
+              >
+                CM
               </span>
-            </div>
-          </a>
+              <span className="text-base font-bold tracking-tight">CPNS Matcher</span>
+            </a>
 
-          <nav aria-label="Navigasi utama" className="flex flex-wrap items-center gap-2">
-            {(
-              [
-                ["jelajah", "Jelajah Formasi"],
-                ["bandingkan", `Bandingkan (${compareIds.length})`],
-              ] as const
-            ).map(([key, label]) => {
-              const active = route === key;
-              return (
-                <a
-                  key={key}
-                  href={key === "jelajah" ? "#/" : `#/${key}`}
-                  aria-current={active ? "page" : undefined}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    navigate(key);
-                  }}
-                  className="inline-flex min-h-[44px] items-center rounded-[var(--radius-control)] border px-3 text-sm font-semibold no-underline"
-                  style={{
-                    borderColor: active ? "var(--accent)" : "var(--border)",
-                    background: active ? "var(--ok-bg)" : "transparent",
-                    color: active ? "var(--ok-ink)" : "var(--ink)",
-                  }}
-                >
-                  {label}
-                </a>
-              );
-            })}
-            <ThemeToggle />
-          </nav>
+            {/* Desktop center pill nav */}
+            <nav
+              aria-label="Navigasi utama"
+              className="hidden items-center gap-1 rounded-full bg-[var(--surface)] p-1 md:flex"
+            >
+              <a
+                href="#/"
+                aria-current={route === "jelajah" ? "page" : undefined}
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "beranda");
+                }}
+                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold no-underline transition-colors"
+                style={{
+                  background: route === "jelajah" ? "var(--white)" : "transparent",
+                  color: route === "jelajah" ? "var(--ink)" : "var(--ink-2)",
+                  border: route === "jelajah" ? "1px solid var(--line)" : "1px solid transparent",
+                }}
+              >
+                Beranda
+              </a>
+              <a
+                href="#jelajah"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "jelajah");
+                }}
+                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+              >
+                Formasi
+              </a>
+              <a
+                href="#cara-kerja"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "cara-kerja");
+                }}
+                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+              >
+                Cara kerja
+              </a>
+              <a
+                href="#tanya-jawab"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "tanya-jawab");
+                }}
+                className="inline-flex min-h-[38px] items-center rounded-full px-3.5 text-sm font-semibold text-[var(--ink-2)] no-underline hover:text-[var(--ink)]"
+              >
+                Tanya jawab
+              </a>
+            </nav>
+
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => navigate("bandingkan")}
+                className={route === "bandingkan" ? "btn-primary px-4 text-sm" : "btn-tertiary px-4"}
+              >
+                Bandingkan ({compareIds.length})
+              </button>
+              <ThemeToggle />
+              <button
+                type="button"
+                aria-expanded={mobileMenuOpen}
+                aria-label="Buka menu navigasi"
+                onClick={() => setMobileMenuOpen((v) => !v)}
+                className="btn-tertiary px-3 md:hidden"
+              >
+                Menu
+              </button>
+            </div>
+          </div>
+
+          {/* Mobile dropdown menu */}
+          {mobileMenuOpen && (
+            <nav
+              aria-label="Navigasi seluler"
+              className="card-elevated mt-2 flex flex-col gap-1 p-3 md:hidden"
+            >
+              <a
+                href="#/"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "beranda");
+                }}
+                className="flex min-h-[44px] items-center rounded-[12px] px-3 text-sm font-semibold text-[var(--ink)] no-underline hover:bg-[var(--surface)]"
+              >
+                Beranda
+              </a>
+              <a
+                href="#jelajah"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "jelajah");
+                }}
+                className="flex min-h-[44px] items-center rounded-[12px] px-3 text-sm font-semibold text-[var(--ink)] no-underline hover:bg-[var(--surface)]"
+              >
+                Jelajah formasi (38 provinsi)
+              </a>
+              <a
+                href="#cara-kerja"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "cara-kerja");
+                }}
+                className="flex min-h-[44px] items-center rounded-[12px] px-3 text-sm font-semibold text-[var(--ink)] no-underline hover:bg-[var(--surface)]"
+              >
+                Cara kerjanya
+              </a>
+              <a
+                href="#tanya-jawab"
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigate("jelajah", "tanya-jawab");
+                }}
+                className="flex min-h-[44px] items-center rounded-[12px] px-3 text-sm font-semibold text-[var(--ink)] no-underline hover:bg-[var(--surface)]"
+              >
+                Tanya jawab
+              </a>
+            </nav>
+          )}
         </div>
       </header>
 
-      <main id="main-content" className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:py-8">
+      <main id="main-content" className="flex-1">
         {loadingData && (
-          <div role="status" className="surface-card p-8 text-center text-sm text-[var(--ink-muted)]">
-            Memuat konfigurasi regulasi dan data formasi CPNS...
+          <div className="container-max py-16">
+            <div role="status" className="card-elevated mx-auto max-w-2xl p-8 space-y-4">
+              <p className="text-sm font-semibold text-[var(--ink-2)]">
+                Memuat data formasi CPNS 2026...
+              </p>
+              <div className="skeleton-block h-6 w-2/3" />
+              <div className="skeleton-block h-4 w-full" />
+              <div className="skeleton-block h-4 w-4/5" />
+            </div>
           </div>
         )}
 
         {!loadingData && loadError && (
-          <div
-            role="alert"
-            className="surface-card p-6 text-center"
-            style={{ borderColor: "var(--danger-border)" }}
-          >
-            <h1 className="text-lg font-bold text-[var(--danger-ink)]">Gagal memuat data formasi</h1>
-            <p className="mt-1 text-sm text-[var(--ink-muted)]">{loadError}</p>
-            <button type="button" onClick={loadData} className="btn-primary mt-4">
-              Coba muat ulang
-            </button>
+          <div className="container-max py-16">
+            <div role="alert" className="card-elevated mx-auto max-w-xl p-8 text-center">
+              <h1 className="text-xl font-semibold text-[var(--st-err-ink)]">
+                Data formasi belum bisa dimuat
+              </h1>
+              <p className="mt-2 text-sm text-[var(--ink-2)]">{loadError}</p>
+              <button type="button" onClick={loadData} className="btn-primary mt-5">
+                Coba lagi
+              </button>
+            </div>
           </div>
         )}
 
@@ -387,20 +480,29 @@ export function App() {
                     } catch {
                       // ignore
                     }
+                    notify("Data lokal dihapus");
+                  } else {
+                    notify("Filter disimpan di browser");
                   }
                 }}
                 onToggleCompare={(id) =>
-                  setCompareIds((prev) =>
-                    prev.includes(id)
-                      ? prev.filter((x) => x !== id)
-                      : prev.length < 5
-                        ? [...prev, id]
-                        : prev
-                  )
+                  setCompareIds((prev) => {
+                    if (prev.includes(id)) {
+                      notify("Dihapus dari perbandingan");
+                      return prev.filter((x) => x !== id);
+                    }
+                    if (prev.length >= 5) {
+                      notify("Maksimal 5 formasi untuk dibandingkan");
+                      return prev;
+                    }
+                    notify("Ditambahkan ke perbandingan");
+                    return [...prev, id];
+                  })
                 }
                 onOpenDetail={(it) => setActiveDetail(it)}
                 onGoCompare={() => navigate("bandingkan")}
                 onImportCsvFile={handleImportCsvFile}
+                onNotify={notify}
                 importMessage={importMessage}
               />
             )}
@@ -408,8 +510,12 @@ export function App() {
             {route === "bandingkan" && (
               <CompareView
                 items={compareItems}
-                onRemove={(id) => setCompareIds((prev) => prev.filter((x) => x !== id))}
-                onBackToResults={() => navigate("jelajah")}
+                onRemove={(id) => {
+                  setCompareIds((prev) => prev.filter((x) => x !== id));
+                  notify("Dihapus dari perbandingan");
+                }}
+                onBackToResults={() => navigate("jelajah", "jelajah")}
+                onNotify={notify}
               />
             )}
           </>
@@ -422,24 +528,42 @@ export function App() {
         initialSkdTotal={currentSkdTotal}
         onRequestWhatIf={handleRequestWhatIf}
         onClose={() => setActiveDetail(null)}
+        onNotify={notify}
       />
 
-      {/* Mandatory Product Disclaimer (PRD Section 16) */}
-      <footer className="mt-10 border-t border-[var(--border)] bg-[var(--surface)] px-4 py-6 text-xs text-[var(--ink-muted)]">
-        <div className="mx-auto max-w-5xl space-y-2">
-          <p className="font-semibold text-[var(--ink)]">Disclaimer Produk</p>
-          <p>
+      {toast && (
+        <div role="status" aria-live="polite" className="toast-pill no-print">
+          {toast}
+        </div>
+      )}
+
+      {/* Mandatory Product Disclaimer & Anti-Phishing Footer (PRD Section 16 & DESIGN.md Section 6) */}
+      <footer className="border-t border-[var(--line)] bg-[var(--surface)] py-10 text-xs text-[var(--ink-2)]">
+        <div className="container-max space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="text-sm font-semibold text-[var(--ink)]">
+              Catatan penting & keamanan
+            </span>
+            <a
+              href="https://sscasn.bkn.go.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[var(--primary-deep)] underline"
+            >
+              Portal resmi sscasn.bkn.go.id
+            </a>
+          </div>
+          <p className="max-w-4xl leading-relaxed">
             Aplikasi ini tidak resmi dan tidak berafiliasi dengan BKN, Kementerian PANRB, atau
-            instansi mana pun. Data diambil dari sumber publik atau impor CSV pengguna dan dapat
-            tertinggal atau keliru. Peluang lolos adalah estimasi statistik berdasarkan asumsi yang
-            ditampilkan, bukan jaminan. Selalu verifikasi persyaratan di pengumuman resmi instansi
-            dan portal SSCASN (sscasn.bkn.go.id). Jangan pernah membagikan NIK, nomor KK, password,
-            atau kode OTP kepada pihak mana pun, termasuk aplikasi ini.
+            instansi mana pun. Data diambil dari dokumen pengumuman publik atau impor CSV pengguna
+            dan dapat tertinggal atau keliru. Peluang lolos adalah perkiraan statistik berdasarkan
+            asumsi yang ditampilkan, bukan jaminan. Selalu verifikasi persyaratan di pengumuman
+            resmi instansi dan portal SSCASN (sscasn.bkn.go.id). Kami tidak pernah meminta NIK,
+            nomor KK, kata sandi, atau kode OTP.
           </p>
           {appData && (
-            <p>
-              Referensi regulasi aktif: {appData.passingGrade.sumber_regulasi} (status:{" "}
-              {appData.passingGrade.status_verifikasi}).
+            <p className="text-[var(--muted)]">
+              Referensi regulasi aktif: {appData.passingGrade.sumber_regulasi}.
             </p>
           )}
         </div>

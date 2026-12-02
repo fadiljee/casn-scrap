@@ -1,8 +1,7 @@
-import { useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { INDONESIA_PROVINCES } from "../data/provinces";
 import {
   downloadCsvTemplate,
-  exportDeadlinesIcs,
   exportShortlistCsv,
   formatPct,
 } from "../engine/export";
@@ -16,6 +15,8 @@ import type {
   ProdiMapConfig,
   UserProfile,
 } from "../engine/types";
+import { CapsuleScoreChart } from "./CapsuleScoreChart";
+import { ConfidenceDots, OpportunityMeter, StatusBadge } from "./OpportunityMeter";
 
 interface ResultsViewProps {
   profile: UserProfile;
@@ -32,6 +33,7 @@ interface ResultsViewProps {
   onOpenDetail: (item: EvaluatedFormasi) => void;
   onGoCompare: () => void;
   onImportCsvFile: (file: File) => void;
+  onNotify: (msg: string) => void;
   importMessage: string | null;
 }
 
@@ -40,45 +42,24 @@ type SortTab = "strategis" | "peluang" | "rasio" | "kuota";
 const JENJANG_OPTIONS: Jenjang[] = ["SMA/SMK", "D1", "D2", "D3", "D4", "S1", "Profesi", "S2"];
 const AKREDITASI_OPTIONS = ["Unggul", "A", "Baik Sekali", "B", "Baik", "C", "Tidak Terakreditasi"];
 
-function ConfidenceBar({ p10, p50, p90 }: { p10: number; p50: number; p90: number }) {
-  const left = Math.min(100, Math.max(0, p10 * 100));
-  const width = Math.max(2, Math.min(100 - left, (p90 - p10) * 100));
-  const mid = Math.min(100, Math.max(0, p50 * 100));
-
-  return (
-    <div
-      className="relative mt-2 h-2.5 w-full rounded-[3px] bg-[var(--surface-alt)]"
-      aria-hidden="true"
-    >
-      <div
-        className="absolute top-0 bottom-0 rounded-[3px]"
-        style={{
-          left: `${left}%`,
-          width: `${width}%`,
-          background: "var(--accent)",
-          opacity: 0.35,
-        }}
-      />
-      <div
-        className="absolute -top-0.5 h-3.5 w-1 rounded-[1px]"
-        style={{
-          left: `calc(${mid}% - 2px)`,
-          background: "var(--accent)",
-        }}
-      />
-    </div>
-  );
-}
-
-function formatKeyakinan(level: "hijau" | "kuning" | "merah"): {
-  text: string;
-  color: string;
-  bg: string;
-} {
-  if (level === "hijau") return { text: "Keyakinan: Tinggi", color: "var(--ok-ink)", bg: "var(--ok-bg)" };
-  if (level === "kuning") return { text: "Keyakinan: Sedang", color: "var(--warn-ink)", bg: "var(--warn-bg)" };
-  return { text: "Keyakinan: Rendah", color: "var(--danger-ink)", bg: "var(--danger-bg)" };
-}
+const FAQ_ITEMS = [
+  {
+    q: "Dari mana data formasi dan passing grade CPNS 2026 ini berasal?",
+    a: "Data formasi diekstrak dari dokumen PDF pengumuman resmi instansi CPNS 2026 (20 instansi, mencakup 38 provinsi). Nilai ambang batas SKD mengacu pada Kepmen PANRB Nomor 674 Tahun 2026 (TWK 65, TIU 80, TKP 166 untuk kebutuhan umum). Kamu juga bisa mengimpor file CSV tambahan langsung di browser.",
+  },
+  {
+    q: "Mengapa peluang lolos ditampilkan sebagai rentang, bukan satu angka pasti?",
+    a: "Jumlah pelamar akhir, tingkat kehadiran ujian, dan sebaran skor pesaing memiliki ketidakpastian. Simulasi Monte Carlo memetakan rentang persentil 10 sampai 90 agar kamu melihat skenario konservatif hingga optimistis secara jujur.",
+  },
+  {
+    q: "Apakah data diri atau skor SKD saya dikirim ke server?",
+    a: "Tidak. Situs ini berjalan sepenuhnya statis di browser kamu tanpa backend dan tanpa akun. Kami tidak pernah meminta NIK, nomor KK, kata sandi SSCASN, atau kode OTP.",
+  },
+  {
+    q: "Apakah saya tetap harus mendaftar lewat portal SSCASN?",
+    a: "Ya. CPNS Matcher hanya alat bantu perbandingan sebelum memilih. Pendaftaran dan verifikasi syarat final wajib dilakukan di portal resmi sscasn.bkn.go.id serta pengumuman instansi terkait.",
+  },
+];
 
 export function ResultsView({
   profile,
@@ -95,6 +76,7 @@ export function ResultsView({
   onOpenDetail,
   onGoCompare,
   onImportCsvFile,
+  onNotify,
   importMessage,
 }: ResultsViewProps) {
   const [tab, setTab] = useState<SortTab>("strategis");
@@ -108,7 +90,9 @@ export function ResultsView({
   const [sertInput, setSertInput] = useState("");
   const [page, setPage] = useState(1);
   const PAGE_SIZE = 24;
+
   const csvInputRef = useRef<HTMLInputElement>(null);
+  const sheetRef = useRef<HTMLDialogElement>(null);
 
   const prodiCatalog = useMemo(() => buildProdiCatalog(prodiMap), [prodiMap]);
 
@@ -144,6 +128,7 @@ export function ResultsView({
   );
 
   const updateProfile = <K extends keyof UserProfile>(key: K, value: UserProfile[K]) => {
+    setPage(1);
     onChangeProfile({ ...profile, [key]: value });
   };
 
@@ -192,6 +177,29 @@ export function ResultsView({
     return Date.now() - ts > 24 * 3600 * 1000;
   }, [meta.updated_at]);
 
+  // Light-dismiss fallback for mobile filter bottom sheet
+  useEffect(() => {
+    const dialog = sheetRef.current;
+    if (!dialog || "closedBy" in HTMLDialogElement.prototype) return;
+    let downOutside = false;
+    const isOut = (e: PointerEvent) => {
+      const r = dialog.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    const onDown = (e: PointerEvent) => {
+      downOutside = isOut(e);
+    };
+    const onUp = (e: PointerEvent) => {
+      if (downOutside && isOut(e)) dialog.close();
+    };
+    dialog.addEventListener("pointerdown", onDown);
+    dialog.addEventListener("pointerup", onUp);
+    return () => {
+      dialog.removeEventListener("pointerdown", onDown);
+      dialog.removeEventListener("pointerup", onUp);
+    };
+  }, []);
+
   const resetAllFilters = () => {
     setSearch("");
     setProvinceSearch("");
@@ -200,7 +208,9 @@ export function ResultsView({
     setFilterJenis("");
     setMinKuota(1);
     setShowIneligible(false);
+    setPage(1);
     onResetProfile();
+    onNotify("Semua filter direset");
   };
 
   const addSertifikasi = () => {
@@ -222,815 +232,990 @@ export function ResultsView({
         ? profile.skdTwk + profile.skdTiu + profile.skdTkp
         : 365;
 
-  return (
-    <div className="space-y-6">
-      {/* Landing Hero */}
-      <section aria-labelledby="landing-heading" className="dossier-card p-5 sm:p-7">
-        <div className="flex flex-wrap items-start justify-between gap-4">
-          <div className="max-w-2xl">
-            <h1 id="landing-heading" className="text-2xl font-bold tracking-tight sm:text-3xl">
-              Jelajah Formasi & Rasio Peluang CPNS 2026
-            </h1>
-            <p className="mt-2 text-sm text-[var(--ink-muted)] sm:text-base">
-              Pilih provinsi, jurusan, domisili, dan syarat lain langsung lewat filter di bawah.
-              Setiap formasi otomatis dihitung rasio persaingannya serta rentang estimasi peluang
-              lolos (Monte Carlo 5.000 iterasi) di browser tanpa login.
-            </p>
-          </div>
+  const activeFilterCount =
+    (filterProvinsi ? 1 : 0) +
+    (filterInstansi ? 1 : 0) +
+    (filterJenis ? 1 : 0) +
+    (profile.jenjang ? 1 : 0) +
+    (profile.prodi.trim() ? 1 : 0) +
+    (profile.domisiliProvinsi ? 1 : 0) +
+    (profile.akreditasi ? 1 : 0) +
+    (profile.ipk !== null ? 1 : 0) +
+    (profile.tanggalLahir ? 1 : 0) +
+    (profile.jenisKelamin ? 1 : 0);
 
-          <div className="flex flex-wrap gap-2">
-            <input
-              ref={csvInputRef}
-              type="file"
-              accept=".csv,text/csv"
-              className="visually-hidden"
-              onChange={(e) => {
-                const f = e.target.files?.[0];
-                if (f) onImportCsvFile(f);
-                e.target.value = "";
-              }}
-            />
-            <button
-              type="button"
-              onClick={() => csvInputRef.current?.click()}
-              className="btn-secondary text-sm"
-            >
-              Impor CSV formasi
-            </button>
-            <button
-              type="button"
-              onClick={downloadCsvTemplate}
-              className="btn-secondary text-sm"
-            >
-              Unduh template CSV
-            </button>
-            {filtered.length > 0 && (
-              <>
-                <button
-                  type="button"
-                  onClick={() => exportShortlistCsv(filtered)}
-                  className="btn-secondary text-sm"
-                >
-                  Ekspor CSV
-                </button>
-                <button
-                  type="button"
-                  onClick={() => exportDeadlinesIcs(filtered)}
-                  className="btn-secondary text-sm"
-                >
-                  Unduh tenggat (.ics)
-                </button>
-              </>
-            )}
-          </div>
-        </div>
-
-        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 border-t border-[var(--border)] pt-3 text-xs text-[var(--ink-muted)]">
-          <span>
-            Data per{" "}
-            <strong className="mono-num text-[var(--ink)]">
-              {new Date(meta.updated_at).toLocaleString("id-ID", {
-                dateStyle: "medium",
-                timeStyle: "short",
-              })}
-            </strong>
-          </span>
-          <span>
-            Sumber:{" "}
-            {meta.dataset_kind === "sample_reference"
-              ? "Dataset sampel tervalidasi (bukan live API SSCASN)"
-              : meta.dataset_kind === "imported_csv"
-                ? "File CSV impor pengguna"
-                : "Pengumuman resmi CPNS 2026 (PDF instansi)"}
-          </span>
-          <span>
-            Cocok syarat aktif: <strong className="mono-num text-[var(--ink)]">{eligibleCount}/{results.length}</strong>
-          </span>
-          {isStale && <span className="font-semibold text-[var(--warn-ink)]">Data &gt; 24 jam.</span>}
-        </div>
-
-        {importMessage && (
-          <p className="mt-3 rounded-[var(--radius-control)] border border-[var(--border)] bg-[var(--surface-alt)] px-3 py-2 text-sm">
-            {importMessage}
-          </p>
-        )}
-      </section>
-
-      {/* Mandatory Disclaimer (PRD Section 10) */}
-      <div
-        role="note"
-        className="rounded-[var(--radius-card)] border px-4 py-3 text-sm"
-        style={{
-          background: "var(--warn-bg)",
-          borderColor: "var(--warn-border)",
-          color: "var(--warn-ink)",
-        }}
-      >
-        <strong>Catatan penting:</strong> Estimasi, bukan jaminan. Verifikasi syarat di pengumuman
-        resmi instansi dan SSCASN sebelum memilih; pilihan formasi tidak bisa diubah setelah tahap
-        Resume.
+  const renderFilterControls = (idPrefix: string) => (
+    <div className="space-y-4">
+      <div>
+        <label htmlFor={`${idPrefix}-search`} className="block text-sm font-semibold">
+          Cari jabatan atau instansi
+        </label>
+        <input
+          id={`${idPrefix}-search`}
+          type="search"
+          className="field-input mt-1.5"
+          placeholder="Contoh: Auditor, BPS, Jaksa..."
+          value={search}
+          onChange={(e) => {
+            setSearch(e.target.value);
+            setPage(1);
+          }}
+        />
       </div>
 
-      {/* All 38 Provinces Explorer */}
-      <section aria-labelledby="provinces-heading" className="surface-card p-5">
-        <div className="flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <label htmlFor={`${idPrefix}-jenjang`} className="block text-sm font-semibold">
+          Jenjang pendidikan
+        </label>
+        <select
+          id={`${idPrefix}-jenjang`}
+          className="field-input mt-1.5"
+          value={profile.jenjang}
+          onChange={(e) => updateProfile("jenjang", e.target.value as Jenjang | "")}
+        >
+          <option value="">Semua jenjang</option>
+          {JENJANG_OPTIONS.map((j) => (
+            <option key={j} value={j}>
+              {j}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label htmlFor={`${idPrefix}-prodi`} className="block text-sm font-semibold">
+          Program studi / jurusan
+        </label>
+        <input
+          id={`${idPrefix}-prodi`}
+          list="prodi-filter-catalog"
+          className="field-input mt-1.5"
+          placeholder="Ketik jurusan (kosong = semua)"
+          value={profile.prodi}
+          onChange={(e) => updateProfile("prodi", e.target.value)}
+        />
+      </div>
+
+      <div>
+        <label htmlFor={`${idPrefix}-domisili`} className="block text-sm font-semibold">
+          Domisili / KTP kamu
+        </label>
+        <select
+          id={`${idPrefix}-domisili`}
+          className="field-input mt-1.5"
+          value={profile.domisiliProvinsi}
+          onChange={(e) => updateProfile("domisiliProvinsi", e.target.value)}
+        >
+          <option value="">Semua domisili (38 provinsi)</option>
+          {allProvinces.map((p) => (
+            <option key={p} value={p}>
+              {p}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label htmlFor={`${idPrefix}-instansi`} className="block text-sm font-semibold">
+          Instansi
+        </label>
+        <select
+          id={`${idPrefix}-instansi`}
+          className="field-input mt-1.5"
+          value={filterInstansi}
+          onChange={(e) => {
+            setFilterInstansi(e.target.value);
+            setPage(1);
+          }}
+        >
+          <option value="">Semua instansi ({instansiOptions.length})</option>
+          {instansiOptions.map((inst) => (
+            <option key={inst} value={inst}>
+              {inst}
+            </option>
+          ))}
+        </select>
+      </div>
+
+      <div>
+        <label htmlFor={`${idPrefix}-jenis`} className="block text-sm font-semibold">
+          Jenis kebutuhan
+        </label>
+        <select
+          id={`${idPrefix}-jenis`}
+          className="field-input mt-1.5"
+          value={filterJenis}
+          onChange={(e) => {
+            setFilterJenis(e.target.value as "" | JenisFormasi);
+            setPage(1);
+          }}
+        >
+          <option value="">Semua jenis</option>
+          <option value="umum">Umum</option>
+          <option value="cumlaude">Cumlaude</option>
+          <option value="disabilitas">Penyandang disabilitas</option>
+          <option value="putra_putri_daerah">Putra/putri Papua & daerah</option>
+          <option value="kalimantan">Kalimantan (IKN)</option>
+        </select>
+      </div>
+
+      {/* Live SKD score slider */}
+      <div className="panel-inner p-3.5">
+        <div className="flex items-center justify-between gap-2 text-xs font-semibold">
+          <label htmlFor={`${idPrefix}-skd`}>Perkiraan skor SKD</label>
+          <span className="tabular-num rounded-full bg-[var(--sky-100)] px-2.5 py-0.5 text-[var(--primary-deep)]">
+            {activeSkdDisplay} / 550
+          </span>
+        </div>
+        <input
+          id={`${idPrefix}-skd`}
+          type="range"
+          min={260}
+          max={520}
+          step={5}
+          value={activeSkdDisplay}
+          onChange={(e) => {
+            const val = Number(e.target.value);
+            onChangeProfile({ ...profile, skdMode: "total", skdTotal: val });
+          }}
+          className="mt-2 w-full accent-[var(--primary)]"
+        />
+        <p className="mt-1 text-[11px] text-[var(--ink-2)]">
+          {profile.skdMode === "kosong"
+            ? "Tanpa skor SKD, kami memakai rata-rata nasional (365)."
+            : "Rentang peluang otomatis diperbarui sesuai skor ini."}
+        </p>
+      </div>
+
+      {/* Extra criteria accordion */}
+      <details className="rounded-[14px] border border-[var(--line)] bg-[var(--white)] p-3.5">
+        <summary className="text-sm font-semibold">Syarat tambahan & SKB</summary>
+        <div className="mt-3 space-y-3">
           <div>
-            <h2 id="provinces-heading" className="text-base font-bold sm:text-lg">
-              Pilih Wilayah Penempatan (38 Provinsi Indonesia)
-            </h2>
-            <p className="text-xs text-[var(--ink-muted)]">
-              Klik provinsi untuk menyaring formasi dan melihat rasio peluang di wilayah tersebut.
-            </p>
+            <label htmlFor={`${idPrefix}-akred`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Akreditasi prodi
+            </label>
+            <select
+              id={`${idPrefix}-akred`}
+              className="field-input mt-1"
+              value={profile.akreditasi}
+              onChange={(e) => updateProfile("akreditasi", e.target.value)}
+            >
+              <option value="">Tidak difilter</option>
+              {AKREDITASI_OPTIONS.map((a) => (
+                <option key={a} value={a}>
+                  {a}
+                </option>
+              ))}
+            </select>
           </div>
-          <div className="flex flex-wrap items-center gap-2">
-            <label htmlFor="prov-quick-search" className="visually-hidden">
-              Cari provinsi
+
+          <div>
+            <label htmlFor={`${idPrefix}-ipk`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              IPK (skala 4,00)
             </label>
             <input
-              id="prov-quick-search"
-              type="search"
-              className="field-input w-48 text-sm"
-              placeholder="Cari provinsi..."
-              value={provinceSearch}
-              onChange={(e) => setProvinceSearch(e.target.value)}
+              id={`${idPrefix}-ipk`}
+              type="number"
+              step="0.01"
+              min={0}
+              max={4}
+              placeholder="Contoh: 3.35"
+              className="field-input tabular-num mt-1"
+              value={profile.ipk ?? ""}
+              onChange={(e) => updateProfile("ipk", e.target.value ? Number(e.target.value) : null)}
             />
-            {filterProvinsi && (
-              <button
-                type="button"
-                onClick={() => setFilterProvinsi("")}
-                className="btn-secondary text-sm"
-              >
-                Semua provinsi
+          </div>
+
+          <div>
+            <label htmlFor={`${idPrefix}-lahir`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Tanggal lahir (cek usia)
+            </label>
+            <input
+              id={`${idPrefix}-lahir`}
+              type="date"
+              className="field-input tabular-num mt-1"
+              value={profile.tanggalLahir}
+              onChange={(e) => updateProfile("tanggalLahir", e.target.value)}
+            />
+          </div>
+
+          <div>
+            <label htmlFor={`${idPrefix}-gender`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Jenis kelamin
+            </label>
+            <select
+              id={`${idPrefix}-gender`}
+              className="field-input mt-1"
+              value={profile.jenisKelamin}
+              onChange={(e) => updateProfile("jenisKelamin", e.target.value as "L" | "P" | "")}
+            >
+              <option value="">Tidak difilter</option>
+              <option value="L">Laki-laki</option>
+              <option value="P">Perempuan</option>
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor={`${idPrefix}-kuota`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Kuota minimum
+            </label>
+            <input
+              id={`${idPrefix}-kuota`}
+              type="number"
+              min={1}
+              max={500}
+              className="field-input tabular-num mt-1"
+              value={minKuota}
+              onChange={(e) => {
+                setMinKuota(Math.max(1, Number(e.target.value) || 1));
+                setPage(1);
+              }}
+            />
+          </div>
+
+          <div>
+            <label htmlFor={`${idPrefix}-skb`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Persiapan SKB
+            </label>
+            <select
+              id={`${idPrefix}-skb`}
+              className="field-input mt-1"
+              value={profile.kekuatanSkb}
+              onChange={(e) => updateProfile("kekuatanSkb", e.target.value as KekuatanSkb)}
+            >
+              <option value="lemah">Lemah (0,6x)</option>
+              <option value="rata_rata">Rata-rata (1,0x)</option>
+              <option value="kuat">Kuat / relevan (1,5x)</option>
+            </select>
+          </div>
+
+          <div>
+            <label htmlFor={`${idPrefix}-sert`} className="block text-xs font-semibold text-[var(--ink-2)]">
+              Sertifikasi (STR, TOEFL, dll.)
+            </label>
+            <div className="mt-1 flex gap-1.5">
+              <input
+                id={`${idPrefix}-sert`}
+                className="field-input"
+                placeholder="Tambah sertifikasi"
+                value={sertInput}
+                onChange={(e) => setSertInput(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") {
+                    e.preventDefault();
+                    addSertifikasi();
+                  }
+                }}
+              />
+              <button type="button" onClick={addSertifikasi} className="btn-tertiary px-3">
+                +
               </button>
+            </div>
+            {profile.sertifikasi.length > 0 && (
+              <div className="mt-2 flex flex-wrap gap-1.5">
+                {profile.sertifikasi.map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    onClick={() =>
+                      updateProfile(
+                        "sertifikasi",
+                        profile.sertifikasi.filter((item) => item !== s)
+                      )
+                    }
+                    className="rounded-full bg-[var(--sky-100)] px-2.5 py-1 text-xs font-semibold text-[var(--primary-deep)]"
+                  >
+                    {s} ×
+                  </button>
+                ))}
+              </div>
             )}
           </div>
         </div>
+      </details>
 
-        <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-          <button
-            type="button"
-            aria-pressed={filterProvinsi === ""}
-            onClick={() => setFilterProvinsi("")}
-            className="flex min-h-[44px] items-center justify-between gap-1 rounded-[var(--radius-control)] border px-2.5 py-2 text-left text-xs font-semibold transition-colors"
-            style={{
-              borderColor: filterProvinsi === "" ? "var(--accent)" : "var(--border)",
-              background: filterProvinsi === "" ? "var(--accent)" : "var(--surface)",
-              color: filterProvinsi === "" ? "var(--accent-ink)" : "var(--ink)",
-            }}
-          >
-            <span className="truncate">Semua Provinsi</span>
-            <span className="mono-num shrink-0 opacity-90">{eligibleCount}</span>
-          </button>
+      <label className="flex min-h-[44px] items-center gap-2.5 text-xs font-medium text-[var(--ink-2)]">
+        <input
+          type="checkbox"
+          checked={showIneligible}
+          onChange={(e) => {
+            setShowIneligible(e.target.checked);
+            setPage(1);
+          }}
+          className="h-4 w-4 accent-[var(--primary)]"
+        />
+        Tampilkan juga yang tidak lolos syarat
+      </label>
 
-          {visibleProvinces.map((prov) => {
-            const count = provinceCounts.get(prov) ?? 0;
-            const active = filterProvinsi === prov;
-            return (
-              <button
-                key={prov}
-                type="button"
-                aria-pressed={active}
-                onClick={() => setFilterProvinsi((cur) => (cur === prov ? "" : prov))}
-                className="flex min-h-[44px] items-center justify-between gap-1 rounded-[var(--radius-control)] border px-2.5 py-2 text-left text-xs font-medium transition-colors"
-                style={{
-                  borderColor: active ? "var(--accent)" : "var(--border)",
-                  background: active ? "var(--ok-bg)" : "var(--surface)",
-                  color: active ? "var(--ok-ink)" : count > 0 ? "var(--ink)" : "var(--ink-muted)",
-                }}
-              >
-                <span className="truncate" title={prov}>
-                  {prov}
+      <label className="flex min-h-[44px] items-center gap-2.5 text-xs font-medium text-[var(--ink-2)]">
+        <input
+          type="checkbox"
+          checked={rememberLocal}
+          onChange={(e) => onToggleRememberLocal(e.target.checked)}
+          className="h-4 w-4 accent-[var(--primary)]"
+        />
+        Simpan filter di browser ini
+      </label>
+
+      <button type="button" onClick={resetAllFilters} className="btn-tertiary w-full">
+        Reset semua filter
+      </button>
+    </div>
+  );
+
+  return (
+    <div>
+      <datalist id="prodi-filter-catalog">
+        {prodiCatalog.map((p) => (
+          <option key={p} value={p} />
+        ))}
+      </datalist>
+
+      {/* Hidden CSV file input */}
+      <input
+        ref={csvInputRef}
+        type="file"
+        accept=".csv,text/csv"
+        className="visually-hidden"
+        onChange={(e) => {
+          const f = e.target.files?.[0];
+          if (f) onImportCsvFile(f);
+          e.target.value = "";
+        }}
+      />
+
+      {/* Section 1: Sky Gradient Hero (DESIGN.md Section 4.1) */}
+      <section id="beranda" className="hero-sky pt-10 pb-14 sm:pt-14 sm:pb-20">
+        <div className="container-max">
+          <div className="mx-auto max-w-3xl text-center">
+            <h1 className="text-4xl font-semibold tracking-[-0.02em] text-[var(--ink)] sm:text-[56px] sm:leading-[60px]">
+              Temukan formasi CPNS yang cocok untukmu
+            </h1>
+            <p className="mx-auto mt-4 max-w-xl text-base text-[var(--ink-2)]">
+              Saring langsung menurut provinsi, jurusan, domisili, dan syarat lain. Lihat perkiraan
+              rasio persaingan serta rentang peluang lolosnya di browser tanpa login.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+              <a href="#jelajah" className="btn-primary">
+                Jelajahi formasi
+              </a>
+              <a href="#cara-kerja" className="btn-secondary-dark">
+                Cara kerjanya
+              </a>
+            </div>
+          </div>
+
+          {/* Real live preview card with vertical capsule motif (DESIGN.md Section 4.1 & 10) */}
+          <div className="card-elevated mx-auto mt-10 max-w-3xl p-5 sm:p-7">
+            <div className="grid grid-cols-1 items-center gap-6 sm:grid-cols-12">
+              <div className="space-y-2 sm:col-span-6">
+                <span className="text-xs font-medium text-[var(--ink-2)]">
+                  Ringkasan data CPNS 2026 aktif
                 </span>
-                <span className="mono-num shrink-0 font-semibold">{count}</span>
-              </button>
-            );
-          })}
+                <p className="tabular-num text-3xl font-bold tracking-tight sm:text-4xl">
+                  {results.length.toLocaleString("id-ID")} formasi
+                </p>
+                <p className="text-sm text-[var(--ink-2)]">
+                  Dari <strong className="tabular-num text-[var(--ink)]">{instansiOptions.length} instansi</strong>{" "}
+                  mencakup <strong className="tabular-num text-[var(--ink)]">38 provinsi</strong> Indonesia.
+                  Ambang SKD mengacu Kepmen PANRB 674/2026.
+                </p>
+                <p className="text-xs text-[var(--muted)]">
+                  Diperbarui{" "}
+                  <span className="tabular-num">
+                    {new Date(meta.updated_at).toLocaleString("id-ID", {
+                      dateStyle: "medium",
+                      timeStyle: "short",
+                    })}
+                  </span>
+                  {isStale ? " · Data lebih dari 24 jam." : ""}
+                </p>
+              </div>
+              <div className="panel-inner p-4 sm:col-span-6">
+                <CapsuleScoreChart
+                  userScore={activeSkdDisplay}
+                  compact
+                  label={`Pratinjau posisi skor SKD (${activeSkdDisplay})`}
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
-      {/* Direct Filter Bar (Jurusan, Jenjang, Domisili, Syarat Lainnya, Skor SKD) */}
-      <section aria-labelledby="filters-heading" className="surface-card p-5 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 id="filters-heading" className="text-base font-bold sm:text-lg">
-            Filter Jurusan, Domisili & Syarat Pelamar
-          </h2>
-          <button type="button" onClick={resetAllFilters} className="btn-secondary text-xs">
-            Reset semua filter
-          </button>
-        </div>
-
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
-          <div>
-            <label htmlFor="f-search" className="block text-xs font-semibold text-[var(--ink-muted)]">
-              Cari jabatan / instansi
-            </label>
-            <input
-              id="f-search"
-              type="search"
-              className="field-input mt-1"
-              placeholder="Contoh: Auditor, BPS..."
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-            />
-          </div>
-
-          <div>
-            <label htmlFor="f-jenjang" className="block text-xs font-semibold text-[var(--ink-muted)]">
-              Jenjang pendidikan
-            </label>
-            <select
-              id="f-jenjang"
-              className="field-input mt-1"
-              value={profile.jenjang}
-              onChange={(e) => updateProfile("jenjang", e.target.value as Jenjang | "")}
-            >
-              <option value="">Semua jenjang</option>
-              {JENJANG_OPTIONS.map((j) => (
-                <option key={j} value={j}>
-                  {j}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label htmlFor="f-prodi" className="block text-xs font-semibold text-[var(--ink-muted)]">
-              Jurusan / Program studi
-            </label>
-            <input
-              id="f-prodi"
-              list="prodi-filter-list"
-              className="field-input mt-1"
-              placeholder="Semua jurusan"
-              value={profile.prodi}
-              onChange={(e) => updateProfile("prodi", e.target.value)}
-            />
-            <datalist id="prodi-filter-list">
-              {prodiCatalog.map((p) => (
-                <option key={p} value={p} />
-              ))}
-            </datalist>
-          </div>
-
-          <div>
-            <label htmlFor="f-domisili" className="block text-xs font-semibold text-[var(--ink-muted)]">
-              Domisili / KTP pelamar
-            </label>
-            <select
-              id="f-domisili"
-              className="field-input mt-1"
-              value={profile.domisiliProvinsi}
-              onChange={(e) => updateProfile("domisiliProvinsi", e.target.value)}
-            >
-              <option value="">Semua domisili</option>
-              {allProvinces.map((p) => (
-                <option key={p} value={p}>
-                  {p}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label htmlFor="f-jenis" className="block text-xs font-semibold text-[var(--ink-muted)]">
-              Jenis formasi
-            </label>
-            <select
-              id="f-jenis"
-              className="field-input mt-1"
-              value={filterJenis}
-              onChange={(e) => setFilterJenis(e.target.value as "" | JenisFormasi)}
-            >
-              <option value="">Semua jenis</option>
-              <option value="umum">Umum</option>
-              <option value="cumlaude">Cumlaude</option>
-              <option value="disabilitas">Disabilitas</option>
-              <option value="putra_putri_daerah">Putra/Putri Daerah</option>
-              <option value="kalimantan">Kalimantan (IKN)</option>
-            </select>
-          </div>
-        </div>
-
-        {/* Advanced Requirements & SKD Estimator */}
-        <details className="rounded-[var(--radius-control)] border border-[var(--border)] bg-[var(--surface-alt)] p-3.5">
-          <summary className="text-sm font-semibold">
-            Filter syarat tambahan & simulasi skor SKD/SKB (akreditasi, IPK, usia, gender, instansi, SKD)
-          </summary>
-
-          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <div>
-              <label htmlFor="f-akred" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Akreditasi prodi
-              </label>
-              <select
-                id="f-akred"
-                className="field-input mt-1"
-                value={profile.akreditasi}
-                onChange={(e) => updateProfile("akreditasi", e.target.value)}
-              >
-                <option value="">Tidak difilter</option>
-                {AKREDITASI_OPTIONS.map((a) => (
-                  <option key={a} value={a}>
-                    {a}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div>
-              <label htmlFor="f-ipk" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                IPK (skala 4,00)
-              </label>
-              <input
-                id="f-ipk"
-                type="number"
-                step="0.01"
-                min={0}
-                max={4}
-                placeholder="Kosongkan jika tidak difilter"
-                className="field-input mono-num mt-1"
-                value={profile.ipk ?? ""}
-                onChange={(e) =>
-                  updateProfile("ipk", e.target.value ? Number(e.target.value) : null)
-                }
-              />
-            </div>
-
-            <div>
-              <label htmlFor="f-lahir" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Tanggal lahir (cek batas usia)
-              </label>
-              <input
-                id="f-lahir"
-                type="date"
-                className="field-input mono-num mt-1"
-                value={profile.tanggalLahir}
-                onChange={(e) => updateProfile("tanggalLahir", e.target.value)}
-              />
-            </div>
-
-            <div>
-              <label htmlFor="f-gender" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Jenis kelamin
-              </label>
-              <select
-                id="f-gender"
-                className="field-input mt-1"
-                value={profile.jenisKelamin}
-                onChange={(e) => updateProfile("jenisKelamin", e.target.value as "L" | "P" | "")}
-              >
-                <option value="">Tidak difilter</option>
-                <option value="L">Laki-laki</option>
-                <option value="P">Perempuan</option>
-              </select>
-            </div>
-
-            <div>
-              <label htmlFor="f-instansi" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Instansi
-              </label>
-              <select
-                id="f-instansi"
-                className="field-input mt-1"
-                value={filterInstansi}
-                onChange={(e) => setFilterInstansi(e.target.value)}
-              >
-                <option value="">Semua instansi</option>
-                {instansiOptions.map((inst) => (
-                  <option key={inst} value={inst}>
-                    {inst}
-                  </option>
-                ))}
-              </select>
-            </div>
-
-            <div>
-              <label htmlFor="f-kuota" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Kuota minimum
-              </label>
-              <input
-                id="f-kuota"
-                type="number"
-                min={1}
-                max={500}
-                className="field-input mono-num mt-1"
-                value={minKuota}
-                onChange={(e) => setMinKuota(Math.max(1, Number(e.target.value) || 1))}
-              />
-            </div>
-
-            <div>
-              <label htmlFor="f-skb" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Keyakinan persiapan SKB
-              </label>
-              <select
-                id="f-skb"
-                className="field-input mt-1"
-                value={profile.kekuatanSkb}
-                onChange={(e) => updateProfile("kekuatanSkb", e.target.value as KekuatanSkb)}
-              >
-                <option value="lemah">Lemah (0,6x)</option>
-                <option value="rata_rata">Rata-rata (1,0x)</option>
-                <option value="kuat">Kuat / berpengalaman (1,5x)</option>
-              </select>
-            </div>
-
-            <div>
-              <label htmlFor="f-sert" className="block text-xs font-semibold text-[var(--ink-muted)]">
-                Sertifikasi dimiliki (opsional)
-              </label>
-              <div className="mt-1 flex gap-1.5">
-                <input
-                  id="f-sert"
-                  className="field-input"
-                  placeholder="Contoh: STR Aktif"
-                  value={sertInput}
-                  onChange={(e) => setSertInput(e.target.value)}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter") {
-                      e.preventDefault();
-                      addSertifikasi();
-                    }
-                  }}
-                />
-                <button type="button" onClick={addSertifikasi} className="btn-secondary shrink-0 px-3">
-                  +
-                </button>
+      {/* Section 2: All 38 Provinces Explorer */}
+      <section id="jelajah" aria-labelledby="prov-heading" className="py-10 sm:py-14">
+        <div className="container-max space-y-8">
+          <div className="card-elevated p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 id="prov-heading" className="text-xl font-semibold tracking-tight sm:text-2xl">
+                  Pilih wilayah penempatan (38 provinsi)
+                </h2>
+                <p className="mt-1 text-sm text-[var(--ink-2)]">
+                  Pilih satu provinsi untuk menyaring daftar formasi dan melihat rasio peluangnya.
+                </p>
               </div>
-              {profile.sertifikasi.length > 0 && (
-                <div className="mt-1.5 flex flex-wrap gap-1.5">
-                  {profile.sertifikasi.map((s) => (
+
+              <div className="flex flex-wrap items-center gap-2">
+                <label htmlFor="prov-search-box" className="visually-hidden">
+                  Cari provinsi
+                </label>
+                <input
+                  id="prov-search-box"
+                  type="search"
+                  className="field-input min-h-[44px] w-48 py-2 text-sm"
+                  placeholder="Cari provinsi..."
+                  value={provinceSearch}
+                  onChange={(e) => setProvinceSearch(e.target.value)}
+                />
+                {filterProvinsi && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setFilterProvinsi("");
+                      setPage(1);
+                    }}
+                    className="btn-tertiary"
+                  >
+                    Semua provinsi
+                  </button>
+                )}
+              </div>
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              <button
+                type="button"
+                aria-pressed={filterProvinsi === ""}
+                onClick={() => {
+                  setFilterProvinsi("");
+                  setPage(1);
+                }}
+                className="inline-flex min-h-[40px] items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-colors"
+                style={{
+                  borderColor: filterProvinsi === "" ? "var(--primary)" : "var(--line)",
+                  background: filterProvinsi === "" ? "var(--sky-100)" : "var(--white)",
+                  color: filterProvinsi === "" ? "var(--primary-deep)" : "var(--ink)",
+                }}
+              >
+                {filterProvinsi === "" && <span aria-hidden="true">✓</span>}
+                <span>Semua provinsi</span>
+                <span className="tabular-num opacity-80">{eligibleCount.toLocaleString("id-ID")}</span>
+              </button>
+
+              {visibleProvinces.map((prov) => {
+                const count = provinceCounts.get(prov) ?? 0;
+                const active = filterProvinsi === prov;
+                return (
+                  <button
+                    key={prov}
+                    type="button"
+                    aria-pressed={active}
+                    onClick={() => {
+                      setFilterProvinsi((cur) => (cur === prov ? "" : prov));
+                      setPage(1);
+                    }}
+                    className="inline-flex min-h-[40px] items-center gap-1.5 rounded-full border px-3.5 text-xs font-medium transition-colors"
+                    style={{
+                      borderColor: active ? "var(--primary)" : "var(--line)",
+                      background: active ? "var(--sky-100)" : "var(--white)",
+                      color: active ? "var(--primary-deep)" : count > 0 ? "var(--ink)" : "var(--muted)",
+                    }}
+                  >
+                    {active && <span aria-hidden="true">✓</span>}
+                    <span>{prov}</span>
+                    <span className="tabular-num font-semibold">{count}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* Single-sentence warning above results list (DESIGN.md Section 6) */}
+          <div
+            role="note"
+            className="rounded-[16px] border border-[var(--sky-200)] bg-[var(--sky-100)] px-4 py-3 text-sm text-[var(--primary-deep)]"
+          >
+            Pilihan formasi di SSCASN tidak bisa diubah setelah tahap Resume. Angka peluang adalah
+            perkiraan, bukan jaminan; pastikan syaratnya di pengumuman resmi instansi.
+          </div>
+
+          {/* Desktop 2-column workspace: 280px filter sidebar left, results right (DESIGN.md Section 4.3 & 9) */}
+          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-[280px_minmax(0,1fr)]">
+            {/* Desktop filter sidebar */}
+            <aside
+              aria-label="Filter formasi"
+              className="card-elevated hidden p-5 lg:sticky lg:top-24 lg:block"
+            >
+              <div className="mb-4 flex items-center justify-between">
+                <h2 className="text-base font-semibold">Filter pelamar</h2>
+                {activeFilterCount > 0 && (
+                  <span className="tabular-num rounded-full bg-[var(--sky-100)] px-2.5 py-0.5 text-xs font-semibold text-[var(--primary-deep)]">
+                    {activeFilterCount} aktif
+                  </span>
+                )}
+              </div>
+              {renderFilterControls("desk")}
+            </aside>
+
+            {/* Mobile bottom-sheet filter dialog */}
+            <dialog
+              ref={sheetRef}
+              className="sheet-dialog"
+              {...({ closedby: "any" } as Record<string, string>)}
+              aria-labelledby="mobile-filter-title"
+            >
+              <div className="flex max-h-[84dvh] flex-col">
+                <div className="flex flex-col items-center border-b border-[var(--line)] px-5 pt-3 pb-3.5">
+                  <span className="mb-2 h-1 w-9 rounded-full bg-[var(--line)]" aria-hidden="true" />
+                  <div className="flex w-full items-center justify-between">
+                    <h2 id="mobile-filter-title" className="text-base font-semibold">
+                      Filter formasi
+                    </h2>
                     <button
-                      key={s}
                       type="button"
-                      onClick={() =>
-                        updateProfile(
-                          "sertifikasi",
-                          profile.sertifikasi.filter((item) => item !== s)
-                        )
-                      }
-                      className="rounded border border-[var(--border)] bg-[var(--surface)] px-2 py-0.5 text-xs"
+                      onClick={() => sheetRef.current?.close()}
+                      className="btn-primary min-h-[40px] px-4 py-1.5 text-sm"
                     >
-                      {s} ×
+                      Lihat {filtered.length} hasil
+                    </button>
+                  </div>
+                </div>
+                <div className="overflow-y-auto p-5">{renderFilterControls("mob")}</div>
+              </div>
+            </dialog>
+
+            {/* Right column: toolbar + results list */}
+            <div className="min-w-0 space-y-5">
+              {/* Top results toolbar */}
+              <div className="card-elevated p-4 sm:p-5 space-y-4">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <div>
+                    <p className="text-sm font-semibold">
+                      <span className="tabular-num">{filtered.length.toLocaleString("id-ID")}</span>{" "}
+                      formasi cocok{filterProvinsi ? ` di ${filterProvinsi}` : ""}
+                    </p>
+                    <p className="text-xs text-[var(--ink-2)]">
+                      Sumber:{" "}
+                      {meta.dataset_kind === "imported_csv"
+                        ? "CSV impor pengguna"
+                        : "Pengumuman resmi CPNS 2026 (PDF instansi)"}
+                    </p>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => sheetRef.current?.showModal()}
+                      className="btn-primary text-sm lg:hidden"
+                    >
+                      Filter{activeFilterCount > 0 ? ` (${activeFilterCount})` : ""}
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => csvInputRef.current?.click()}
+                      className="btn-tertiary"
+                    >
+                      Impor CSV
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        downloadCsvTemplate();
+                        onNotify("Template CSV diunduh");
+                      }}
+                      className="btn-tertiary"
+                    >
+                      Template CSV
+                    </button>
+                    {filtered.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          exportShortlistCsv(filtered.slice(0, 200));
+                          onNotify("Daftar formasi (CSV) diunduh");
+                        }}
+                        className="btn-tertiary"
+                      >
+                        Unduh CSV
+                      </button>
+                    )}
+                    {compareIds.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={onGoCompare}
+                        disabled={compareIds.length < 2}
+                        className="btn-primary text-sm"
+                      >
+                        Bandingkan ({compareIds.length}/5)
+                      </button>
+                    )}
+                  </div>
+                </div>
+
+                {importMessage && (
+                  <p className="rounded-[12px] bg-[var(--sky-100)] px-3.5 py-2 text-xs font-medium text-[var(--primary-deep)]">
+                    {importMessage}
+                  </p>
+                )}
+
+                {/* Single-row scrollable pill tabs (modern-web-guidance/tabs) */}
+                <div role="tablist" aria-label="Urutkan hasil formasi" className="tab-rail">
+                  {(
+                    [
+                      ["strategis", "Strategis"],
+                      ["peluang", "Peluang tertinggi"],
+                      ["rasio", "Rasio terendah"],
+                      ["kuota", "Kuota terbanyak"],
+                    ] as const
+                  ).map(([key, label]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      role="tab"
+                      aria-selected={tab === key}
+                      onClick={() => {
+                        setTab(key);
+                        setPage(1);
+                      }}
+                      className="tab-pill"
+                    >
+                      {label}
                     </button>
                   ))}
+                </div>
+              </div>
+
+              {/* Skeleton loading state (DESIGN.md Section 5 & R-27) */}
+              {isComputing && (
+                <div role="status" aria-live="polite" className="space-y-4">
+                  <span className="visually-hidden">Menghitung perkiraan peluang lolos...</span>
+                  {[1, 2, 3].map((k) => (
+                    <div key={k} className="card-elevated p-6 space-y-3">
+                      <div className="skeleton-block h-5 w-2/3" />
+                      <div className="skeleton-block h-4 w-1/2" />
+                      <div className="skeleton-block h-3 w-full" />
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {/* Empty state */}
+              {!isComputing && filtered.length === 0 && (
+                <div className="card-elevated p-8 text-center">
+                  <h3 className="text-lg font-semibold">Belum ada formasi yang cocok</h3>
+                  <p className="mx-auto mt-1.5 max-w-md text-sm text-[var(--ink-2)]">
+                    Coba longgarkan filter lokasi, jurusan, atau syarat tambahan untuk melihat opsi
+                    formasi lain yang tersedia.
+                  </p>
+                  <div className="mt-5 flex flex-wrap justify-center gap-2.5">
+                    <button type="button" onClick={resetAllFilters} className="btn-primary">
+                      Reset semua filter
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShowIneligible(true)}
+                      className="btn-tertiary"
+                    >
+                      Tampilkan yang tidak lolos syarat
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              {/* Formation cards */}
+              {!isComputing && filtered.length > 0 && (
+                <div className="space-y-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-[var(--ink-2)]">
+                    <span>
+                      Menampilkan{" "}
+                      <strong className="tabular-num text-[var(--ink)]">
+                        {(safePage - 1) * PAGE_SIZE + 1} sampai{" "}
+                        {Math.min(safePage * PAGE_SIZE, filtered.length)}
+                      </strong>{" "}
+                      dari{" "}
+                      <strong className="tabular-num text-[var(--ink)]">
+                        {filtered.length.toLocaleString("id-ID")}
+                      </strong>{" "}
+                      formasi
+                    </span>
+                    {totalPages > 1 && (
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          disabled={safePage <= 1}
+                          onClick={() => setPage((p) => Math.max(1, p - 1))}
+                          className="btn-tertiary min-h-[36px] px-3 py-1 text-xs"
+                        >
+                          Sebelumnya
+                        </button>
+                        <span className="tabular-num font-semibold text-[var(--ink)]">
+                          Hal {safePage}/{totalPages}
+                        </span>
+                        <button
+                          type="button"
+                          disabled={safePage >= totalPages}
+                          onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                          className="btn-tertiary min-h-[36px] px-3 py-1 text-xs"
+                        >
+                          Berikutnya
+                        </button>
+                      </div>
+                    )}
+                  </div>
+
+                  {pagedItems.map((item) => {
+                    const idx = item.formasi.index;
+                    const det = item.formasi.detail;
+                    const prob = item.probability;
+                    const isCompared = compareIds.includes(idx.id);
+
+                    return (
+                      <article key={idx.id} className="card-interactive p-5 sm:p-6">
+                        <div className="flex flex-wrap items-start justify-between gap-3">
+                          <div className="min-w-0 flex-1">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <StatusBadge label={prob.label} />
+                              {item.filter.status === "PERLU_DICEK" && (
+                                <StatusBadge label="Perlu dicek" />
+                              )}
+                              <span className="rounded-full bg-[var(--surface)] px-2.5 py-1 text-xs font-medium text-[var(--ink-2)]">
+                                {idx.jenjang.join("/")} · {idx.jenis_formasi.replace(/_/g, " ")}
+                              </span>
+                            </div>
+
+                            <h3 className="mt-2.5 text-lg font-semibold leading-snug sm:text-xl">
+                              {idx.jabatan}
+                            </h3>
+                            <p className="mt-1 text-sm text-[var(--ink-2)]">
+                              {idx.instansi} · {idx.lokasi_provinsi}
+                            </p>
+                            <p className="mt-1 text-xs text-[var(--muted)]">
+                              Prodi: {det.prodi_mentah.slice(0, 4).join(", ")}
+                              {det.prodi_mentah.length > 4
+                                ? ` (+${det.prodi_mentah.length - 4} lainnya)`
+                                : ""}
+                            </p>
+                          </div>
+
+                          <div className="text-left sm:text-right">
+                            <span className="block text-xs text-[var(--ink-2)]">
+                              Perkiraan peluang lolos
+                            </span>
+                            <span className="tabular-num text-xl font-bold text-[var(--ink)] sm:text-2xl">
+                              {formatPct(prob.p10)} sampai {formatPct(prob.p90)}
+                            </span>
+                            <span className="block text-xs text-[var(--ink-2)]">
+                              Median{" "}
+                              <strong className="tabular-num text-[var(--ink)]">
+                                {formatPct(prob.p50)}
+                              </strong>
+                            </span>
+                          </div>
+                        </div>
+
+                        {/* Meter peluang */}
+                        <div className="mt-4">
+                          <OpportunityMeter p10={prob.p10} p50={prob.p50} p90={prob.p90} />
+                        </div>
+
+                        {/* Key numbers row */}
+                        <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3 text-xs text-[var(--ink-2)]">
+                          <div className="flex flex-wrap gap-x-4 gap-y-1">
+                            <span>
+                              Kuota <strong className="tabular-num text-[var(--ink)]">{idx.kuota}</strong>
+                            </span>
+                            <span>
+                              Rasio{" "}
+                              <strong className="tabular-num text-[var(--ink)]">
+                                {prob.rasioSekarang
+                                  ? `${prob.rasioSekarang.toFixed(1)} : 1`
+                                  : "Estimasi fallback"}
+                              </strong>
+                            </span>
+                            <span>
+                              Tutup{" "}
+                              <strong className="tabular-num text-[var(--ink)]">
+                                {idx.tenggat_tutup}
+                              </strong>
+                            </span>
+                          </div>
+                          <ConfidenceDots level={prob.keyakinan} />
+                        </div>
+
+                        {item.filter.status === "TIDAK_LOLOS" && (
+                          <p className="mt-3 rounded-[12px] bg-[var(--st-err-bg)] px-3 py-2 text-xs font-medium text-[var(--st-err-ink)]">
+                            Tidak memenuhi filter: {item.filter.alasanGagal.join(" ")}
+                          </p>
+                        )}
+
+                        {/* Actions row */}
+                        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--line)] pt-4">
+                          <div className="flex flex-wrap gap-2">
+                            <button
+                              type="button"
+                              onClick={() => onOpenDetail(item)}
+                              className="btn-tertiary"
+                            >
+                              Lihat alasan
+                            </button>
+                            <button
+                              type="button"
+                              aria-pressed={isCompared}
+                              disabled={!isCompared && compareIds.length >= 5}
+                              onClick={() => onToggleCompare(idx.id)}
+                              className={isCompared ? "btn-primary text-sm" : "btn-tertiary"}
+                            >
+                              {isCompared ? "Dipilih ✓" : "Bandingkan"}
+                            </button>
+                          </div>
+
+                          <div className="flex flex-wrap gap-3 text-xs font-semibold">
+                            {det.url_pengumuman && (
+                              <a
+                                href={det.url_pengumuman}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-[var(--primary-deep)] underline"
+                              >
+                                PDF pengumuman
+                              </a>
+                            )}
+                            <a
+                              href={det.url_sscasn}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="text-[var(--primary-deep)] underline"
+                            >
+                              SSCASN
+                            </a>
+                          </div>
+                        </div>
+                      </article>
+                    );
+                  })}
+
+                  {totalPages > 1 && (
+                    <div className="flex items-center justify-center gap-3 pt-2">
+                      <button
+                        type="button"
+                        disabled={safePage <= 1}
+                        onClick={() => {
+                          setPage((p) => Math.max(1, p - 1));
+                          document.getElementById("jelajah")?.scrollIntoView();
+                        }}
+                        className="btn-tertiary"
+                      >
+                        Sebelumnya
+                      </button>
+                      <span className="tabular-num text-sm font-semibold">
+                        {safePage} / {totalPages}
+                      </span>
+                      <button
+                        type="button"
+                        disabled={safePage >= totalPages}
+                        onClick={() => {
+                          setPage((p) => Math.min(totalPages, p + 1));
+                          document.getElementById("jelajah")?.scrollIntoView();
+                        }}
+                        className="btn-tertiary"
+                      >
+                        Berikutnya
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Live SKD Score Slider */}
-          <div className="mt-4 border-t border-[var(--border)] pt-3">
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
-              <label htmlFor="f-skd-slider">
-                Estimasi Skor SKD untuk hitung peluang ({profile.skdMode === "kosong" ? "asumsi default 365" : `target ${activeSkdDisplay}`})
-              </label>
-              <span className="mono-num text-sm">{activeSkdDisplay} / 550</span>
-            </div>
-            <input
-              id="f-skd-slider"
-              type="range"
-              min={260}
-              max={520}
-              step={5}
-              value={activeSkdDisplay}
-              onChange={(e) => {
-                const val = Number(e.target.value);
-                onChangeProfile({
-                  ...profile,
-                  skdMode: "total",
-                  skdTotal: val,
-                });
-              }}
-              className="mt-1.5 w-full accent-[var(--accent)]"
-            />
+      {/* Section 3: Cara kerjanya (3 cards, middle highlighted blue per DESIGN.md Section 4.1) */}
+      <section id="cara-kerja" aria-labelledby="how-heading" className="bg-[var(--surface)] py-16 sm:py-24">
+        <div className="container-max">
+          <div className="mx-auto max-w-xl text-center">
+            <h2 id="how-heading" className="text-3xl font-semibold tracking-tight sm:text-[40px] sm:leading-[44px]">
+              Cara kerjanya
+            </h2>
+            <p className="mt-3 text-sm text-[var(--ink-2)] sm:text-base">
+              Tiga langkah ringkas untuk mempersempit ribuan formasi menjadi pilihan yang masuk akal.
+            </p>
           </div>
 
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-3 text-xs">
-            <label className="inline-flex min-h-[36px] items-center gap-2 font-medium">
-              <input
-                type="checkbox"
-                checked={rememberLocal}
-                onChange={(e) => onToggleRememberLocal(e.target.checked)}
-                className="h-4 w-4 accent-[var(--accent)]"
-              />
-              Simpan filter di browser ini (localStorage)
-            </label>
-          </div>
-        </details>
-
-        {/* Sort Tabs & Compare Trigger */}
-        <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[var(--border)] pt-3">
-          <div role="tablist" aria-label="Urutan formasi" className="flex flex-wrap gap-2">
-            {(
-              [
-                ["strategis", "Strategis"],
-                ["peluang", "Peluang Tertinggi"],
-                ["rasio", "Rasio Persaingan Terendah"],
-                ["kuota", "Kuota Terbanyak"],
-              ] as const
-            ).map(([key, label]) => {
-              const active = tab === key;
-              return (
-                <button
-                  key={key}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  onClick={() => setTab(key)}
-                  className="min-h-[44px] rounded-[var(--radius-control)] border px-3 text-sm font-semibold"
-                  style={{
-                    borderColor: active ? "var(--accent)" : "var(--border)",
-                    background: active ? "var(--accent)" : "var(--surface)",
-                    color: active ? "var(--accent-ink)" : "var(--ink)",
-                  }}
-                >
-                  {label}
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="flex flex-wrap items-center gap-3 text-sm">
-            <label className="inline-flex min-h-[44px] items-center gap-2 font-medium">
-              <input
-                type="checkbox"
-                checked={showIneligible}
-                onChange={(e) => setShowIneligible(e.target.checked)}
-                className="h-4 w-4 accent-[var(--accent)]"
-              />
-              Tampilkan yang tidak lolos syarat
-            </label>
-            {compareIds.length > 0 && (
-              <button
-                type="button"
-                onClick={onGoCompare}
-                disabled={compareIds.length < 2}
-                className="btn-primary text-sm"
+          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+            <article className="card-elevated p-6 sm:p-7">
+              <span
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary)] text-sm font-bold text-white"
+                aria-hidden="true"
               >
-                Bandingkan ({compareIds.length}/5)
-              </button>
-            )}
+                1
+              </span>
+              <h3 className="mt-4 text-xl font-semibold">Saring syarat dan wilayah</h3>
+              <p className="mt-2 text-sm text-[var(--ink-2)]">
+                Pilih provinsi dari 38 wilayah, ketik jurusan, lalu tambahkan filter IPK, usia, atau
+                domisili. Formasi yang tidak sesuai syarat langsung dipisahkan.
+              </p>
+            </article>
+
+            <article className="card-highlight p-6 sm:p-7">
+              <span
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white text-sm font-bold text-[#154CD6]"
+                aria-hidden="true"
+              >
+                2
+              </span>
+              <h3 className="mt-4 text-xl font-semibold text-white">Baca rentang peluang lolos</h3>
+              <p className="mt-2 text-sm text-white/95">
+                Simulasi Monte Carlo menghitung peluang melewati administrasi, ambang batas SKD,
+                peringkat ke SKB, hingga tahap akhir dalam rentang persentil 10 sampai 90.
+              </p>
+            </article>
+
+            <article className="card-elevated p-6 sm:p-7">
+              <span
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[var(--primary)] text-sm font-bold text-white"
+                aria-hidden="true"
+              >
+                3
+              </span>
+              <h3 className="mt-4 text-xl font-semibold">Bandingkan dan ekspor shortlist</h3>
+              <p className="mt-2 text-sm text-[var(--ink-2)]">
+                Pilih 2 sampai 5 formasi terbaik untuk dibandingkan berdampingan, uji skenario skor
+                SKD, lalu unduh daftar CSV atau pengingat kalender (.ics) sebelum mendaftar di SSCASN.
+              </p>
+            </article>
           </div>
         </div>
       </section>
 
-      {/* Computing state */}
-      {isComputing && (
-        <div
-          role="status"
-          aria-live="polite"
-          className="surface-card p-6 text-center text-sm text-[var(--ink-muted)]"
-        >
-          Menghitung rasio persaingan dan simulasi Monte Carlo (5.000 iterasi)...
-        </div>
-      )}
-
-      {/* Empty state */}
-      {!isComputing && filtered.length === 0 && (
-        <div className="surface-card p-6 text-center">
-          <h2 className="text-lg font-bold">
-            Belum ada formasi pada kombinasi filter {filterProvinsi ? `(${filterProvinsi})` : "saat ini"}
-          </h2>
-          <p className="mt-1 text-sm text-[var(--ink-muted)]">
-            Dataset sampel saat ini berisi {results.length} formasi di beberapa instansi. Kamu bisa
-            mereset filter, menampilkan formasi yang tidak lolos syarat, atau mengimpor file CSV
-            formasi resmi untuk melihat data lengkap di provinsi pilihanmu.
-          </p>
-          <div className="mt-4 flex flex-wrap justify-center gap-2">
-            <button type="button" onClick={resetAllFilters} className="btn-secondary">
-              Reset semua filter
-            </button>
-            <button
-              type="button"
-              onClick={() => setShowIneligible(true)}
-              className="btn-primary"
-            >
-              Tampilkan juga yang tidak lolos
-            </button>
-          </div>
-        </div>
-      )}
-
-      {/* Results list */}
-      {!isComputing && filtered.length > 0 && (
-        <section aria-label="Daftar formasi hasil filter" className="space-y-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-muted)]">
-            <span>
-              Menampilkan{" "}
-              <strong className="mono-num text-[var(--ink)]">
-                {(safePage - 1) * PAGE_SIZE + 1} - {Math.min(safePage * PAGE_SIZE, filtered.length)}
-              </strong>{" "}
-              dari <strong className="mono-num text-[var(--ink)]">{filtered.length}</strong> formasi
-            </span>
-            {totalPages > 1 && (
-              <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  disabled={safePage <= 1}
-                  onClick={() => setPage((p) => Math.max(1, p - 1))}
-                  className="btn-secondary min-h-[36px] px-3 py-1 text-xs"
-                >
-                  Sebelumnya
-                </button>
-                <span className="mono-num font-semibold text-[var(--ink)]">
-                  Hal {safePage}/{totalPages}
-                </span>
-                <button
-                  type="button"
-                  disabled={safePage >= totalPages}
-                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                  className="btn-secondary min-h-[36px] px-3 py-1 text-xs"
-                >
-                  Berikutnya
-                </button>
-              </div>
-            )}
+      {/* Section 4: Tanya jawab (Product-specific accordion per DESIGN.md Section 4.1 & R-28) */}
+      <section id="tanya-jawab" aria-labelledby="faq-heading" className="py-16 sm:py-24">
+        <div className="container-max">
+          <div className="mx-auto max-w-xl text-center">
+            <h2 id="faq-heading" className="text-3xl font-semibold tracking-tight sm:text-[40px] sm:leading-[44px]">
+              Tanya jawab
+            </h2>
+            <p className="mt-3 text-sm text-[var(--ink-2)] sm:text-base">
+              Hal yang paling sering ditanyakan soal data, perhitungan peluang, dan privasi.
+            </p>
           </div>
 
-          {pagedItems.map((item) => {
-            const idx = item.formasi.index;
-            const det = item.formasi.detail;
-            const prob = item.probability;
-            const conf = formatKeyakinan(prob.keyakinan);
-            const isCompared = compareIds.includes(idx.id);
-
-            return (
-              <article key={idx.id} className="surface-card p-5">
-                <div className="flex flex-col gap-4 lg:flex-row lg:items-start lg:justify-between">
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                      <span
-                        className="rounded-[4px] px-2 py-0.5"
-                        style={{
-                          background:
-                            item.filter.status === "LOLOS"
-                              ? "var(--ok-bg)"
-                              : item.filter.status === "PERLU_DICEK"
-                                ? "var(--warn-bg)"
-                                : "var(--danger-bg)",
-                          color:
-                            item.filter.status === "LOLOS"
-                              ? "var(--ok-ink)"
-                              : item.filter.status === "PERLU_DICEK"
-                                ? "var(--warn-ink)"
-                                : "var(--danger-ink)",
-                        }}
-                      >
-                        {item.filter.status === "LOLOS"
-                          ? "LOLOS FILTER"
-                          : item.filter.status === "PERLU_DICEK"
-                            ? "PERLU DICEK"
-                            : "TIDAK LOLOS"}
-                      </span>
-                      <span className="rounded-[4px] border border-[var(--border)] bg-[var(--surface-alt)] px-2 py-0.5 uppercase">
-                        {idx.jenis_formasi.replace(/_/g, " ")}
-                      </span>
-                      <span
-                        className="rounded-[4px] px-2 py-0.5"
-                        style={{ background: conf.bg, color: conf.color }}
-                      >
-                        {conf.text}
-                      </span>
-                      <span className="rounded-[4px] border border-[var(--border)] px-2 py-0.5 text-[var(--ink-muted)]">
-                        {idx.jenjang.join("/")}
-                      </span>
-                    </div>
-
-                    <h3 className="mt-2 text-lg font-bold">{idx.jabatan}</h3>
-                    <p className="text-sm font-medium text-[var(--ink-muted)]">
-                      {idx.instansi} | {idx.unit_kerja}
-                    </p>
-                    <p className="mt-1 text-sm text-[var(--ink-muted)]">
-                      Penempatan: {idx.lokasi_detail} ({idx.lokasi_provinsi}) | Prodi:{" "}
-                      {det.prodi_mentah.join(", ")}
-                    </p>
-
-                    <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                      <span>
-                        Kuota: <strong className="mono-num">{idx.kuota}</strong>
-                      </span>
-                      <span>
-                        Pelamar submit:{" "}
-                        <strong className="mono-num">{idx.submit ?? idx.pelamar ?? "Belum ada"}</strong>
-                      </span>
-                      <span>
-                        Rasio persaingan:{" "}
-                        <strong className="mono-num">
-                          {prob.rasioSekarang ? `${prob.rasioSekarang.toFixed(1)}:1` : "Belum ada"}
-                        </strong>
-                      </span>
-                      <span>
-                        Tenggat: <strong className="mono-num">{idx.tenggat_tutup}</strong>
-                      </span>
-                    </div>
-
-                    {item.filter.status === "TIDAK_LOLOS" && (
-                      <p className="mt-2 text-sm font-medium text-[var(--danger-ink)]">
-                        Alasan tidak lolos: {item.filter.alasanGagal.join(" ")}
-                      </p>
-                    )}
-
-                    {item.filter.status === "PERLU_DICEK" && (
-                      <p className="mt-2 text-sm text-[var(--warn-ink)]">
-                        Perlu dicek: {item.filter.alasanPerluDicek[0]}
-                      </p>
-                    )}
-                  </div>
-
-                  {/* Right probability column */}
-                  <div className="w-full shrink-0 rounded-[var(--radius-control)] border border-[var(--border)] bg-[var(--surface-alt)] p-4 lg:w-72">
-                    <div className="flex items-baseline justify-between gap-2">
-                      <span className="text-xs font-semibold uppercase text-[var(--ink-muted)]">
-                        Kemungkinan Lolos (P10 - P90)
-                      </span>
-                      <span className="text-xs font-bold">{prob.label}</span>
-                    </div>
-                    <p className="mono-num mt-1 text-xl font-bold">
-                      {formatPct(prob.p10)} - {formatPct(prob.p90)}
-                    </p>
-                    <p className="text-xs text-[var(--ink-muted)]">
-                      Median: <span className="mono-num font-semibold">{formatPct(prob.p50)}</span>{" "}
-                      {prob.pakaiAsumsiSkd ? "(asumsi SKD 365)" : `(SKD ${activeSkdDisplay})`}
-                    </p>
-                    <ConfidenceBar p10={prob.p10} p50={prob.p50} p90={prob.p90} />
-
-                    <div className="mt-4 flex flex-wrap gap-2">
-                      <button
-                        type="button"
-                        onClick={() => onOpenDetail(item)}
-                        className="btn-primary flex-1 text-sm"
-                      >
-                        Detail & Simulasi
-                      </button>
-                      <button
-                        type="button"
-                        aria-pressed={isCompared}
-                        disabled={!isCompared && compareIds.length >= 5}
-                        onClick={() => onToggleCompare(idx.id)}
-                        className="btn-secondary text-sm"
-                      >
-                        {isCompared ? "Dipilih ✓" : "Bandingkan"}
-                      </button>
-                    </div>
-
-                    <div className="mt-2.5 flex flex-wrap justify-between gap-2 text-xs">
-                      <a
-                        href={det.url_sscasn}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-semibold text-[var(--accent)] underline"
-                      >
-                        Buka SSCASN
-                      </a>
-                      {det.url_pengumuman && (
-                        <a
-                          href={det.url_pengumuman}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-semibold text-[var(--accent)] underline"
-                        >
-                          Pengumuman instansi
-                        </a>
-                      )}
-                    </div>
-                  </div>
-                </div>
-              </article>
-            );
-          })}
-
-          {totalPages > 1 && (
-            <div className="flex items-center justify-center gap-3 pt-2">
-              <button
-                type="button"
-                disabled={safePage <= 1}
-                onClick={() => {
-                  setPage((p) => Math.max(1, p - 1));
-                  window.scrollTo({ top: 0 });
-                }}
-                className="btn-secondary text-sm"
+          <div className="mx-auto mt-10 max-w-2xl space-y-3">
+            {FAQ_ITEMS.map((faq) => (
+              <details
+                key={faq.q}
+                className="rounded-[16px] border border-[var(--line)] bg-[var(--white)] p-5 shadow-xs"
               >
-                Halaman sebelumnya
-              </button>
-              <span className="mono-num text-sm font-semibold">
-                {safePage} / {totalPages}
-              </span>
-              <button
-                type="button"
-                disabled={safePage >= totalPages}
-                onClick={() => {
-                  setPage((p) => Math.min(totalPages, p + 1));
-                  window.scrollTo({ top: 0 });
-                }}
-                className="btn-secondary text-sm"
-              >
-                Halaman berikutnya
-              </button>
-            </div>
-          )}
-        </section>
-      )}
+                <summary className="text-base font-semibold">{faq.q}</summary>
+                <p className="mt-3 text-sm text-[var(--ink-2)]">{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

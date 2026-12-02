@@ -1,52 +1,156 @@
 import { exportDeadlinesIcs, exportShortlistCsv, formatPct } from "../engine/export";
 import type { EvaluatedFormasi } from "../engine/types";
+import { StatusBadge } from "./OpportunityMeter";
 
 interface CompareViewProps {
   items: EvaluatedFormasi[];
   onRemove: (id: string) => void;
   onBackToResults: () => void;
+  onNotify: (msg: string) => void;
 }
 
-export function CompareView({ items, onRemove, onBackToResults }: CompareViewProps) {
+function hasDifference(values: string[]): boolean {
+  return new Set(values).size > 1;
+}
+
+export function CompareView({
+  items,
+  onRemove,
+  onBackToResults,
+  onNotify,
+}: CompareViewProps) {
+  const rows =
+    items.length >= 2
+      ? [
+          {
+            label: "Status syarat",
+            values: items.map((it) => it.filter.status.replace("_", " ")),
+            render: (it: EvaluatedFormasi) => <strong>{it.filter.status.replace("_", " ")}</strong>,
+          },
+          {
+            label: "Perkiraan peluang lolos",
+            values: items.map((it) => `${formatPct(it.probability.p10)}-${formatPct(it.probability.p90)}`),
+            render: (it: EvaluatedFormasi) => (
+              <div className="space-y-1">
+                <div className="tabular-num font-bold">
+                  {formatPct(it.probability.p10)} sampai {formatPct(it.probability.p90)}
+                </div>
+                <div className="flex items-center gap-2 text-xs text-[var(--ink-2)]">
+                  <span className="tabular-num">Median {formatPct(it.probability.p50)}</span>
+                  <StatusBadge label={it.probability.label} />
+                </div>
+              </div>
+            ),
+          },
+          {
+            label: "Kuota & perkiraan rasio",
+            values: items.map((it) => `${it.formasi.index.kuota}-${it.formasi.index.submit ?? "na"}`),
+            render: (it: EvaluatedFormasi) => (
+              <span className="tabular-num">
+                Kuota <strong>{it.formasi.index.kuota}</strong> ·{" "}
+                {it.probability.rasioSekarang
+                  ? `Rasio ${it.probability.rasioSekarang.toFixed(1)} : 1`
+                  : "Pelamar belum dirilis BKN"}
+              </span>
+            ),
+          },
+          {
+            label: "Penempatan",
+            values: items.map((it) => `${it.formasi.index.lokasi_provinsi} ${it.formasi.index.lokasi_detail}`),
+            render: (it: EvaluatedFormasi) => (
+              <span>
+                {it.formasi.index.lokasi_provinsi} ({it.formasi.index.lokasi_detail})
+              </span>
+            ),
+          },
+          {
+            label: "Jenjang & prodi",
+            values: items.map((it) => it.formasi.detail.prodi_mentah.join(", ")),
+            render: (it: EvaluatedFormasi) => (
+              <span className="text-sm">
+                <strong>{it.formasi.index.jenjang.join("/")}</strong> ·{" "}
+                {it.formasi.detail.prodi_mentah.slice(0, 4).join(", ")}
+              </span>
+            ),
+          },
+          {
+            label: "Tenggat pendaftaran",
+            values: items.map((it) => it.formasi.index.tenggat_tutup),
+            render: (it: EvaluatedFormasi) => (
+              <span className="tabular-num font-medium">{it.formasi.index.tenggat_tutup}</span>
+            ),
+          },
+          {
+            label: "Tautan resmi",
+            values: items.map((it) => it.formasi.detail.url_pengumuman || it.formasi.detail.url_sscasn),
+            render: (it: EvaluatedFormasi) => (
+              <div className="flex flex-col gap-1.5 text-sm">
+                <a
+                  href={it.formasi.detail.url_sscasn}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-[var(--primary-deep)] underline"
+                >
+                  Portal SSCASN
+                </a>
+                {it.formasi.detail.url_pengumuman && (
+                  <a
+                    href={it.formasi.detail.url_pengumuman}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-[var(--primary-deep)] underline"
+                  >
+                    PDF pengumuman resmi
+                  </a>
+                )}
+              </div>
+            ),
+          },
+        ]
+      : [];
+
   return (
-    <section aria-labelledby="compare-heading" className="space-y-5">
-      <div className="dossier-card p-5">
-        <div className="flex flex-wrap items-start justify-between gap-3">
+    <section aria-labelledby="compare-heading" className="container-max py-8 space-y-6">
+      <div className="card-elevated p-6">
+        <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <h1 id="compare-heading" className="text-xl font-bold tracking-tight sm:text-2xl">
-              Perbandingan Formasi ({items.length}/5)
+            <h1 id="compare-heading" className="text-2xl font-semibold tracking-tight sm:text-3xl">
+              Bandingkan formasi pilihanmu ({items.length}/5)
             </h1>
-            <p className="mt-1 text-sm text-[var(--ink-muted)]">
-              Bandingkan 2 sampai 5 formasi berdampingan sebelum mengunci satu pilihan di SSCASN.
+            <p className="mt-1.5 max-w-2xl text-sm text-[var(--ink-2)]">
+              Baris yang berbeda antar formasi ditandai biru lembut. Pilihan formasi di SSCASN tidak
+              bisa diubah setelah tahap Resume, pastikan syaratnya di pengumuman resmi.
             </p>
           </div>
 
           <div className="no-print flex flex-wrap gap-2">
-            <button type="button" onClick={onBackToResults} className="btn-secondary text-sm">
-              Kembali ke hasil
+            <button type="button" onClick={onBackToResults} className="btn-tertiary">
+              Kembali jelajah
             </button>
             {items.length > 0 && (
               <>
                 <button
                   type="button"
-                  onClick={() => exportShortlistCsv(items)}
-                  className="btn-secondary text-sm"
+                  onClick={() => {
+                    exportShortlistCsv(items);
+                    onNotify("Daftar perbandingan (CSV) diunduh");
+                  }}
+                  className="btn-tertiary"
                 >
-                  Ekspor CSV
+                  Unduh daftar (CSV)
                 </button>
                 <button
                   type="button"
-                  onClick={() => exportDeadlinesIcs(items)}
-                  className="btn-secondary text-sm"
+                  onClick={() => {
+                    exportDeadlinesIcs(items);
+                    onNotify("Pengingat kalender (.ics) diunduh");
+                  }}
+                  className="btn-tertiary"
                 >
                   Pengingat (.ics)
                 </button>
-                <button
-                  type="button"
-                  onClick={() => window.print()}
-                  className="btn-primary text-sm"
-                >
-                  Cetak / Simpan PDF
+                <button type="button" onClick={() => window.print()} className="btn-primary">
+                  Cetak / PDF
                 </button>
               </>
             )}
@@ -55,14 +159,14 @@ export function CompareView({ items, onRemove, onBackToResults }: CompareViewPro
       </div>
 
       {items.length < 2 ? (
-        <div className="surface-card p-6 text-center">
-          <h2 className="text-lg font-bold">Pilih minimal 2 formasi untuk dibandingkan</h2>
-          <p className="mt-1 text-sm text-[var(--ink-muted)]">
-            Saat ini baru {items.length} formasi dipilih. Kembali ke daftar hasil dan klik tombol
-            "Bandingkan" pada 2 sampai 5 formasi.
+        <div className="card-elevated p-8 text-center">
+          <h2 className="text-lg font-semibold">Pilih minimal 2 formasi untuk dibandingkan</h2>
+          <p className="mx-auto mt-1.5 max-w-md text-sm text-[var(--ink-2)]">
+            Saat ini baru {items.length} formasi dipilih. Kembali ke daftar formasi lalu klik tombol
+            "Bandingkan" pada 2 sampai 5 formasi yang kamu incar.
           </p>
-          <button type="button" onClick={onBackToResults} className="btn-primary mt-4">
-            Pilih formasi di daftar hasil
+          <button type="button" onClick={onBackToResults} className="btn-primary mt-5">
+            Jelajahi formasi
           </button>
         </div>
       ) : (
@@ -83,15 +187,15 @@ export function CompareView({ items, onRemove, onBackToResults }: CompareViewPro
                   <th key={it.formasi.index.id} scope="col">
                     <div className="flex items-start justify-between gap-2">
                       <div>
-                        <div className="font-bold">{it.formasi.index.jabatan}</div>
-                        <div className="text-xs font-normal text-[var(--ink-muted)]">
+                        <div className="font-semibold">{it.formasi.index.jabatan}</div>
+                        <div className="mt-0.5 text-xs font-normal text-[var(--ink-2)]">
                           {it.formasi.index.instansi}
                         </div>
                       </div>
                       <button
                         type="button"
                         onClick={() => onRemove(it.formasi.index.id)}
-                        className="no-print min-h-[36px] min-w-[36px] rounded border border-[var(--border)] px-2 text-xs font-semibold"
+                        className="no-print inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--line)] bg-[var(--white)] text-sm font-semibold"
                         aria-label={`Hapus ${it.formasi.index.jabatan} dari perbandingan`}
                       >
                         ×
@@ -102,105 +206,19 @@ export function CompareView({ items, onRemove, onBackToResults }: CompareViewPro
               </tr>
             </thead>
             <tbody>
-              <tr>
-                <th scope="row">Status syarat</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan}>
-                    <strong>{it.filter.status.replace("_", " ")}</strong>
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Rentang peluang (P10 - P90)</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan} className="mono-num font-bold">
-                    {formatPct(it.probability.p10)} - {formatPct(it.probability.p90)} (Median{" "}
-                    {formatPct(it.probability.p50)}, {it.probability.label})
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Skor preferensi & strategis</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan} className="mono-num">
-                    Cocok {it.preferensiScore}/100 | Strategis {it.strategisScore}/100
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Kuota & pelamar submit</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan} className="mono-num">
-                    Kuota {it.formasi.index.kuota} | Submit{" "}
-                    {it.formasi.index.submit ?? it.formasi.index.pelamar ?? "Belum ada"} (
-                    {it.probability.rasioSekarang
-                      ? `${it.probability.rasioSekarang.toFixed(1)}:1`
-                      : "-"}
-                    )
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Penempatan</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan}>
-                    {it.formasi.index.lokasi_detail} ({it.formasi.index.lokasi_provinsi})
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Rentang penghasilan</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan} className="mono-num">
-                    {it.formasi.index.gaji_min_juta && it.formasi.index.gaji_max_juta
-                      ? `Rp${it.formasi.index.gaji_min_juta} - ${it.formasi.index.gaji_max_juta} jt`
-                      : "Tidak tercantum"}
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Tenggat tutup</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan} className="mono-num">
-                    {it.formasi.index.tenggat_tutup}
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Syarat khusus</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan}>
-                    {it.formasi.detail.syarat_khusus_text || "Tidak ada catatan khusus."}
-                  </td>
-                ))}
-              </tr>
-              <tr>
-                <th scope="row">Tautan resmi</th>
-                {items.map((it) => (
-                  <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan}>
-                    <div className="flex flex-col gap-1">
-                      <a
-                        href={it.formasi.detail.url_sscasn}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-semibold text-[var(--accent)] underline"
-                      >
-                        Portal SSCASN
-                      </a>
-                      {it.formasi.detail.url_pengumuman && (
-                        <a
-                          href={it.formasi.detail.url_pengumuman}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-semibold text-[var(--accent)] underline"
-                        >
-                          Pengumuman instansi
-                        </a>
-                      )}
-                    </div>
-                  </td>
-                ))}
-              </tr>
+              {rows.map((row) => {
+                const diff = hasDifference(row.values);
+                return (
+                  <tr key={row.label} className={diff ? "row-diff" : undefined}>
+                    <th scope="row">{row.label}</th>
+                    {items.map((it) => (
+                      <td key={it.formasi.index.id} data-col={it.formasi.index.jabatan}>
+                        {row.render(it)}
+                      </td>
+                    ))}
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
