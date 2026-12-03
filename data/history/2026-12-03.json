@@ -1,0 +1,79 @@
+{
+  "tanggal": "2026-12-03",
+  "updated_at": "2026-12-03T06:37:36+00:00",
+  "dataset_kind": "sample_reference",
+  "records": {
+    "kemenkeu-auditor-01": {
+      "pelamar": 680,
+      "submit": 540
+    },
+    "kemenkeu-analis-02": {
+      "pelamar": 145,
+      "submit": 120
+    },
+    "kemenkumham-penjaga-01": {
+      "pelamar": 3200,
+      "submit": 2650
+    },
+    "kemenkumham-penjaga-02": {
+      "pelamar": 1120,
+      "submit": 910
+    },
+    "bps-statistisi-01": {
+      "pelamar": 92,
+      "submit": 76
+    },
+    "bps-pranata-02": {
+      "pelamar": 180,
+      "submit": 148
+    },
+    "kemenkes-perawat-01": {
+      "pelamar": 240,
+      "submit": 198
+    },
+    "kemenkes-kesmas-02": {
+      "pelamar": 130,
+      "submit": 104
+    },
+    "pupr-teknik-01": {
+      "pelamar": 85,
+      "submit": 68
+    },
+    "komdigi-pranata-01": {
+      "pelamar": 520,
+      "submit": 430
+    },
+    "komdigi-pranata-dis-02": {
+      "pelamar": 14,
+      "submit": 11
+    },
+    "pemprov-dki-akuntan-01": {
+      "pelamar": 980,
+      "submit": 820
+    },
+    "pemprov-jabar-hukum-01": {
+      "pelamar": 310,
+      "submit": 255
+    },
+    "pemprov-jabar-admin-02": {
+      "pelamar": 295,
+      "submit": 240
+    },
+    "pemprov-papua-akuntan-01": {
+      "pelamar": 28,
+      "submit": 22
+    },
+    "bkn-sdm-01": {
+      "pelamar": 115,
+      "submit": 95
+    },
+    "pemkab-banyuwangi-kom-01": {
+      "pelamar": 68,
+      "submit": 54
+    },
+    "kemendikbud-dosen-01": {
+      "pelamar": 32,
+      "submit": 27
+    }
+  }
+}
